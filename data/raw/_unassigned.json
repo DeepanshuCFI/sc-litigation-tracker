@@ -3252,5 +3252,21 @@
   "queries": [
    "\"driving licence\" directions doctypes:supremecourt"
   ]
+ },
+ {
+  "tid": 138167292,
+  "date": "2026-11-20",
+  "title": "Bhupinder Singh And Anr vs Unitech Ltd on 20 November, 2026",
+  "queries": [
+   "\"Gyan Prakash\" highways doctypes:scorders"
+  ]
+ },
+ {
+  "tid": 89136480,
+  "date": "2026-11-27",
+  "title": "Transmission Corporation Of Andhra ... vs Jaladi Sita Rama Koteswara Rao on 27 November, 2026",
+  "queries": [
+   "\"National Highway\" fatality directions doctypes:supremecourt"
+  ]
  }
 ]

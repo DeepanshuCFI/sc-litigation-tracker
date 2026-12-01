@@ -1,9 +1,9 @@
 {
- "refresh_date": "2026-11-26",
- "fromdate_window": "17-10-2026",
+ "refresh_date": "2026-12-01",
+ "fromdate_window": "22-10-2026",
  "search_pages": 68,
  "approx_cost_inr": 34.0,
- "new_docs_total": 0,
+ "new_docs_total": 2,
  "queries_total": 68,
  "queries_failed": 0,
  "failed_queries": [],
@@ -79,9 +79,9 @@
  ],
  "stale_listings": [
   {
-   "case": "rajaseekaran-295-2012",
-   "listed_for": "2026-11-25",
-   "latest_order_on_record": "2026-11-20",
+   "case": "gohar-mohammed-2022",
+   "listed_for": "2026-12-01",
+   "latest_order_on_record": "2026-11-02",
    "note": "hearing date passed with no order fetched yet — check the SC website / IK directly"
   },
   {
@@ -91,5 +91,18 @@
    "note": "hearing date passed with no order fetched yet — check the SC website / IK directly"
   }
  ],
- "new_unassigned_candidates": []
+ "new_unassigned_candidates": [
+  {
+   "tid": 138167292,
+   "date": "2026-11-20",
+   "title": "Bhupinder Singh And Anr vs Unitech Ltd on 20 November, 2026",
+   "headline": " Bhupinder Singh And Anr vs Unitech Ltd on 20 November, 2026 \n\n      ITEM NO.303                   COURT"
+  },
+  {
+   "tid": 89136480,
+   "date": "2026-11-27",
+   "title": "Transmission Corporation Of Andhra ... vs Jaladi Sita Rama Koteswara Rao on 27 November, 2026",
+   "headline": " Transmission Corporation Of Andhra ... vs Jaladi Sita Rama Koteswara Rao on 27 November, 2026 \n\n 2026"
+  }
+ ]
 }
