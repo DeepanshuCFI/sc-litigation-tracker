@@ -1,23 +1,33 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-08",
  "classified": [
   {
-   "tid": 138167292,
-   "date": "2026-11-20",
-   "title": "Bhupinder Singh And Anr vs Unitech Ltd on 20 November, 2026",
-   "action": "ignore",
-   "reason": "This is the Unitech Ltd. homebuyers' matter (Civil Appeal No. 10856/2016) concerning refunds to senior-citizen allottees, monetisation of unsold inventory, land parcel valuation and removal of encroachments. It has no connection to road safety, and the Court expressly directed that the humanitarian order on one applicant's flat not be cited as a precedent."
-  },
-  {
-   "tid": 89136480,
-   "date": "2026-11-27",
-   "title": "Transmission Corporation Of Andhra ... vs Jaladi Sita Rama Koteswara Rao on 27 November, 2026",
-   "action": "ignore",
-   "reason": "This is a land acquisition compensation dispute over land taken for an electricity sub-station; it has no connection to road safety in India and seeks no systemic road-safety relief."
+   "tid": 134447485,
+   "date": "2026-11-30",
+   "title": "Mohd. Kasim Ahmad vs The State Of Maharashtra on 30 November, 2026",
+   "action": "borderline",
+   "reason": "A PIL challenging a statewide Maharashtra Motor Vehicles Rules amendment and Transport Commissioner circular affecting driving licences, badges and permits — systemic in form and under the MV Act, but the grievance is a Marathi-language proficiency condition, not road safety; the Supreme Court only restored the PIL to the High Court without any safety directions."
   }
  ],
- "gists": [],
+ "gists": [
+  {
+   "case": "rajaseekaran-295-2012",
+   "date": "2026-12-02",
+   "gist": "",
+   "significance": "routine",
+   "latest_development": "On 2 December 2026, the Registrar allowed two unregistered applications (I.A.D. Nos. 300087/2025 and 300088/2025) to be withdrawn in terms of a letter dated 20 November 2026.",
+   "next_listing": ""
+  },
+  {
+   "case": "savelife-emergency-care-726-2024",
+   "date": "2026-12-04",
+   "gist": "",
+   "significance": "routine",
+   "latest_development": "On 4 December 2026 the matter was not taken up and was adjourned to 11 December 2026.",
+   "next_listing": "11 December 2026"
+  }
+ ],
  "errors": [],
- "doc_fetches": 2,
- "approx_doc_cost_inr": 0.4
+ "doc_fetches": 3,
+ "approx_doc_cost_inr": 0.6
 }

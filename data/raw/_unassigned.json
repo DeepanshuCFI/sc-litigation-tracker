@@ -3268,5 +3268,13 @@
   "queries": [
    "\"National Highway\" fatality directions doctypes:supremecourt"
   ]
+ },
+ {
+  "tid": 134447485,
+  "date": "2026-11-30",
+  "title": "Mohd. Kasim Ahmad vs The State Of Maharashtra on 30 November, 2026",
+  "queries": [
+   "\"driving licence\" directions doctypes:scorders"
+  ]
  }
 ]

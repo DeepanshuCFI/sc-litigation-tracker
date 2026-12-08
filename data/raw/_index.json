@@ -7105,5 +7105,38 @@
   "queries": [
    "\"National Highway\" fatality directions doctypes:supremecourt"
   ]
+ },
+ "89878274": {
+  "tid": 89878274,
+  "title": "S.<b>Rajaseekaran</b> vs Union Of India And Ors on 2 December, 2026",
+  "publishdate": "2026-12-02",
+  "docsource": "Supreme Court - Daily Orders",
+  "headline": "<b>Rajaseekaran</b> vs Union Of India And Ors on 2 December, 2026 \n\n      ITEM NO.1                REGISTRAR COURT. 1                 SECTION ... APOORV SINGH\n\n     Writ Petition(s)(Civil)       No(s).    295/2012\n\n     S.<b>RAJASEEKARAN</b>                                            Petitioner(s)\n\n                                            VERSUS\n\n     UNION OF INDIA AND ORS. &amp; ORS.         ",
+  "citation": null,
+  "queries": [
+   "\"Rajaseekaran\" doctypes:scorders"
+  ]
+ },
+ "89955339": {
+  "tid": 89955339,
+  "title": "<b>Savelife</b> <b>Foundation</b> vs Union Of India on 4 December, 2026",
+  "publishdate": "2026-12-04",
+  "docsource": "Supreme Court - Daily Orders",
+  "headline": "<b>Savelife</b> <b>Foundation</b> vs Union Of India on 4 December, 2026 \n\n Author:  Vikram Nath  \n\n Bench:  Vikram Nath  \n\n      ITEM NO.37                         COURT NO.2                    SECTION ... RECORD OF PROCEEDINGS\n\n                             Writ Petition(s)(Civil)     No(s).   726/2024\n\n     <b>SAVELIFE</b> <b>FOUNDATION</b> &amp; ANR.                                        Petiti",
+  "citation": null,
+  "queries": [
+   "\"SaveLIFE Foundation\" doctypes:scorders"
+  ]
+ },
+ "134447485": {
+  "tid": 134447485,
+  "title": "Mohd. Kasim Ahmad vs The State Of Maharashtra on 30 November, 2026",
+  "publishdate": "2026-11-30",
+  "docsource": "Supreme Court - Daily Orders",
+  "headline": "issue a writ of certiorari or any other\n                             appropriate writ, order or <b>direction</b> under\n                              Article 226  of the Constitution of India, and\n                             to quash ... testing,\n           issuing notices to, suspending, revoking or\n           cancelling the badge authorisation, <b>driving</b>\n           <b>licence</b> or permit ",
+  "citation": null,
+  "queries": [
+   "\"driving licence\" directions doctypes:scorders"
+  ]
  }
 }

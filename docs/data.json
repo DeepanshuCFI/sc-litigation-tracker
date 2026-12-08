@@ -1,9 +1,9 @@
 {
  "meta": {
-  "built": "2026-12-01",
+  "built": "2026-12-08",
   "source": "Indian Kanoon API (doctypes: supremecourt + scorders)",
-  "raw_docs": 630,
-  "assigned_docs": 226
+  "raw_docs": 633,
+  "assigned_docs": 228
  },
  "cases": [
   {
@@ -22,8 +22,7 @@
     "pedestrian safety"
    ],
    "why_it_matters": "The master road-safety PIL, filed by orthopaedic surgeon Dr. S. Rajaseekaran. Created the SC Committee on Road Safety (22 Apr 2014), forced state road-safety policies and lead agencies (30 Nov 2017), produced the Jan 2024 hit-and-run compensation directions, and is now driving vehicle-tracking and speed-governor enforcement.",
-   "latest_development": "On 20 November 2026, on mentioning by the ASG for the Union of India, the Court deferred the hearing scheduled for 25 November 2026 and relisted the writ petition for 16 December 2026.",
-   "next_listing": "16 December 2026 (per order of 2026-11-20)",
+   "latest_development": "On 2 December 2026, the Registrar allowed two unregistered applications (I.A.D. Nos. 300087/2025 and 300088/2025) to be withdrawn in terms of a letter dated 20 November 2026.",
    "topics": [
     "post-crash care",
     "enforcement",
@@ -682,11 +681,18 @@
      "link": "https://indiankanoon.org/doc/58956456/",
      "gist": "",
      "significance": "routine"
+    },
+    {
+     "date": "2026-12-02",
+     "tid": 89878274,
+     "link": "https://indiankanoon.org/doc/89878274/",
+     "gist": "",
+     "significance": "routine"
     }
    ],
-   "order_count": 93,
+   "order_count": 94,
    "first_order": "2014-02-18",
-   "latest_order": "2026-11-20"
+   "latest_order": "2026-12-02"
   },
   {
    "id": "phalodi-smwpc-9-2025",
@@ -984,8 +990,8 @@
     "PM RAHAT"
    ],
    "why_it_matters": "SaveLIFE's second-generation petition: integrate all emergency helplines into 112, Good Samaritan grievance redressal in every state, and full operationalization of cashless treatment. The May 2026 order turned PM RAHAT rollout into a court-monitored obligation.",
-   "latest_development": "On 20 November 2026 the matter was not taken up and was adjourned to 4 December 2026.",
-   "next_listing": "4 December 2026 (per order of 2026-11-20)",
+   "latest_development": "On 4 December 2026 the matter was not taken up and was adjourned to 11 December 2026.",
+   "next_listing": "11 December 2026 (per order of 2026-12-04)",
    "topics": [
     "post-crash care",
     "good samaritan"
@@ -1102,11 +1108,18 @@
      "link": "https://indiankanoon.org/doc/101886225/",
      "gist": "",
      "significance": "routine"
+    },
+    {
+     "date": "2026-12-04",
+     "tid": 89955339,
+     "link": "https://indiankanoon.org/doc/89955339/",
+     "gist": "",
+     "significance": "routine"
     }
    ],
-   "order_count": 16,
+   "order_count": 17,
    "first_order": "2024-11-06",
-   "latest_order": "2026-11-20"
+   "latest_order": "2026-12-04"
   },
   {
    "id": "gohar-mohammed-2022",
@@ -3322,7 +3335,16 @@
    "cases": [
     "Olga Tellis (1985) · Sodan Singh (1989) · Gainda Ram · Maharashtra Ekta Hawkers Union · Footpath Vikreta Kalyan Samiti (ongoing)"
    ]
+  },
+  {
+   "why": "A PIL challenging a statewide Maharashtra Motor Vehicles Rules amendment and Transport Commissioner circular affecting driving licences, badges and permits — systemic in form and under the MV Act, but the grievance is a Marathi-language proficiency condition, not road safety; the Supreme Court only restored the PIL to the High Court without any safety directions.",
+   "cases": [
+    "Mohd. Kasim Ahmad & Ors. vs The State of Maharashtra & Ors."
+   ]
   }
  ],
- "new_this_refresh": []
+ "new_this_refresh": [
+  "rajaseekaran-295-2012",
+  "savelife-emergency-care-726-2024"
+ ]
 }
