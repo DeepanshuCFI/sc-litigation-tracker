@@ -185,14 +185,18 @@
         "PM RAHAT"
       ],
       "why_it_matters": "SaveLIFE's second-generation petition: integrate all emergency helplines into 112, Good Samaritan grievance redressal in every state, and full operationalization of cashless treatment. The May 2026 order turned PM RAHAT rollout into a court-monitored obligation.",
-      "latest_development": "On 4 December 2026 the matter was not taken up and was adjourned to 11 December 2026.",
+      "latest_development": "On 11 December 2026, the Court found compliance with its 26 May 2026 interim directions largely lacking — only 17 States having filed affidavits — and gave the 10 defaulting States and the Union of India a final four weeks, with fresh notices and a personal-appearance warning to the Chief Secretaries of five Union Territories.",
       "order_notes": {
         "2026-05-26": {
           "gist": "Reportable order: PM RAHAT operationalization within 8 weeks–3 months made a court-monitored obligation on all states/UTs; 112 helpline integration; Good Samaritan grievance systems; mass-media campaigns; ATRs to the Registry; listed after 4 months.",
           "significance": "major"
+        },
+        "2026-12-11": {
+          "gist": "Recording that 13 States, six Union Territories and the Union of India have still not filed responses to the interim directions of 26 May 2026, the Court granted the remaining 10 States and the Union of India one last opportunity of four weeks to file compliance affidavits, warning that Chief Secretaries/Administrators will be summoned to explain non-compliance. Fresh notices were ordered to five Union Territories (Chandigarh, Dadra & Nagar Haveli and Daman & Diu, Delhi, Jammu & Kashmir and Lakshadweep) through their Chief Secretaries/Administrators, who must remain personally present if affidavits are not filed by the next date.",
+          "significance": "major"
         }
       },
-      "next_listing": "11 December 2026 (per order of 2026-12-04)",
+      "next_listing": "2 February 2027 (per order of 2026-12-11)",
       "topics": [
         "post-crash care",
         "good samaritan"
@@ -710,6 +714,38 @@
         "enforcement",
         "MACT process"
       ]
+    },
+    {
+      "id": "oriental-insurance-2026",
+      "match": [
+        "oriental insurance"
+      ],
+      "title": "The Oriental Insurance Co. Ltd. vs Tuni Pati & Ors.",
+      "case_number": "SLP (C) No. 5582/2023",
+      "court": "Supreme Court of India",
+      "case_type": "Special Leave Petition (Civil) — being heard as an umbrella matter with continuing directions",
+      "status": "monitoring",
+      "filed_year": 2023,
+      "themes": [
+        "fraudulent and collusive motor accident claims",
+        "State/UT Special Investigation Teams",
+        "insurer accountability and affidavits",
+        "hit and run compensation scheme",
+        "legal services authorities outreach"
+      ],
+      "topics": [
+        "insurance",
+        "MACT process",
+        "victim compensation"
+      ],
+      "why_it_matters": "The Court is building a nationwide enforcement and oversight machinery — IG-headed SITs in every State/UT, standardised fraud referrals, and personally affirmed affidavits from every insurer's CMD/MD — covering claims from three years before 17.08.2026. It has also taken cognizance of reports that 75% of hit-and-run victims receive no compensation and directed SLSAs/DLSAs to run awareness camps and report to the Court every two months.",
+      "latest_development": "2026-12-10: On 10.12.2026, the Bench of Justices Ahsanuddin Amanullah and Prasanna B. Varale directed that State/UT SITs on motor claim fraud be headed by an officer not below Inspector General of Police within two weeks (Odisha and Gujarat models as reference), required a standard referral proforma from the Amicus Curiae, ordered State-wise affidavits from every insurance company's CMD/MD on flagged, referred and MACT-negated fraudulent claims since 01.01.2023, and directed the Union to complete portal integration before the next date. It further requested SLSAs/DLSAs to hold awareness camps on the hit-and-run compensation scheme and report bi-monthly, accepted the unconditional apology of Zuno General Insurance's MD & CEO, and listed the matter on 11.02.2027.",
+      "order_notes": {
+        "2026-12-10": {
+          "gist": "On 10.12.2026, the Bench of Justices Ahsanuddin Amanullah and Prasanna B. Varale directed that State/UT SITs on motor claim fraud be headed by an officer not below Inspector General of Police within two weeks (Odisha and Gujarat models as reference), required a standard referral proforma from the Amicus Curiae, ordered State-wise affidavits from every insurance company's CMD/MD on flagged, referred and MACT-negated fraudulent claims since 01.01.2023, and directed the Union to complete portal integration before the next date. It further requested SLSAs/DLSAs to hold awareness camps on the hit-and-run compensation scheme and report bi-monthly, accepted the unconditional apology of Zuno General Insurance's MD & CEO, and listed the matter on 11.02.2027.",
+          "significance": "major"
+        }
+      }
     }
   ],
   "notable_judgments": [
@@ -936,6 +972,13 @@
       "title": "Sukumarbai & Ors. vs United India Insurance Company Ltd. & Anr.",
       "gist": "A three-Judge Bench (Vikram Nath, Sandeep Mehta, Aparesh Kumar Singh) affirmed that the insurer had no statutory or contractual liability for a passenger killed in a privately owned Tata Sumo covered by an Act Only Policy, but invoked Article 142 to direct the insurer to first satisfy the Rs 7,79,800 award with 7.5% interest and recover it from the vehicle owner through execution before the Tribunal. The Court laid down four requirements — established liability, exceptional necessity, necessity and proportionality, and procedural fairness with recovery safeguards — for such directions.",
       "topic": "Insurer liability and licence defences"
+    },
+    {
+      "tid": 58875886,
+      "date": "2026-12-09",
+      "title": "Padmaraju S.L and Others vs Managing Director, B.M.T.C.",
+      "gist": "The Supreme Court set aside the Karnataka High Court's attribution of 40% contributory negligence to a deceased scooter rider hit from behind by a BMTC bus and restored the Tribunal's finding of 100% negligence against the bus driver, awarding Rs.33,38,000 with 6% interest (retaining the Pranay Sethi consortium enhancement).",
+      "topic": "Compensation method"
     }
   ],
   "borderline_excluded": [

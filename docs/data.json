@@ -1,9 +1,9 @@
 {
  "meta": {
-  "built": "2026-12-08",
+  "built": "2026-12-15",
   "source": "Indian Kanoon API (doctypes: supremecourt + scorders)",
-  "raw_docs": 633,
-  "assigned_docs": 228
+  "raw_docs": 637,
+  "assigned_docs": 253
  },
  "cases": [
   {
@@ -990,8 +990,8 @@
     "PM RAHAT"
    ],
    "why_it_matters": "SaveLIFE's second-generation petition: integrate all emergency helplines into 112, Good Samaritan grievance redressal in every state, and full operationalization of cashless treatment. The May 2026 order turned PM RAHAT rollout into a court-monitored obligation.",
-   "latest_development": "On 4 December 2026 the matter was not taken up and was adjourned to 11 December 2026.",
-   "next_listing": "11 December 2026 (per order of 2026-12-04)",
+   "latest_development": "On 11 December 2026, the Court found compliance with its 26 May 2026 interim directions largely lacking — only 17 States having filed affidavits — and gave the 10 defaulting States and the Union of India a final four weeks, with fresh notices and a personal-appearance warning to the Chief Secretaries of five Union Territories.",
+   "next_listing": "2 February 2027 (per order of 2026-12-11)",
    "topics": [
     "post-crash care",
     "good samaritan"
@@ -1115,11 +1115,18 @@
      "link": "https://indiankanoon.org/doc/89955339/",
      "gist": "",
      "significance": "routine"
+    },
+    {
+     "date": "2026-12-11",
+     "tid": 163541000,
+     "link": "https://indiankanoon.org/doc/163541000/",
+     "gist": "Recording that 13 States, six Union Territories and the Union of India have still not filed responses to the interim directions of 26 May 2026, the Court granted the remaining 10 States and the Union of India one last opportunity of four weeks to file compliance affidavits, warning that Chief Secretaries/Administrators will be summoned to explain non-compliance. Fresh notices were ordered to five Union Territories (Chandigarh, Dadra & Nagar Haveli and Daman & Diu, Delhi, Jammu & Kashmir and Lakshadweep) through their Chief Secretaries/Administrators, who must remain personally present if affidavits are not filed by the next date.",
+     "significance": "major"
     }
    ],
-   "order_count": 17,
+   "order_count": 18,
    "first_order": "2024-11-06",
-   "latest_order": "2026-12-04"
+   "latest_order": "2026-12-11"
   },
   {
    "id": "gohar-mohammed-2022",
@@ -2031,9 +2038,206 @@
    "order_count": 5,
    "first_order": "2026-08-04",
    "latest_order": "2026-09-22"
+  },
+  {
+   "id": "oriental-insurance-2026",
+   "title": "The Oriental Insurance Co. Ltd. vs Tuni Pati & Ors.",
+   "case_number": "SLP (C) No. 5582/2023",
+   "court": "Supreme Court of India",
+   "case_type": "Special Leave Petition (Civil) — being heard as an umbrella matter with continuing directions",
+   "status": "monitoring",
+   "filed_year": 2023,
+   "themes": [
+    "fraudulent and collusive motor accident claims",
+    "State/UT Special Investigation Teams",
+    "insurer accountability and affidavits",
+    "hit and run compensation scheme",
+    "legal services authorities outreach"
+   ],
+   "topics": [
+    "insurance",
+    "MACT process",
+    "victim compensation"
+   ],
+   "why_it_matters": "The Court is building a nationwide enforcement and oversight machinery — IG-headed SITs in every State/UT, standardised fraud referrals, and personally affirmed affidavits from every insurer's CMD/MD — covering claims from three years before 17.08.2026. It has also taken cognizance of reports that 75% of hit-and-run victims receive no compensation and directed SLSAs/DLSAs to run awareness camps and report to the Court every two months.",
+   "latest_development": "2026-12-10: On 10.12.2026, the Bench of Justices Ahsanuddin Amanullah and Prasanna B. Varale directed that State/UT SITs on motor claim fraud be headed by an officer not below Inspector General of Police within two weeks (Odisha and Gujarat models as reference), required a standard referral proforma from the Amicus Curiae, ordered State-wise affidavits from every insurance company's CMD/MD on flagged, referred and MACT-negated fraudulent claims since 01.01.2023, and directed the Union to complete portal integration before the next date. It further requested SLSAs/DLSAs to hold awareness camps on the hit-and-run compensation scheme and report bi-monthly, accepted the unconditional apology of Zuno General Insurance's MD & CEO, and listed the matter on 11.02.2027.",
+   "orders": [
+    {
+     "date": "2000-12-14",
+     "tid": 511064,
+     "link": "https://indiankanoon.org/doc/511064/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2001-04-04",
+     "tid": 190580,
+     "link": "https://indiankanoon.org/doc/190580/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2003-01-24",
+     "tid": 1283652,
+     "link": "https://indiankanoon.org/doc/1283652/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2006-08-22",
+     "tid": 1958693,
+     "link": "https://indiankanoon.org/doc/1958693/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2007-05-15",
+     "tid": 1859639,
+     "link": "https://indiankanoon.org/doc/1859639/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2008-04-29",
+     "tid": 822220,
+     "link": "https://indiankanoon.org/doc/822220/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2008-07-30",
+     "tid": 1228330,
+     "link": "https://indiankanoon.org/doc/1228330/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2009-02-18",
+     "tid": 627190,
+     "link": "https://indiankanoon.org/doc/627190/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2014-07-02",
+     "tid": 71393091,
+     "link": "https://indiankanoon.org/doc/71393091/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2015-09-29",
+     "tid": 193324348,
+     "link": "https://indiankanoon.org/doc/193324348/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2015-11-03",
+     "tid": 167733999,
+     "link": "https://indiankanoon.org/doc/167733999/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2016-10-03",
+     "tid": 58017016,
+     "link": "https://indiankanoon.org/doc/58017016/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2018-04-27",
+     "tid": 79552396,
+     "link": "https://indiankanoon.org/doc/79552396/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2020-08-06",
+     "tid": 154903150,
+     "link": "https://indiankanoon.org/doc/154903150/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2021-01-05",
+     "tid": 106405133,
+     "link": "https://indiankanoon.org/doc/106405133/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2022-09-06",
+     "tid": 44336863,
+     "link": "https://indiankanoon.org/doc/44336863/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2024-04-26",
+     "tid": 162545229,
+     "link": "https://indiankanoon.org/doc/162545229/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2024-12-11",
+     "tid": 140876169,
+     "link": "https://indiankanoon.org/doc/140876169/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-01-08",
+     "tid": 41746482,
+     "link": "https://indiankanoon.org/doc/41746482/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-02-24",
+     "tid": 25184003,
+     "link": "https://indiankanoon.org/doc/25184003/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-07-13",
+     "tid": 6593927,
+     "link": "https://indiankanoon.org/doc/6593927/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-07-20",
+     "tid": 67856717,
+     "link": "https://indiankanoon.org/doc/67856717/",
+     "gist": "",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-12-10",
+     "tid": 193261850,
+     "link": "https://indiankanoon.org/doc/193261850/",
+     "gist": "On 10.12.2026, the Bench of Justices Ahsanuddin Amanullah and Prasanna B. Varale directed that State/UT SITs on motor claim fraud be headed by an officer not below Inspector General of Police within two weeks (Odisha and Gujarat models as reference), required a standard referral proforma from the Amicus Curiae, ordered State-wise affidavits from every insurance company's CMD/MD on flagged, referred and MACT-negated fraudulent claims since 01.01.2023, and directed the Union to complete portal integration before the next date. It further requested SLSAs/DLSAs to hold awareness camps on the hit-and-run compensation scheme and report bi-monthly, accepted the unconditional apology of Zuno General Insurance's MD & CEO, and listed the matter on 11.02.2027.",
+     "significance": "major"
+    }
+   ],
+   "order_count": 23,
+   "first_order": "2000-12-14",
+   "latest_order": "2026-12-10"
   }
  ],
  "notable_judgments": [
+  {
+   "tid": 58875886,
+   "date": "2026-12-09",
+   "title": "Padmaraju S.L and Others vs Managing Director, B.M.T.C.",
+   "gist": "The Supreme Court set aside the Karnataka High Court's attribution of 40% contributory negligence to a deceased scooter rider hit from behind by a BMTC bus and restored the Tribunal's finding of 100% negligence against the bus driver, awarding Rs.33,38,000 with 6% interest (retaining the Pranay Sethi consortium enhancement).",
+   "topic": "Compensation method",
+   "link": "https://indiankanoon.org/doc/58875886/"
+  },
   {
    "tid": 199086973,
    "date": "2026-11-25",
@@ -3145,6 +3349,32 @@
    "link": "https://indiankanoon.org/doc/111523760/"
   },
   {
+   "id": "savelife-emergency-care-726-2024-20261211-0",
+   "case_id": "savelife-emergency-care-726-2024",
+   "order_date": "2026-12-11",
+   "order_tid": 163541000,
+   "directive": "The remaining 10 States (Andhra Pradesh, Assam, Goa, Jharkhand, Meghalaya, Rajasthan, Tamil Nadu, Telangana, Tripura and West Bengal) are granted one last opportunity to file their compliance affidavits, failing which their Chief Secretaries will be summoned to explain the non-compliance.",
+   "authority": "States / UTs",
+   "granted": "four weeks",
+   "due": "2027-01-08",
+   "theme": "institutions",
+   "case_title": "SaveLIFE Foundation v. Union of India (Emergency Care)",
+   "link": "https://indiankanoon.org/doc/163541000/"
+  },
+  {
+   "id": "savelife-emergency-care-726-2024-20261211-1",
+   "case_id": "savelife-emergency-care-726-2024",
+   "order_date": "2026-12-11",
+   "order_tid": 163541000,
+   "directive": "The Union of India is granted time to file its compliance affidavit regarding the interim directions issued on 26th May, 2026.",
+   "authority": "Union of India",
+   "granted": "four weeks",
+   "due": "2027-01-08",
+   "theme": "institutions",
+   "case_title": "SaveLIFE Foundation v. Union of India (Emergency Care)",
+   "link": "https://indiankanoon.org/doc/163541000/"
+  },
+  {
    "id": "phalodi-20260413-drone",
    "case_id": "phalodi-smwpc-9-2025",
    "order_date": "2026-04-13",
@@ -3344,7 +3574,7 @@
   }
  ],
  "new_this_refresh": [
-  "rajaseekaran-295-2012",
+  "oriental-insurance-2026",
   "savelife-emergency-care-726-2024"
  ]
 }

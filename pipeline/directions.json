@@ -871,6 +871,28 @@
       "granted": "four weeks",
       "due": "2026-10-20",
       "theme": "insurance"
+    },
+    {
+      "id": "savelife-emergency-care-726-2024-20261211-0",
+      "case_id": "savelife-emergency-care-726-2024",
+      "order_date": "2026-12-11",
+      "order_tid": 163541000,
+      "directive": "The remaining 10 States (Andhra Pradesh, Assam, Goa, Jharkhand, Meghalaya, Rajasthan, Tamil Nadu, Telangana, Tripura and West Bengal) are granted one last opportunity to file their compliance affidavits, failing which their Chief Secretaries will be summoned to explain the non-compliance.",
+      "authority": "States / UTs",
+      "granted": "four weeks",
+      "due": "2027-01-08",
+      "theme": "institutions"
+    },
+    {
+      "id": "savelife-emergency-care-726-2024-20261211-1",
+      "case_id": "savelife-emergency-care-726-2024",
+      "order_date": "2026-12-11",
+      "order_tid": 163541000,
+      "directive": "The Union of India is granted time to file its compliance affidavit regarding the interim directions issued on 26th May, 2026.",
+      "authority": "Union of India",
+      "granted": "four weeks",
+      "due": "2027-01-08",
+      "theme": "institutions"
     }
   ]
 }
