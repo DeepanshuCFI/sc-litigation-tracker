@@ -3,7 +3,7 @@
   "built": "2026-12-15",
   "source": "Indian Kanoon API (doctypes: supremecourt + scorders)",
   "raw_docs": 637,
-  "assigned_docs": 253
+  "assigned_docs": 230
  },
  "cases": [
   {
@@ -2061,161 +2061,8 @@
    ],
    "why_it_matters": "The Court is building a nationwide enforcement and oversight machinery — IG-headed SITs in every State/UT, standardised fraud referrals, and personally affirmed affidavits from every insurer's CMD/MD — covering claims from three years before 17.08.2026. It has also taken cognizance of reports that 75% of hit-and-run victims receive no compensation and directed SLSAs/DLSAs to run awareness camps and report to the Court every two months.",
    "latest_development": "2026-12-10: On 10.12.2026, the Bench of Justices Ahsanuddin Amanullah and Prasanna B. Varale directed that State/UT SITs on motor claim fraud be headed by an officer not below Inspector General of Police within two weeks (Odisha and Gujarat models as reference), required a standard referral proforma from the Amicus Curiae, ordered State-wise affidavits from every insurance company's CMD/MD on flagged, referred and MACT-negated fraudulent claims since 01.01.2023, and directed the Union to complete portal integration before the next date. It further requested SLSAs/DLSAs to hold awareness camps on the hit-and-run compensation scheme and report bi-monthly, accepted the unconditional apology of Zuno General Insurance's MD & CEO, and listed the matter on 11.02.2027.",
+   "next_listing": "11 February 2027 (per order of 2026-12-10)",
    "orders": [
-    {
-     "date": "2000-12-14",
-     "tid": 511064,
-     "link": "https://indiankanoon.org/doc/511064/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2001-04-04",
-     "tid": 190580,
-     "link": "https://indiankanoon.org/doc/190580/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2003-01-24",
-     "tid": 1283652,
-     "link": "https://indiankanoon.org/doc/1283652/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2006-08-22",
-     "tid": 1958693,
-     "link": "https://indiankanoon.org/doc/1958693/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2007-05-15",
-     "tid": 1859639,
-     "link": "https://indiankanoon.org/doc/1859639/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2008-04-29",
-     "tid": 822220,
-     "link": "https://indiankanoon.org/doc/822220/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2008-07-30",
-     "tid": 1228330,
-     "link": "https://indiankanoon.org/doc/1228330/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2009-02-18",
-     "tid": 627190,
-     "link": "https://indiankanoon.org/doc/627190/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2014-07-02",
-     "tid": 71393091,
-     "link": "https://indiankanoon.org/doc/71393091/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2015-09-29",
-     "tid": 193324348,
-     "link": "https://indiankanoon.org/doc/193324348/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2015-11-03",
-     "tid": 167733999,
-     "link": "https://indiankanoon.org/doc/167733999/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2016-10-03",
-     "tid": 58017016,
-     "link": "https://indiankanoon.org/doc/58017016/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2018-04-27",
-     "tid": 79552396,
-     "link": "https://indiankanoon.org/doc/79552396/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2020-08-06",
-     "tid": 154903150,
-     "link": "https://indiankanoon.org/doc/154903150/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2021-01-05",
-     "tid": 106405133,
-     "link": "https://indiankanoon.org/doc/106405133/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2022-09-06",
-     "tid": 44336863,
-     "link": "https://indiankanoon.org/doc/44336863/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2024-04-26",
-     "tid": 162545229,
-     "link": "https://indiankanoon.org/doc/162545229/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2024-12-11",
-     "tid": 140876169,
-     "link": "https://indiankanoon.org/doc/140876169/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2026-01-08",
-     "tid": 41746482,
-     "link": "https://indiankanoon.org/doc/41746482/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2026-02-24",
-     "tid": 25184003,
-     "link": "https://indiankanoon.org/doc/25184003/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2026-07-13",
-     "tid": 6593927,
-     "link": "https://indiankanoon.org/doc/6593927/",
-     "gist": "",
-     "significance": "routine"
-    },
-    {
-     "date": "2026-07-20",
-     "tid": 67856717,
-     "link": "https://indiankanoon.org/doc/67856717/",
-     "gist": "",
-     "significance": "routine"
-    },
     {
      "date": "2026-12-10",
      "tid": 193261850,
@@ -2224,8 +2071,8 @@
      "significance": "major"
     }
    ],
-   "order_count": 23,
-   "first_order": "2000-12-14",
+   "order_count": 1,
+   "first_order": "2026-12-10",
    "latest_order": "2026-12-10"
   }
  ],
@@ -3349,6 +3196,19 @@
    "link": "https://indiankanoon.org/doc/111523760/"
   },
   {
+   "id": "oriental-insurance-2026-20261210-0",
+   "case_id": "oriental-insurance-2026",
+   "order_date": "2026-12-10",
+   "order_tid": 193261850,
+   "directive": "The State/UT-level Special Investigation Team on fraudulent motor accident claims must be headed by an officer not below the rank of Inspector General of Police, with no variation or delegation; States/UTs that have not constituted the SIT, or whose SIT head is below that rank, are to comply.",
+   "authority": "States / UTs",
+   "granted": "two weeks",
+   "due": "2026-12-24",
+   "theme": "insurance",
+   "case_title": "The Oriental Insurance Co. Ltd. vs Tuni Pati & Ors.",
+   "link": "https://indiankanoon.org/doc/193261850/"
+  },
+  {
    "id": "savelife-emergency-care-726-2024-20261211-0",
    "case_id": "savelife-emergency-care-726-2024",
    "order_date": "2026-12-11",
@@ -3373,6 +3233,19 @@
    "theme": "institutions",
    "case_title": "SaveLIFE Foundation v. Union of India (Emergency Care)",
    "link": "https://indiankanoon.org/doc/163541000/"
+  },
+  {
+   "id": "oriental-insurance-2026-20261210-1",
+   "case_id": "oriental-insurance-2026",
+   "order_date": "2026-12-10",
+   "order_tid": 193261850,
+   "directive": "The Union of India (Ministry of Road Transport and Highways and Ministry of Finance) is to complete the integration of the various portals run and maintained by its departments before the next date of hearing, which the order fixes as 11 February 2027.",
+   "authority": "Union of India",
+   "granted": "before the next date (11 February 2027)",
+   "due": "2027-02-11",
+   "theme": "insurance",
+   "case_title": "The Oriental Insurance Co. Ltd. vs Tuni Pati & Ors.",
+   "link": "https://indiankanoon.org/doc/193261850/"
   },
   {
    "id": "phalodi-20260413-drone",

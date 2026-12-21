@@ -893,6 +893,28 @@
       "granted": "four weeks",
       "due": "2027-01-08",
       "theme": "institutions"
+    },
+    {
+      "id": "oriental-insurance-2026-20261210-0",
+      "case_id": "oriental-insurance-2026",
+      "order_date": "2026-12-10",
+      "order_tid": 193261850,
+      "directive": "The State/UT-level Special Investigation Team on fraudulent motor accident claims must be headed by an officer not below the rank of Inspector General of Police, with no variation or delegation; States/UTs that have not constituted the SIT, or whose SIT head is below that rank, are to comply.",
+      "authority": "States / UTs",
+      "granted": "two weeks",
+      "due": "2026-12-24",
+      "theme": "insurance"
+    },
+    {
+      "id": "oriental-insurance-2026-20261210-1",
+      "case_id": "oriental-insurance-2026",
+      "order_date": "2026-12-10",
+      "order_tid": 193261850,
+      "directive": "The Union of India (Ministry of Road Transport and Highways and Ministry of Finance) is to complete the integration of the various portals run and maintained by its departments before the next date of hearing, which the order fixes as 11 February 2027.",
+      "authority": "Union of India",
+      "granted": "before the next date (11 February 2027)",
+      "due": "2027-02-11",
+      "theme": "insurance"
     }
   ]
 }

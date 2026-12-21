@@ -570,7 +570,7 @@ const typeChip = c => {
   if (/suo motu/i.test(t)) return 'Suo Motu';
   if (/pil/i.test(t)) return 'PIL';
   if (/constitution bench|reference/i.test(t)) return 'Reference';
-  if (/slp/i.test(t)) return 'SLP';
+  if (/slp|special leave/i.test(t)) return 'SLP';
   if (/appeal/i.test(t)) return 'Appeal';
   return 'Writ';
 };

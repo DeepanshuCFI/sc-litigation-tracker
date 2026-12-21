@@ -304,12 +304,54 @@ def norm_title(t: str) -> str:
     return re.sub(r"\s+", " ", t).strip()
 
 
-def norm_pattern(title: str) -> str:
-    t = re.sub(r"\s+on\s+\d{1,2}\s+\w+,\s+\d{4}\s*$", "", title)
-    t = re.sub(r"[&.,]", "", t).lower()
-    t = re.sub(r"\s+(and|ors|anr|etc|others)\b", "", t)
-    t = re.sub(r"\s+", " ", t).strip()
-    return t.split(" vs ")[0].strip() or t[:40]
+# A party that is in court every week. Its name alone can never identify one
+# case: on 15 Dec 2026 the pattern "oriental insurance" pulled 22 unrelated
+# appeals (2000 to 2026) into the Tuni Pati fraudulent-claims matter.
+_REPEAT_LITIGANT = re.compile(
+    r"\b(insurance|assurance|union of india|state of|government|govt|corporation|municipal|"
+    r"authority|commissioner|police|ministry|department|transport|railway|bank|collector|board)\b")
+# One real case shows up under a few spellings of its title; a pattern that
+# matches more distinct titles than this is matching several cases.
+MAX_TITLES_PER_PATTERN = 3
+
+
+def load_index_titles() -> list:
+    """Normalised titles of every document already fetched, to test a new pattern against."""
+    p = ROOT / "data" / "raw" / "_index.json"
+    if not p.exists():
+        return []
+    return [norm_title(d.get("title", "")) for d in json.loads(p.read_text()).values()]
+
+
+def pattern_problem(pattern: str, index_titles: list) -> str:
+    """Why this pattern must not be used to match orders to a case; '' when it is fine."""
+    if len(pattern) < 8:
+        return "too short"
+    if " vs " not in pattern and _REPEAT_LITIGANT.search(pattern):
+        return "names a repeat litigant, not a case"
+    n = len({t for t in index_titles if pattern in t})
+    if n > MAX_TITLES_PER_PATTERN:
+        return f"already matches {n} different case titles"
+    return ""
+
+
+def safe_match_pattern(proposed: str, title: str, index_titles: list):
+    """Pick the pattern that will match this case's orders from now on.
+
+    Tries the classifier's proposal, then the petitioner's name, then the
+    respondent's, and keeps the first that identifies one case. If neither
+    party's name does (insurer v. State), the whole 'a vs b' title is used.
+    Returns (pattern, [(rejected pattern, why), ...])."""
+    nt = norm_title(title)
+    rejected = []
+    for cand in [(proposed or "").strip()] + [s.strip() for s in nt.split(" vs ", 1)]:
+        if not cand or cand not in nt or any(cand == r for r, _ in rejected):
+            continue
+        why = pattern_problem(cand, index_titles)
+        if not why:
+            return cand, rejected
+        rejected.append((cand, why))
+    return nt, rejected
 
 
 # An item that fails this many runs for a reason of its own (unreadable document,
@@ -398,6 +440,8 @@ def main() -> None:
     curation = json.loads(CURATION_PATH.read_text())
     changed = False
     new_case_ids = []
+    index_titles = load_index_titles()
+    texts = {}   # order text fetched this run, so an order is never paid for twice
 
     rule = curation["_comment"] if "inclusion" in curation.get("_comment", "") else ""
     inclusion_rule = (
@@ -415,7 +459,10 @@ def main() -> None:
         "\nGround every field in the document text provided — never invent case numbers, benches, or "
         "holdings. If a field is not determinable from the text, use 'unknown' or an empty string. "
         "Keep why_it_matters and gist to 1-2 sentences each, factual and specific. match_pattern must "
-        "be a lowercase substring of the case title (petitioner name) usable to match related orders. "
+        "be a lowercase substring of the case title that identifies THIS case alone: the name of the "
+        "party that is not a repeat litigant. Never an insurer, the Union of India, a State, a "
+        "corporation or an authority on its own (for 'Oriental Insurance Co Ltd vs Tuni Pati' it is "
+        "'tuni pati'). "
         "topics: one to three entries from the fixed list in the schema, for a case you would 'track' "
         "(empty list otherwise). precedent_topic: exactly one entry from the fixed list for a 'notable' "
         "judgment, describing the rule it sets (empty string otherwise). themes may be free text."
@@ -434,7 +481,7 @@ def main() -> None:
         if LLM_DOWN["reason"]:
             break  # don't pay IK for documents nobody can classify
         try:
-            text = doc_text(c["tid"])
+            text = texts[str(c["tid"])] = doc_text(c["tid"])
             result = ask(classify_system,
                          f"Document title: {c['title']}\nDate: {c['date']}\n\nFull text (may be truncated):\n{text}",
                          CLASSIFY_SCHEMA)
@@ -445,9 +492,11 @@ def main() -> None:
                 # match_pattern drives title-matching forever — sanity-check it
                 # against the source title so a hallucinated or over-broad
                 # pattern can't vacuum unrelated documents into the case
-                pattern = result["match_pattern"] or ""
-                if pattern not in norm_title(c["title"]) or len(pattern) < 8:
-                    pattern = norm_pattern(c["title"])
+                pattern, rejected = safe_match_pattern(result["match_pattern"], c["title"], index_titles)
+                if rejected:
+                    log.setdefault("match_pattern_overrides", []).append(
+                        {"tid": c["tid"], "title": c["title"], "used": pattern,
+                         "rejected": [{"pattern": r, "why": w} for r, w in rejected]})
                 cid = re.sub(r"[^a-z0-9]+", "-", pattern)[:40].strip("-") + f"-{c['date'][:4]}"
                 taken = {s["id"] for s in curation["tracked_cases"]}
                 while cid in taken:  # same-year name collision — never merge timelines silently
@@ -471,6 +520,15 @@ def main() -> None:
                 })
                 new_case_ids.append(cid)
                 changed = True
+                # The order that opened the case goes through the next step like
+                # any other, so its hearing date and its deadlines are recorded.
+                # (Until 21 Dec 2026 a new case started with neither.)
+                by_id[cid] = {"id": cid, "title": result["title"],
+                              "case_number": result["case_number"] or "(verify)",
+                              "orders": [{"date": c["date"], "tid": c["tid"]}]}
+                if str(c["tid"]) not in {str(o["tid"]) for o in pending["orders"]}:
+                    pending["orders"].append({"case": cid, "tid": c["tid"], "date": c["date"],
+                                              "queued": date.today().isoformat()})
             elif result["action"] == "notable":
                 nj = {"tid": c["tid"], "date": c["date"], "title": result["title"],
                       "gist": result["gist"]}
@@ -556,7 +614,7 @@ def main() -> None:
           superseded = any(o["date"] > newest["date"] and str(o["tid"]) not in queued_tids
                            for o in case["orders"])
           try:
-            text = doc_text(newest["tid"])
+            text = texts.get(str(newest["tid"])) or doc_text(newest["tid"])
             result = ask(gist_system,
                          f"Case: {case['title']} ({case['case_number']})\nOrder date: {newest['date']}\n\nOrder text:\n{text}",
                          GIST_SCHEMA)
