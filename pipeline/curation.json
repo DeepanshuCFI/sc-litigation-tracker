@@ -20,7 +20,7 @@
         "pedestrian safety"
       ],
       "why_it_matters": "The master road-safety PIL, filed by orthopaedic surgeon Dr. S. Rajaseekaran. Created the SC Committee on Road Safety (22 Apr 2014), forced state road-safety policies and lead agencies (30 Nov 2017), produced the Jan 2024 hit-and-run compensation directions, and is now driving vehicle-tracking and speed-governor enforcement.",
-      "latest_development": "On 2 December 2026, the Registrar allowed two unregistered applications (I.A.D. Nos. 300087/2025 and 300088/2025) to be withdrawn in terms of a letter dated 20 November 2026.",
+      "latest_development": "On 16 December 2026 the Court called the States' response to its road-safety directions 'highly disappointing' and gave all State Governments three months to notify rules under Sections 138(1A) and 210-D of the Motor Vehicles Act, failing which it may proceed in contempt and call Chief Secretaries in person; the matter is listed on 24 February 2027.",
       "order_notes": {
         "2014-04-22": {
           "gist": "Constituted the Supreme Court Committee on Road Safety (Justice K.S. Radhakrishnan) with directions to states on implementation reporting.",
@@ -61,6 +61,10 @@
         "2026-10-16": {
           "gist": "Two contempt petitions heard by Justices Pardiwala and Viswanathan. (1) Annual road-accident reports: the applicant says MoRTH has not complied with the 17 April 2025 direction to publish each annual report within six months of the year's end; notice issued, returnable 25 November 2026, and the Union must explain why and say what it proposes. (2) Interim relief under Section 164A: the ASG told the Court that MoRTH has framed the 'Compensation to Victims (Interim Relief) Scheme, 2026', circulated to States on 23 February 2026. The amicus and the applicant said they had not known of it, and that it covers only insured vehicles. The Union must take instructions on uninsured vehicles, publish the Scheme in the Official Gazette at the earliest (it is a statutory scheme under Section 212), give it wide publicity, say by the next date how it will be made operational, and respond to the applicant's suggestions: quarterly district-wise MACT pendency and unpaid-award data published by MoRTH, and better infrastructure for Claims Tribunals, especially in Uttar Pradesh where claims average more than five years. Notice also issued on I.A. 18487/2026. Listed with the main matter on 25 November 2026 at 2 PM.",
           "significance": "major"
+        },
+        "2026-12-16": {
+          "gist": "Justices Pardiwala and Viswanathan said the information received from most State Governments on the Court's road-safety directions was 'highly disappointing'. All State Governments must formulate and notify rules under Sections 138(1A) and 210-D of the Motor Vehicles Act within three months; the Court said it may otherwise proceed in contempt and require the Chief Secretary concerned to appear in person. Interim relief under Section 164A: the ASG stated that the Compensation to Victims (Interim Relief) Scheme, 2026 will be notified in the Official Gazette within three weeks, and the Union of India, GIC and NIC were directed to make it functional in all respects within 8 to 12 weeks. The Union is to examine interim compensation where the vehicle is uninsured. Road accident data: the order records 1,84,769 road deaths in 2025, 506 a day, and asks the Union to respond to suggestions on annual and district-wise reporting. Also: States and UTs are to respond on VLTD command centres and panic buttons; the two remaining works at the Delhi High Court crossing are to be finished within 10 days; the BMC is to respond on pedestrian network mapping and master pedestrian plans. Listed on 24 February 2027 at 3 pm.",
+          "significance": "major"
         }
       },
       "topics": [
@@ -69,7 +73,16 @@
         "institutions",
         "victim compensation",
         "pedestrian safety"
-      ]
+      ],
+      "manual_orders": [
+        {
+          "date": "2026-12-16",
+          "link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf",
+          "source": "Supreme Court of India website",
+          "added": "2026-12-21"
+        }
+      ],
+      "next_listing": "24 February 2027 (per order of 2026-12-16)"
     },
     {
       "id": "phalodi-smwpc-9-2025",

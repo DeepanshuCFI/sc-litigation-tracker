@@ -38,6 +38,31 @@ def collapse_by_date(hits: list) -> dict:
     return by_date
 
 
+def build_timeline(spec: dict, by_date: dict, existing: dict) -> list:
+    """A case's orders, oldest first: Indian Kanoon's documents plus any order
+    added by hand from the Supreme Court's own site (`manual_orders` in
+    curation.json: date, link, source). Indian Kanoon publishes some orders days
+    after the Court uploads them; the hand-added entry fills that gap and gives
+    way to the Indian Kanoon document for the same date once it arrives, so the
+    order count does not change and the hand-written summary is kept."""
+    notes = spec.get("order_notes", {})
+    manual = {m["date"]: m for m in spec.get("manual_orders", [])}
+    orders = []
+    for dt in sorted(set(by_date) | set(manual)):
+        prev = existing.get((spec["id"], dt), {})
+        note = notes.get(dt, {})
+        if dt in by_date:
+            tid = by_date[dt]["tid"]
+            order = {"date": dt, "tid": tid, "link": f"https://indiankanoon.org/doc/{tid}/"}
+        else:
+            order = {"date": dt, "tid": None, "link": manual[dt]["link"], "manual": True,
+                     "source": manual[dt].get("source", "Supreme Court of India")}
+        order["gist"] = note.get("gist") or prev.get("gist", "")
+        order["significance"] = note.get("significance") or prev.get("significance", "routine")
+        orders.append(order)
+    return orders
+
+
 def clean(t: str) -> str:
     return re.sub(r"<[^>]+>", "", t or "")
 
@@ -66,22 +91,9 @@ def main() -> None:
         ]
         for d in hits:
             assigned_tids.add(str(d["tid"]))
-        by_date = collapse_by_date(hits)
-        notes = spec.get("order_notes", {})
-        orders = []
-        for dt in sorted(by_date):
-            d = by_date[dt]
-            prev = existing.get((spec["id"], dt), {})
-            note = notes.get(dt, {})
-            orders.append({
-                "date": dt,
-                "tid": d["tid"],
-                "link": f"https://indiankanoon.org/doc/{d['tid']}/",
-                "gist": note.get("gist") or prev.get("gist", ""),
-                "significance": note.get("significance") or prev.get("significance", "routine"),
-            })
+        orders = build_timeline(spec, collapse_by_date(hits), existing)
         case = {k: v for k, v in spec.items()
-                if k not in ("match", "date_min", "date_max", "order_notes")}
+                if k not in ("match", "date_min", "date_max", "order_notes", "manual_orders")}
         case["orders"] = orders
         case["order_count"] = len(orders)
         case["first_order"] = orders[0]["date"] if orders else None
@@ -108,7 +120,9 @@ def main() -> None:
             directions.append({
                 **d,
                 "case_title": case_titles.get(d.get("case_id"), d.get("case_id", "")),
-                "link": f"https://indiankanoon.org/doc/{d['order_tid']}/" if d.get("order_tid") else None,
+                # order_link: an order read from the Court's own site, not yet on Indian Kanoon
+                "link": (f"https://indiankanoon.org/doc/{d['order_tid']}/" if d.get("order_tid")
+                         else d.get("order_link")),
             })
         directions.sort(key=lambda x: (x.get("due") or "9999-99-99"))
 

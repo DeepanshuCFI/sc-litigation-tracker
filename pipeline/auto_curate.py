@@ -395,7 +395,9 @@ def enqueue_report(pending: dict, report: dict, by_id: dict) -> None:
             continue
         # every order added this refresh, not just the newest: after court
         # vacations a case routinely gains 2+ orders in one window
-        for o in case["orders"][-max(1, counts.get(cid, 1)):]:
+        # hand-added orders are already curated and have no Indian Kanoon text to fetch
+        fetched = [o for o in case["orders"] if not o.get("manual")]
+        for o in fetched[-max(1, counts.get(cid, 1)):]:
             if str(o["tid"]) not in have:
                 pending["orders"].append({"case": cid, "tid": o["tid"], "date": o["date"],
                                           "queued": today})

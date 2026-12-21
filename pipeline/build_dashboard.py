@@ -727,7 +727,7 @@ function renderLedger(){
     const link = d.link ? `<a href="${d.link}" target="_blank" rel="noopener">Read order ↗</a>` : '';
     const standing = d.historical ? `<span class="dpill ongoing">Standing since ${(d.order_date||'').slice(0,4)}</span>` : '';
     const events = (d.compliance_events||[]).map(e=>
-      `<div class="devent"><b>${fmt(e.date)}</b> — ${e.note}${e.tid?` <a href="https://indiankanoon.org/doc/${e.tid}/" target="_blank" rel="noopener">order ↗</a>`:''}</div>`).join('');
+      `<div class="devent"><b>${fmt(e.date)}</b> — ${e.note}${(e.tid||e.link)?` <a href="${e.tid?`https://indiankanoon.org/doc/${e.tid}/`:e.link}" target="_blank" rel="noopener">order ↗</a>`:''}</div>`).join('');
     const note = d.status_note ? `<div class="dnote">${d.status_note}</div>` : '';
     return `<div class="dcard" id="dir-${d.id}">
       <div class="dcard-head">

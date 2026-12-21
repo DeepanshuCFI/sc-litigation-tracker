@@ -22,7 +22,7 @@
     "pedestrian safety"
    ],
    "why_it_matters": "The master road-safety PIL, filed by orthopaedic surgeon Dr. S. Rajaseekaran. Created the SC Committee on Road Safety (22 Apr 2014), forced state road-safety policies and lead agencies (30 Nov 2017), produced the Jan 2024 hit-and-run compensation directions, and is now driving vehicle-tracking and speed-governor enforcement.",
-   "latest_development": "On 2 December 2026, the Registrar allowed two unregistered applications (I.A.D. Nos. 300087/2025 and 300088/2025) to be withdrawn in terms of a letter dated 20 November 2026.",
+   "latest_development": "On 16 December 2026 the Court called the States' response to its road-safety directions 'highly disappointing' and gave all State Governments three months to notify rules under Sections 138(1A) and 210-D of the Motor Vehicles Act, failing which it may proceed in contempt and call Chief Secretaries in person; the matter is listed on 24 February 2027.",
    "topics": [
     "post-crash care",
     "enforcement",
@@ -30,6 +30,7 @@
     "victim compensation",
     "pedestrian safety"
    ],
+   "next_listing": "24 February 2027 (per order of 2026-12-16)",
    "orders": [
     {
      "date": "2014-02-18",
@@ -688,11 +689,20 @@
      "link": "https://indiankanoon.org/doc/89878274/",
      "gist": "",
      "significance": "routine"
+    },
+    {
+     "date": "2026-12-16",
+     "tid": null,
+     "link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf",
+     "manual": true,
+     "source": "Supreme Court of India website",
+     "gist": "Justices Pardiwala and Viswanathan said the information received from most State Governments on the Court's road-safety directions was 'highly disappointing'. All State Governments must formulate and notify rules under Sections 138(1A) and 210-D of the Motor Vehicles Act within three months; the Court said it may otherwise proceed in contempt and require the Chief Secretary concerned to appear in person. Interim relief under Section 164A: the ASG stated that the Compensation to Victims (Interim Relief) Scheme, 2026 will be notified in the Official Gazette within three weeks, and the Union of India, GIC and NIC were directed to make it functional in all respects within 8 to 12 weeks. The Union is to examine interim compensation where the vehicle is uninsured. Road accident data: the order records 1,84,769 road deaths in 2025, 506 a day, and asks the Union to respond to suggestions on annual and district-wise reporting. Also: States and UTs are to respond on VLTD command centres and panic buttons; the two remaining works at the Delhi High Court crossing are to be finished within 10 days; the BMC is to respond on pedestrian network mapping and master pedestrian plans. Listed on 24 February 2027 at 3 pm.",
+     "significance": "major"
     }
    ],
-   "order_count": 94,
+   "order_count": 95,
    "first_order": "2014-02-18",
-   "latest_order": "2026-12-02"
+   "latest_order": "2026-12-16"
   },
   {
    "id": "phalodi-smwpc-9-2025",
@@ -3007,6 +3017,11 @@
      "date": "2026-09-28",
      "tid": 167843106,
      "note": "The amicus wrote to the Delhi Chief Secretary on 19 September 2026 and received no reply. The Court reminded the Chief Secretary of the directions, ordered a compliance report, and said he must remain personally present on 25 November 2026 if the work is not done."
+    },
+    {
+     "date": "2026-12-16",
+     "link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf",
+     "note": "The amicus reported that after a joint site visit on 22 October 2026 the works were taken up, and the pedestrian signal wait was cut from 240 to 150 seconds. Two works remain: one more red light and grills in the median. The Court gave 10 days from 16 December 2026 to finish both."
     }
    ],
    "case_title": "S. Rajaseekaran v. Union of India",
@@ -3153,6 +3168,13 @@
    "granted": "before the next hearing (25 Nov 2026)",
    "due": "2026-11-25",
    "theme": "pedestrian safety",
+   "compliance_events": [
+    {
+     "date": "2026-12-16",
+     "link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf",
+     "note": "The BMC filed an affidavit with reports on footpaths improved in Phases I and II (95 road stretches in the City division). The applicant said this was repair work, not the mapping and master plan asked for; the Court called on the BMC to respond on those two reliefs by the next date."
+    }
+   ],
    "case_title": "S. Rajaseekaran v. Union of India",
    "link": "https://indiankanoon.org/doc/167843106/"
   },
@@ -3179,6 +3201,15 @@
    "granted": "notice returnable 25 Nov 2026",
    "due": "2026-11-25",
    "theme": "institutions",
+   "status": "complied",
+   "status_note": "The order of 16 December 2026 records that the Union filed its reply to the contempt petition: Road Accidents in India 2024 was published on 11 June 2026, and the 2025 report was to be made available by 12 December 2026. The amicus told the Court that the 2025 data has now been uploaded.",
+   "compliance_events": [
+    {
+     "date": "2026-12-16",
+     "link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf",
+     "note": "Reply on record; the Court asked the Union to look into further suggestions on how accident data is published and to respond."
+    }
+   ],
    "case_title": "S. Rajaseekaran v. Union of India",
    "link": "https://indiankanoon.org/doc/111523760/"
   },
@@ -3207,6 +3238,20 @@
    "theme": "insurance",
    "case_title": "The Oriental Insurance Co. Ltd. vs Tuni Pati & Ors.",
    "link": "https://indiankanoon.org/doc/193261850/"
+  },
+  {
+   "id": "rajaseekaran-20261216-delhi-hc-crossing",
+   "case_id": "rajaseekaran-295-2012",
+   "order_date": "2026-12-16",
+   "order_tid": null,
+   "order_link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf",
+   "directive": "Install one more red light to stop traffic and erect grills in the median at the pedestrian crossing near the Delhi High Court and the Zoological Garden; the ASG appearing for the NCT of Delhi is to see that both pending works are completed and the Court is informed on the next date.",
+   "authority": "Delhi Government",
+   "granted": "10 days",
+   "due": "2026-12-26",
+   "theme": "pedestrian safety",
+   "case_title": "S. Rajaseekaran v. Union of India",
+   "link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf"
   },
   {
    "id": "savelife-emergency-care-726-2024-20261211-0",
@@ -3246,6 +3291,62 @@
    "theme": "insurance",
    "case_title": "The Oriental Insurance Co. Ltd. vs Tuni Pati & Ors.",
    "link": "https://indiankanoon.org/doc/193261850/"
+  },
+  {
+   "id": "rajaseekaran-20261216-compliance-statement",
+   "case_id": "rajaseekaran-295-2012",
+   "order_date": "2026-12-16",
+   "order_tid": null,
+   "order_link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf",
+   "directive": "Make a positive statement on how the Court's directions on footpaths, pedestrian crossings, helmets, wrong-lane driving, speed governors and speed-limiting devices, VLTDs, electronic monitoring, recovery of fines and overloading have been complied with.",
+   "authority": "States / UTs",
+   "granted": "by the next hearing (24 Feb 2027)",
+   "due": "2027-02-24",
+   "theme": "enforcement",
+   "case_title": "S. Rajaseekaran v. Union of India",
+   "link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf"
+  },
+  {
+   "id": "rajaseekaran-20261216-bmc-pedestrian-plan",
+   "case_id": "rajaseekaran-295-2012",
+   "order_date": "2026-12-16",
+   "order_tid": null,
+   "order_link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf",
+   "directive": "Respond on the two main reliefs sought by the Mumbai Mobility Forum: geospatial mapping of the entire pedestrian network, identifying existing footpaths and missing links, and comprehensive city-wide Master Pedestrian Plans.",
+   "authority": "BMC (Mumbai)",
+   "granted": "by the next hearing (24 Feb 2027)",
+   "due": "2027-02-24",
+   "theme": "pedestrian safety",
+   "case_title": "S. Rajaseekaran v. Union of India",
+   "link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf"
+  },
+  {
+   "id": "rajaseekaran-20261216-164a-functional",
+   "case_id": "rajaseekaran-295-2012",
+   "order_date": "2026-12-16",
+   "order_tid": null,
+   "order_link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf",
+   "directive": "Take all steps to make the Compensation to Victims (Interim Relief) Scheme, 2026 functional in all respects; the Union of India is to place a compliance report before the Court by the next date of hearing. Addressed in the order to the 'Union of India / GIC / NIC'.",
+   "authority": "Union of India",
+   "granted": "8 to 12 weeks",
+   "due": "2027-03-10",
+   "theme": "victim compensation",
+   "case_title": "S. Rajaseekaran v. Union of India",
+   "link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf"
+  },
+  {
+   "id": "rajaseekaran-20261216-state-rules",
+   "case_id": "rajaseekaran-295-2012",
+   "order_date": "2026-12-16",
+   "order_tid": null,
+   "order_link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf",
+   "directive": "Formulate and notify rules under Section 138(1A) and Section 210-D of the Motor Vehicles Act 'without fail'. The Court said that a State that has not done so when the matter is next taken up may face contempt proceedings and its Chief Secretary may be asked to be personally present.",
+   "authority": "States / UTs",
+   "granted": "three months",
+   "due": "2027-03-16",
+   "theme": "pedestrian safety",
+   "case_title": "S. Rajaseekaran v. Union of India",
+   "link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf"
   },
   {
    "id": "phalodi-20260413-drone",
@@ -3391,8 +3492,45 @@
    "due": null,
    "theme": "victim compensation",
    "status": "ongoing",
+   "compliance_events": [
+    {
+     "date": "2026-12-16",
+     "link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf",
+     "note": "The Union's affidavit of 20 November 2026 said Gazette publication was not required, and the Court noted that the Scheme was still unpublished. The ASG then stated, on instructions, that the Scheme will be notified in the Official Gazette within three weeks."
+    }
+   ],
    "case_title": "S. Rajaseekaran v. Union of India",
    "link": "https://indiankanoon.org/doc/111523760/"
+  },
+  {
+   "id": "rajaseekaran-20261216-vltd-command-centres",
+   "case_id": "rajaseekaran-295-2012",
+   "order_date": "2026-12-16",
+   "order_tid": null,
+   "order_link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf",
+   "directive": "Respond on the installation of Command Centres, the State backend that receives signals from Vehicle Location Tracking Devices in public service vehicles, and of panic buttons within the devices.",
+   "authority": "States / UTs",
+   "granted": "at the earliest",
+   "due": null,
+   "theme": "enforcement",
+   "status": "ongoing",
+   "case_title": "S. Rajaseekaran v. Union of India",
+   "link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf"
+  },
+  {
+   "id": "rajaseekaran-20261216-accident-data-suggestions",
+   "case_id": "rajaseekaran-295-2012",
+   "order_date": "2026-12-16",
+   "order_tid": null,
+   "order_link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf",
+   "directive": "Look into the suggestions placed before the Court on road accident data (the annual report by 30 June each year, monthly and district-wise reports, revised data formats, and targets to halve road deaths and serious injuries by 2030) and give a response.",
+   "authority": "Union of India",
+   "granted": "immediately",
+   "due": null,
+   "theme": "institutions",
+   "status": "ongoing",
+   "case_title": "S. Rajaseekaran v. Union of India",
+   "link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf"
   }
  ],
  "borderline_excluded": [
@@ -3448,6 +3586,7 @@
  ],
  "new_this_refresh": [
   "oriental-insurance-2026",
+  "rajaseekaran-295-2012",
   "savelife-emergency-care-726-2024"
  ]
 }
