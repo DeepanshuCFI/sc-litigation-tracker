@@ -6,8 +6,11 @@ section wrapper (max-w-7xl, px-6/10, py-24/32), background rotation
 (background -> brand-lite -> brand), section anatomy (eyebrow -> two-line H2 ->
 lead -> grid), Montserrat + Geist only, semantic color tokens only (all tints
 via color-mix from :root tokens — never hardcode a color below :root).
-The docket is split into three sections: PIL & Writs / Suo Motu / Appeals &
-References — cases self-sort by case_type.
+The docket is split into three Supreme Court sections: PIL & Writs / Suo Motu /
+Appeals & References — cases self-sort by case_type. A case whose `court` is
+not the Supreme Court goes to a fourth section, High Courts, with its own
+directions listed on the case; those stay out of the Supreme Court ledger and
+out of every headline count.
 
 Settled design decision (Deepanshu, 7 Jul 2026): card radius is 16px — the
 real rendering of the spec's `rounded-2xl` class on the Tailwind stack that
@@ -146,6 +149,14 @@ a.stat:hover{text-decoration:none}
 .case .why{margin-top:16px;font-size:15px;color:var(--muted);max-width:900px}
 .case .latest{margin-top:16px;border-left:3px solid var(--brand);background:var(--brand-lite);border-radius:0 12px 12px 0;padding:12px 16px;font-size:14px}
 .case .latest b{font-family:Montserrat;font-size:11px;font-weight:700;letter-spacing:.15em;color:var(--brand);display:block;margin-bottom:4px}
+.chip-court{font-family:Montserrat;font-size:10.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;border-radius:9999px;padding:6px 14px;background:var(--white);border:1px solid var(--border);color:var(--dark);white-space:nowrap}
+.hcdirs{margin-top:16px;border:1px solid var(--border);border-radius:12px;padding:16px 18px 4px;background:var(--white)}
+.hcdirs h4{font-family:Montserrat;font-size:11px;font-weight:700;letter-spacing:.15em;text-transform:uppercase;color:var(--brand)}
+.hcdir{padding:14px 0;border-top:1px solid var(--border)}
+.hcdirs h4 + .hcdir{border-top:0}
+.hcdir .dcard-head{align-items:flex-start}
+.hcdir .dmeta{margin-top:10px}
+.osrc{color:var(--muted);font-size:12.5px}
 .themes{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
 .theme{font-size:12px;border:1px solid var(--border);background:var(--white);color:var(--muted);border-radius:9999px;padding:4px 12px}
 .toggle{margin-top:16px;font-family:Montserrat;font-size:12px;font-weight:600;letter-spacing:.08em;color:var(--brand);background:none;border:none;cursor:pointer;padding:8px 0;min-height:44px}
@@ -360,6 +371,7 @@ footer{border-top:1px solid var(--border);background:var(--white)}
       <a class="jn" data-nav="docket" href="#docket">PIL &amp; Writs <span class="n" data-n="pil"></span></a>
       <a class="jn" data-nav="suo-motu" href="#suo-motu">Suo Motu <span class="n" data-n="suo"></span></a>
       <a class="jn" data-nav="appeals" href="#appeals">Appeals <span class="n" data-n="app"></span></a>
+      <a class="jn" data-nav="high-courts" href="#high-courts">High Courts <span class="n" data-n="hc"></span></a>
       <a class="jn" data-nav="precedents" href="#precedents">Precedents <span class="n" data-n="nj"></span></a>
       <a class="jn" data-nav="watchlist" href="#watchlist">Watchlist</a>
     </nav>
@@ -391,6 +403,7 @@ footer{border-top:1px solid var(--border);background:var(--white)}
     <a class="jn" data-nav="docket" href="#docket">PIL &amp; Writs <span class="n" data-n="pil"></span></a>
     <a class="jn" data-nav="suo-motu" href="#suo-motu">Suo Motu <span class="n" data-n="suo"></span></a>
     <a class="jn" data-nav="appeals" href="#appeals">Appeals <span class="n" data-n="app"></span></a>
+      <a class="jn" data-nav="high-courts" href="#high-courts">High Courts <span class="n" data-n="hc"></span></a>
     <a class="jn" data-nav="precedents" href="#precedents">Precedents <span class="n" data-n="nj"></span></a>
     <a class="jn" data-nav="watchlist" href="#watchlist">Watchlist</a>
   </div>
@@ -460,7 +473,7 @@ footer{border-top:1px solid var(--border);background:var(--white)}
       <input class="search" id="search" type="search" placeholder="Search cases, directions and judgments…" autocomplete="off" data-q>
     </div>
     <div class="tchips" id="theme-chips"></div>
-    <p class="fnote">Status and topic filters apply across all three docket sections below. Search covers the whole page: directions, cases and judgments.</p>
+    <p class="fnote">Status and topic filters apply across all the docket sections below. Search covers the whole page: directions, cases and judgments.</p>
     <div class="group-top" style="margin-top:36px"><div></div><div class="gcount"><div class="num" id="count-pil"></div><div class="lbl">petitions</div></div></div>
     <div class="case-list" id="list-pil"></div>
   </div>
@@ -491,6 +504,21 @@ footer{border-top:1px solid var(--border);background:var(--white)}
       <div class="gcount"><div class="num" id="count-app"></div><div class="lbl">appeals &amp; references</div></div>
     </div>
     <div class="case-list" id="list-app"></div>
+  </div>
+</section>
+
+<section class="sect bg-lite" id="high-courts">
+  <div class="wrap">
+    <div class="group-top">
+      <div style="max-width:760px">
+        <span class="eyebrow">The Docket · 04 · High Courts</span>
+        <h2 class="h2">When a High Court acts<br><span class="accent">on its own motion.</span></h2>
+        <p class="lead">High Courts also take up road deaths without waiting for a petition, and they can call a State's own officers to answer hearing after hearing. This section follows a short, hand-picked list of such suo motu matters. It is not a survey of every High Court.</p>
+      </div>
+      <div class="gcount"><div class="num" id="count-hc"></div><div class="lbl">High Court matters</div></div>
+    </div>
+    <p class="ledger-note">What each High Court asked for is listed on its case below, with the date it set. These directions are not counted in the Accountability Ledger above, which covers the Supreme Court only. "Deadline passed" means the same here as there: the date has gone by and the orders we hold do not record compliance. It is not a finding that the government failed.</p>
+    <div class="case-list" id="list-hc"></div>
   </div>
 </section>
 
@@ -561,6 +589,11 @@ const $ = s => document.querySelector(s);
 const fmt = d => d ? new Date(d+'T00:00:00').toLocaleDateString('en-IN',{day:'numeric',month:'short',year:'numeric'}) : '—';
 
 // classification
+// A case with no court named is a Supreme Court case. High Court cases have
+// their own section and stay out of every Supreme Court count on the page.
+const isHC = c => !/supreme court/i.test(c.court || 'Supreme Court of India');
+const SC_CASES = DB.cases.filter(c => !isHC(c));
+const HC_CASES = DB.cases.filter(isHC);
 const isSuo = c => /suo motu/i.test(c.case_type||'');
 // appeals outrank the writ keyword: "Civil Appeal (from writ petition...)" is an appeal
 const isApp = c => !isSuo(c) && /appeal|slp|special leave|reference/i.test(c.case_type||'');
@@ -576,10 +609,10 @@ const typeChip = c => {
 };
 
 // hero stats
-const live = DB.cases.filter(c=>c.status==='pending').length;
-const mon  = DB.cases.filter(c=>c.status==='monitoring').length;
-const disp = DB.cases.filter(c=>c.status==='disposed').length;
-const orders = DB.cases.reduce((n,c)=>n+c.order_count,0);
+const live = SC_CASES.filter(c=>c.status==='pending').length;
+const mon  = SC_CASES.filter(c=>c.status==='monitoring').length;
+const disp = SC_CASES.filter(c=>c.status==='disposed').length;
+const orders = SC_CASES.reduce((n,c)=>n+c.order_count,0);
 $('#last-refresh').textContent = fmt(DB.meta.built);
 // stroke icon set (lucide-style) for stat-tile chips — the CFI People pattern
 const ICONS = {
@@ -598,7 +631,9 @@ const chip = (icon,tone)=>`<div class="ic ic-${tone}" aria-hidden="true"><svg vi
 // (the hero tiles are filled in further down, once the ledger's numbers exist)
 
 // ===== Accountability Ledger =====
-const DIRS = DB.directions || [];
+// the ledger is the Supreme Court's; a High Court's directions sit on its case
+const DIRS = (DB.directions || []).filter(d => !isHC(d));
+const HC_DIRS = (DB.directions || []).filter(isHC);
 const SMETA = {
   overdue:   {label:'Deadline passed',          cls:'overdue',  rank:0},
   missed:    {label:'Non-compliance recorded',  cls:'missed',   rank:0},
@@ -641,6 +676,7 @@ function dstatus(d){
   return 'upcoming';
 }
 DIRS.forEach(d => d._st = dstatus(d));
+HC_DIRS.forEach(d => d._st = dstatus(d));
 
 // stat strip
 const nOver = DIRS.filter(d=>d._st==='overdue'||d._st==='missed').length;
@@ -662,7 +698,7 @@ $('#stats').innerHTML = [
   [nOver,'court deadlines passed, compliance not confirmed','red','alert','red','overdue'],
   [nMissed,'of those recorded by the Court as not met','red','alert','red','overdue'],
   [nDone,'directions confirmed complied','green','done','green','complied'],
-  [DB.cases.length,`systemic cases tracked · ${live} pending, ${mon} monitored`,'','scale','blue',null],
+  [SC_CASES.length,`systemic cases tracked · ${live} pending, ${mon} monitored`,'','scale','blue',null],
   [orders,'orders indexed','','file','blue',null],
   [DB.notable_judgments.length,'precedent judgments','','bookmark','blue',null],
 ].filter(r => !(r[1].startsWith('of those') && !r[0])).map(([n,l,c,i,t,ls])=> ls
@@ -811,7 +847,7 @@ function parseListing(s){
       <div class="udate">${fmt(g.date)}<span class="udays">· ${rel}</span></div>
       <div class="ukinds">${kinds}</div>
       ${c.id ? `<a class="ucase" href="#case-${c.id}">${title}</a>` : `<span class="ucase">${title}</span>`}
-      ${c.case_number && !/verify/i.test(c.case_number) ? `<div class="usub2">${c.case_number}</div>` : ''}
+      ${c.case_number && !/verify/i.test(c.case_number) ? `<div class="usub2">${isHC(c) ? c.court+' · ' : ''}${c.case_number}</div>` : (isHC(c) ? `<div class="usub2">${c.court}</div>` : '')}
       ${lines ? `<ul class="udue" aria-label="Deadlines falling due">${lines}</ul>${more}` : ''}
     </div>`;
   }).join('');
@@ -849,7 +885,7 @@ function revealHash(){
 // "Coming up" deadline cards and permalinks point at #dir-<id> on this same page
 window.addEventListener('hashchange', revealHash);
 // scroll spy (Parliament Watch pattern): highlight the section in view on both navs
-const NAV_IDS = ['ledger','docket','suo-motu','appeals','precedents','watchlist'];
+const NAV_IDS = ['ledger','docket','suo-motu','appeals','high-courts','precedents','watchlist'];
 function spy(){
   let cur = null;
   for(const id of NAV_IDS){
@@ -919,9 +955,10 @@ document.addEventListener('click', e => {
 const setN = (k,v) => document.querySelectorAll(`[data-n="${k}"]`).forEach(e => e.textContent = v);
 setN('ledger', DIRS.length);
 setN('nj', DB.notable_judgments.length);
-setN('pil', DB.cases.filter(isPil).length);
-setN('suo', DB.cases.filter(isSuo).length);
-setN('app', DB.cases.filter(c=>!isPil(c)&&!isSuo(c)).length);
+setN('pil', SC_CASES.filter(isPil).length);
+setN('suo', SC_CASES.filter(isSuo).length);
+setN('app', SC_CASES.filter(c=>!isPil(c)&&!isSuo(c)).length);
+setN('hc', HC_CASES.length);
 
 // Topic chips: a fixed list (pipeline/auto_curate.py CASE_TOPICS), shown in this
 // order. The finer free-form tags stay on each case card and in search.
@@ -954,19 +991,36 @@ function renderCase(c, newSet){
   const shownFirst = o => o.significance==='major' || o.gist || recent.has(o.tid);
   const nProc = c.orders.filter(o=>!shownFirst(o)).length;
   const fold = c.orders.length > 12 && nProc > 0;
+  const hc = isHC(c);
   const rows=c.orders.slice().reverse().map(o=>`
     <div class="trow ${o.significance==='major'?'major':''}${fold && !shownFirst(o)?' proc':''}">
       <div class="dot"></div>
       <div class="tdate">${fmt(o.date)}</div>
-      <div class="tbody">${o.gist?`<span class="gist">${o.gist}</span> `:''}<a href="${o.link}" target="_blank" rel="noopener">Read order ↗</a></div>
+      <div class="tbody">${o.gist?`<span class="gist">${o.gist}</span> `:''}<a href="${o.link}" target="_blank" rel="noopener">Read order ↗</a>${hc && o.manual && o.source?` <span class="osrc">(${o.source})</span>`:''}</div>
     </div>`).join('');
-  const showLabel = `Show ${nProc} procedural order${nProc===1?'':'s'} (listings, extensions, exemptions)`;
+  // A High Court case added after it began has earlier orders nobody has
+  // summarised yet. They are not known to be procedural, so do not call them that.
+  const showLabel = hc
+    ? `Show ${nProc} more order${nProc===1?'':'s'} (not yet summarised)`
+    : `Show ${nProc} procedural order${nProc===1?'':'s'} (listings, extensions, exemptions)`;
   const tail = fold
     ? `<button class="tl-more" type="button" data-tlmore="${c.id}" data-show="${showLabel}" aria-expanded="false" aria-controls="tl-${c.id}">${showLabel}</button>`
-    : (routine>0?`<div class="tmore">${majors.length} orders summarised above are marked significant; the remaining ${routine} are procedural (listings, extensions, exemptions).</div>`:'');
+    : (routine>0 && !hc?`<div class="tmore">${majors.length} orders summarised above are marked significant; the remaining ${routine} are procedural (listings, extensions, exemptions).</div>`:'');
+  const dirs = hc ? HC_DIRS.filter(d => d.case_id===c.id)
+    .sort((a,b)=>(b.order_date||'').localeCompare(a.order_date||'') || a.id.localeCompare(b.id)) : [];
+  const dirBlock = dirs.length ? `<div class="hcdirs"><h4>What the Court asked for, and by when</h4>${dirs.map(d=>{
+      const m = SMETA[d._st];
+      return `<div class="hcdir" id="dir-${d.id}">
+        <div class="dcard-head"><div class="dtext">${d.directive}</div><span class="dpill ${m.cls}">${m.label}</span></div>
+        ${d.status_note?`<div class="dnote">${d.status_note}</div>`:''}
+        <div class="dmeta"><span class="authchip">${d.authority}</span>
+          <span>Ordered <b>${fmt(d.order_date)}</b> · ${d.due?`due <b>${fmt(d.due)}</b>`:'<b>no fixed date</b>'}${dueDistance(d)}</span>
+          ${d.link?`<a href="${d.link}" target="_blank" rel="noopener">Read order ↗</a>`:''}</div>
+      </div>`;}).join('')}</div>` : '';
   return `<div class="case" id="case-${c.id}" data-id="${c.id}">
     <div class="case-head">
       <h3>${c.title}</h3>
+      ${hc?`<span class="chip-court">${c.court}</span>`:''}
       <span class="chip-type">${typeChip(c)}</span>
       ${newSet.has(c.id)?'<span class="badge new">New</span>':''}
       <span class="badge ${c.status}">${statusLabel(c.status)}</span>
@@ -974,6 +1028,7 @@ function renderCase(c, newSet){
     </div>
     <p class="why">${c.why_it_matters||''}</p>
     ${c.latest_development?`<div class="latest"><b>Latest development</b>${c.latest_development}</div>`:''}
+    ${dirBlock}
     <div class="themes">${(c.themes||[]).map(t=>`<span class="theme">${t}</span>`).join('')}</div>
     <div class="case-actions">
       <button class="toggle" type="button" data-toggle="${c.id}" aria-expanded="false" aria-controls="tl-${c.id}">Show order timeline (${c.order_count}) ▾</button>
@@ -1009,9 +1064,10 @@ function render(){
   const newSet = new Set(DB.new_this_refresh||[]);
   const bySort = (a,b)=>(b.latest_order||'').localeCompare(a.latest_order||'');
   const groups = [
-    {list:'#list-pil',  count:'#count-pil', section:'#docket',   cases: DB.cases.filter(isPil).filter(matches).sort(bySort)},
-    {list:'#list-suo',  count:'#count-suo', section:'#suo-motu', cases: DB.cases.filter(isSuo).filter(matches).sort(bySort)},
-    {list:'#list-app',  count:'#count-app', section:'#appeals',  cases: DB.cases.filter(c=>!isPil(c)&&!isSuo(c)).filter(matches).sort(bySort)},
+    {list:'#list-pil',  count:'#count-pil', section:'#docket',   cases: SC_CASES.filter(isPil).filter(matches).sort(bySort)},
+    {list:'#list-suo',  count:'#count-suo', section:'#suo-motu', cases: SC_CASES.filter(isSuo).filter(matches).sort(bySort)},
+    {list:'#list-app',  count:'#count-app', section:'#appeals',  cases: SC_CASES.filter(c=>!isPil(c)&&!isSuo(c)).filter(matches).sort(bySort)},
+    {list:'#list-hc',   count:'#count-hc',  section:'#high-courts', cases: HC_CASES.filter(matches).sort(bySort)},
   ];
   for(const g of groups){
     $(g.count).textContent = g.cases.length;

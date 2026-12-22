@@ -41,6 +41,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import ik_client
+import llm_api
+from build_registry import is_supreme_court
 
 ROOT = Path(__file__).resolve().parent.parent
 CURATION_PATH = ROOT / "pipeline" / "curation.json"
@@ -170,12 +172,46 @@ def _add_months(d, n: int):
     return d.replace(year=y, month=m, day=min(d.day, calendar.monthrange(y, m)[1]))
 
 
+_MONTHS = {m: i for i, m in enumerate(
+    ["january", "february", "march", "april", "may", "june", "july", "august",
+     "september", "october", "november", "december"], 1)}
+
+
+def fixed_date(granted: str):
+    """A deadline given as a date, not a period: 'by 9 October 2026', 'by 09.10.2026',
+    'before the next date of hearing (9th October, 2026)'. High Court orders usually
+    set deadlines this way. Returns the ISO date, or None when there is no date."""
+    from datetime import date as _date
+    g = (granted or "").lower()
+    m = re.search(r"\b(\d{1,2})(?:st|nd|rd|th)?\s+(?:of\s+)?([a-z]+),?\s+(\d{4})\b", g)
+    if m and m.group(2) in _MONTHS:
+        d, mo, y = int(m.group(1)), _MONTHS[m.group(2)], int(m.group(3))
+    else:
+        m = re.search(r"\b(\d{1,2})[./-](\d{1,2})[./-](\d{4})\b", g)
+        if not m:
+            return None
+        d, mo, y = int(m.group(1)), int(m.group(2)), int(m.group(3))
+    try:
+        return _date(y, mo, d).isoformat()
+    except ValueError:
+        return None
+
+
 def compute_due(order_date: str, granted: str):
     """order_date (ISO) + a granted period like '60 days'/'3 months'/'6 weeks' -> ISO due date.
+    A fixed date in `granted` ('by 9 October 2026') is the due date itself.
     Returns None for recurring/unclear periods (those become 'ongoing')."""
     from datetime import date as _date, timedelta
     g = granted.lower().strip()
     m = re.search(r"(\d+)\s*(day|week|month|year)", g)
+    # A date is the deadline when the order gives one outright ('by 9 October
+    # 2026') or gives no period at all. 'Three months from 13 April 2026' is
+    # still a period, counted from the order as before.
+    has_period = bool(m or re.search(r"(one|two|three|four|six|eight|nine|twelve)\s*(day|week|month|year)", g))
+    if not has_period or re.match(r"(by|before|on or before|till|until)\b", g):
+        fixed = fixed_date(g)
+        if fixed:
+            return fixed
     if not m:
         words = {"one": 1, "two": 2, "three": 3, "four": 4, "six": 6, "eight": 8, "nine": 9, "twelve": 12}
         m2 = re.search(r"(one|two|three|four|six|eight|nine|twelve)\s*(day|week|month|year)", g)
@@ -238,26 +274,30 @@ def _down(reason: str):
     raise LLMUnavailable(reason)
 
 
-def ask(system: str, user: str, schema: dict) -> dict:
-    """One structured call on the subscription via `claude -p`. The CLI has no
-    schema-enforced output mode, so the schema goes in the prompt and the reply is
-    parsed and checked for the required keys (the infra-defect pipeline's pattern)."""
-    if LLM_DOWN["reason"]:
-        raise LLMUnavailable(LLM_DOWN["reason"])
+def backend() -> str:
+    """Which service answers: 'cli' is the Claude subscription through `claude -p`
+    (the default, and what ran before the switch existed); 'api' is the metered
+    Claude API with its spend cap (llm_api.py). Set LLM_BACKEND to choose."""
+    b = (os.environ.get("LLM_BACKEND") or "cli").strip().lower()
+    if b not in ("cli", "api"):
+        _down(f"LLM_BACKEND must be 'cli' or 'api', not {b!r}")
+    return b
+
+
+def _cli_reply(prompt: str, extra: tuple = (), max_turns: int = 1, timeout: int = CLI_TIMEOUT_S) -> str:
+    """Run `claude -p` once on the subscription and return its reply text."""
     binary = os.environ.get("CLAUDE_BIN") or shutil.which("claude")
     if not binary:
         _down("claude CLI not found - install @anthropic-ai/claude-code")
-    prompt = (f"{system}\n\nReturn a SINGLE JSON object matching this JSON schema exactly. "
-              f"No prose, no markdown fence, no commentary - the object only.\n"
-              f"SCHEMA:\n{json.dumps(schema, ensure_ascii=False)}\n\n{user}")
     try:
         # prompt on stdin: order text runs to ~24k chars
         p = subprocess.run(
-            [binary, "-p", "--model", MODEL, "--output-format", "json", "--max-turns", "1"],
-            input=prompt, capture_output=True, text=True, timeout=CLI_TIMEOUT_S,
+            [binary, "-p", "--model", MODEL, "--output-format", "json",
+             "--max-turns", str(max_turns), *extra],
+            input=prompt, capture_output=True, text=True, timeout=timeout,
             env=_cli_env())
     except subprocess.TimeoutExpired:
-        raise RuntimeError(f"claude CLI timed out after {CLI_TIMEOUT_S}s")
+        raise RuntimeError(f"claude CLI timed out after {timeout}s")
     err = (p.stderr or "")[:400]
     try:
         envelope = json.loads(p.stdout)
@@ -272,16 +312,52 @@ def ask(system: str, user: str, schema: dict) -> dict:
         if _AUTH_FAIL.search(result) or _AUTH_FAIL.search(err):
             _down(f"credential refused - refresh CLAUDE_CODE_OAUTH_TOKEN: {result[:300]}")
         raise RuntimeError(f"claude CLI error: {result[:300]}")
-    m = re.search(r"```(?:json)?\s*(.*?)```", result, re.S)
-    body = m.group(1) if m else result
-    start, end = body.find("{"), body.rfind("}")
-    if start == -1 or end <= start:
-        raise RuntimeError(f"no JSON object in reply: {result[:200]}")
-    out = json.loads(body[start:end + 1])
-    missing = [k for k in schema.get("required", []) if k not in out]
-    if missing:
-        raise RuntimeError(f"reply missing required keys {missing}")
-    return out
+    return result
+
+
+def _schema_prompt(system: str, user: str, schema: dict) -> str:
+    return (f"{system}\n\nReturn a SINGLE JSON object matching this JSON schema exactly. "
+            f"No prose, no markdown fence, no commentary - the object only.\n"
+            f"SCHEMA:\n{json.dumps(schema, ensure_ascii=False)}\n\n{user}")
+
+
+def ask(system: str, user: str, schema: dict) -> dict:
+    """One structured call, on whichever backend LLM_BACKEND names.
+
+    cli: the subscription via `claude -p`. The CLI has no schema-enforced output
+    mode, so the schema goes in the prompt and the reply is parsed and checked
+    for the required keys (the infra-defect pipeline's pattern).
+    api: the Claude API, where the schema is enforced and every call is priced
+    against the monthly cap. No budget, no key or a refused account stops the
+    run the same way a dead subscription token does: the work stays queued."""
+    if LLM_DOWN["reason"]:
+        raise LLMUnavailable(LLM_DOWN["reason"])
+    if backend() == "api":
+        try:
+            return llm_api.ask_json(system, user, schema)
+        except llm_api.Unavailable as e:
+            _down(f"Claude API: {e}")
+    return llm_api.parse_object(_cli_reply(_schema_prompt(system, user, schema)), schema)
+
+
+def research(system: str, user: str, schema: dict, max_searches: int = 6, max_fetches: int = 4) -> dict:
+    """A call that may search the web first (the High Court watch). On the API
+    these are the server's web search and fetch tools; on the subscription, the
+    CLI's own WebSearch and WebFetch."""
+    if LLM_DOWN["reason"]:
+        raise LLMUnavailable(LLM_DOWN["reason"])
+    if backend() == "api":
+        try:
+            return llm_api.research(system, user, schema, max_searches, max_fetches, label="hc-watch")
+        except llm_api.Unavailable as e:
+            _down(f"Claude API: {e}")
+    prompt = (f"{system}\n\n{user}\n\nUse at most {max_searches} web searches and open at most "
+              f"{max_fetches} pages. When you have finished looking, return a SINGLE JSON object "
+              f"matching this JSON schema exactly, with no prose around it.\n"
+              f"SCHEMA:\n{json.dumps(schema, ensure_ascii=False)}")
+    reply = _cli_reply(prompt, extra=("--allowedTools", "WebSearch,WebFetch"),
+                       max_turns=max_searches + max_fetches + 6, timeout=3 * CLI_TIMEOUT_S)
+    return llm_api.parse_object(reply, schema)
 
 
 def owning_case(curation: dict, title: str, doc_date: str) -> str:
@@ -289,6 +365,10 @@ def owning_case(curation: dict, title: str, doc_date: str) -> str:
     covers this document, or '' when it belongs to none."""
     nt = norm_title(title)
     for spec in curation.get("tracked_cases", []):
+        # candidates are Supreme Court documents; a High Court case's title
+        # pattern must not claim one
+        if not is_supreme_court(spec.get("court")):
+            continue
         if (any(m and m in nt for m in spec.get("match", []))
                 and spec.get("date_min", "0000") <= (doc_date or "?") <= spec.get("date_max", "9999")):
             return spec["id"]
@@ -414,6 +494,71 @@ def note_failure(item: dict, queue: list, log: dict, kind: str, err: Exception) 
         log.setdefault("gave_up", []).append(
             {"kind": kind, **{k: item[k] for k in ("case", "tid", "date", "title") if k in item},
              "attempts": item["attempts"], "last_error": item["last_error"]})
+
+
+def court_phrase(court: str) -> str:
+    return "Supreme Court of India" if is_supreme_court(court) else f"{court} (an Indian High Court)"
+
+
+def gist_system_for(court: str = "") -> str:
+    return (
+
+        f"You summarise {court_phrase(court)} orders for a road-safety litigation tracker. "
+        "Write a 1-2 sentence gist of what THIS order does, grounded only in the text. Mark significance "
+        "'major' only for substantive directions, judgments, or notable developments — listings, "
+        "adjournments, extensions, and exemptions are 'routine' (gist may be empty for those). "
+        "Judge the order by what IT adds, not by the length of any earlier order it reproduces: an order "
+        "whose operative content is merely re-circulating or reproducing directions already issued on an "
+        "earlier date is 'routine'. An order that records non-compliance, sets a fresh deadline, or "
+        "threatens coercive consequences (personal appearance, contempt) is 'major' even if short. "
+        "latest_development: one sentence, starting with the date, capturing where the case stands now. "
+        "next_listing: the next hearing date exactly as the order states it (e.g. 'List on 17th August, "
+        "2026' -> '17 August 2026'); empty string if the order fixes no date."
+    )
+
+
+# High Courts rarely say "within 60 days". They say "file the affidavit before the
+# next date" and fix that date in the same order. For a High Court order that is
+# a dated direction; for the Supreme Court the rule stays as it was, so its
+# ledger does not fill up with routine "reply by the next date" entries.
+HIGH_COURT_DEADLINES = (
+    "\n\nHIGH COURT ORDERS: a direction to file an affidavit, report or response 'before the next "
+    "date of hearing' or 'by the next date' counts as carrying a deadline when this order itself "
+    "fixes that date ('List on 09.10.2026'). Give 'granted' as 'by <day> <month> <year>', for "
+    "example 'by 9 October 2026'. Where one direction is addressed to two bodies, return it once "
+    "for each body. Name State officers with their State, for example 'Chief Secretary, "
+    "Chhattisgarh'. A bare adjournment or a listing with nothing to be filed is not a direction."
+)
+
+
+def dir_system_for(court: str = "") -> str:
+    """Accountability Ledger extraction (grounded, deadline-bearing directions only)."""
+    base = (
+
+        f"You extract COMPLIANCE DIRECTIONS from a {court_phrase(court)} road-safety order for an "
+        "accountability ledger. Return only concrete directions that (a) command a government body to DO "
+        "something and (b) carry a time period (e.g. 'within 60 days', 'three months', 'six weeks'). "
+        "Skip directions with no deadline, adjournments, and anything not addressed to a government "
+        "duty-bearer.\n\n"
+        "CRITICAL — extract only directions THIS order itself issues. "
+        + ("Supreme Court" if is_supreme_court(court) else "Court") + " orders routinely "
+        "reproduce the directions of an EARLIER order before adding their own. Any block that is quoted "
+        "(inside quotation marks), or introduced by wording such as 'vide order dated X this Court issued "
+        "the following directions', 'in terms of the order dated X', 'the directions issued earlier were', "
+        "or is otherwise recited in the past tense as something already directed on a previous date, is "
+        "HISTORY, not a new direction — ignore it entirely, however long and detailed it is. Such recitals "
+        "are already in the ledger under their original order date, and re-extracting them here would "
+        "wrongly restart their deadline clocks. Read past the recital to the paragraphs where the Court "
+        "speaks in the present ('we direct', 'it is directed', 'shall file within') and extract only "
+        "those. A long order can legitimately yield zero new directions.\n\n"
+        "For each: 'directive' = one grounded sentence (condensed from the text, never "
+        "invented); 'authority' = the single primary duty-bearer, normalised to one of MoRTH, NHAI, "
+        "States / UTs, District Magistrates, Highway Administrations, State Police, Union (Health), or a "
+        "short proper name if none fit; 'granted' = the period exactly as stated (e.g. '60 days'); "
+        "'theme' = the closest tag from the fixed list in the schema. "
+        "Return an empty list if the order carries no deadline-bearing directions of its own."
+    )
+    return base if is_supreme_court(court) else base + HIGH_COURT_DEADLINES
 
 
 def main() -> None:
@@ -549,43 +694,6 @@ def main() -> None:
             note_failure(c, pending["candidates"], log, "candidate", e)
 
     # 2. gists for tracked cases that grew
-    gist_system = (
-        "You summarise Supreme Court of India orders for a road-safety litigation tracker. "
-        "Write a 1-2 sentence gist of what THIS order does, grounded only in the text. Mark significance "
-        "'major' only for substantive directions, judgments, or notable developments — listings, "
-        "adjournments, extensions, and exemptions are 'routine' (gist may be empty for those). "
-        "Judge the order by what IT adds, not by the length of any earlier order it reproduces: an order "
-        "whose operative content is merely re-circulating or reproducing directions already issued on an "
-        "earlier date is 'routine'. An order that records non-compliance, sets a fresh deadline, or "
-        "threatens coercive consequences (personal appearance, contempt) is 'major' even if short. "
-        "latest_development: one sentence, starting with the date, capturing where the case stands now. "
-        "next_listing: the next hearing date exactly as the order states it (e.g. 'List on 17th August, "
-        "2026' -> '17 August 2026'); empty string if the order fixes no date."
-    )
-    # Accountability Ledger extraction (grounded, deadline-bearing directions only)
-    dir_system = (
-        "You extract COMPLIANCE DIRECTIONS from a Supreme Court of India road-safety order for an "
-        "accountability ledger. Return only concrete directions that (a) command a government body to DO "
-        "something and (b) carry a time period (e.g. 'within 60 days', 'three months', 'six weeks'). "
-        "Skip directions with no deadline, adjournments, and anything not addressed to a government "
-        "duty-bearer.\n\n"
-        "CRITICAL — extract only directions THIS order itself issues. Supreme Court orders routinely "
-        "reproduce the directions of an EARLIER order before adding their own. Any block that is quoted "
-        "(inside quotation marks), or introduced by wording such as 'vide order dated X this Court issued "
-        "the following directions', 'in terms of the order dated X', 'the directions issued earlier were', "
-        "or is otherwise recited in the past tense as something already directed on a previous date, is "
-        "HISTORY, not a new direction — ignore it entirely, however long and detailed it is. Such recitals "
-        "are already in the ledger under their original order date, and re-extracting them here would "
-        "wrongly restart their deadline clocks. Read past the recital to the paragraphs where the Court "
-        "speaks in the present ('we direct', 'it is directed', 'shall file within') and extract only "
-        "those. A long order can legitimately yield zero new directions.\n\n"
-        "For each: 'directive' = one grounded sentence (condensed from the text, never "
-        "invented); 'authority' = the single primary duty-bearer, normalised to one of MoRTH, NHAI, "
-        "States / UTs, District Magistrates, Highway Administrations, State Police, Union (Health), or a "
-        "short proper name if none fit; 'granted' = the period exactly as stated (e.g. '60 days'); "
-        "'theme' = the closest tag from the fixed list in the schema. "
-        "Return an empty list if the order carries no deadline-bearing directions of its own."
-    )
     DIR_PATH = ROOT / "pipeline" / "directions.json"
     dirdata = json.loads(DIR_PATH.read_text())
     existing_dir_ids = {d["id"] for d in dirdata["directions"]}
@@ -617,7 +725,8 @@ def main() -> None:
                            for o in case["orders"])
           try:
             text = texts.get(str(newest["tid"])) or doc_text(newest["tid"])
-            result = ask(gist_system,
+            court = spec.get("court", "")
+            result = ask(gist_system_for(court),
                          f"Case: {case['title']} ({case['case_number']})\nOrder date: {newest['date']}\n\nOrder text:\n{text}",
                          GIST_SCHEMA)
             log["gists"].append({"case": cid, "date": newest["date"], **result})
@@ -639,7 +748,7 @@ def main() -> None:
             # Deliberately NOT gated on significance: a procedurally 'routine' listing
             # order can still set a real deadline, and dropping it would leave a hole
             # in the ledger. The extractor returns [] when there is nothing to capture.
-            dres = ask(dir_system,
+            dres = ask(dir_system_for(court),
                        f"Case: {case['title']}\nOrder date: {newest['date']}\n\nOrder text:\n{text}",
                        DIRECTIONS_SCHEMA)
             for i, d in enumerate(dres.get("directions", [])):
@@ -696,6 +805,9 @@ def main() -> None:
         log["pending"] = {"candidates": len(pending["candidates"]), "orders": len(pending["orders"])}
     if json.dumps(pending, sort_keys=True) != pending_before:
         pending_path.write_text(json.dumps(pending, indent=1, ensure_ascii=False))
+    log["llm_backend"] = backend() if not LLM_DOWN["reason"] else (os.environ.get("LLM_BACKEND") or "cli")
+    if log["llm_backend"] == "api":
+        log["api_spend"] = llm_api.run_summary()   # dollars this run, and the month against its cap
     log["doc_fetches"] = DOC_FETCHES["n"]
     log["approx_doc_cost_inr"] = round(DOC_FETCHES["n"] * 0.2, 1)
     (ROOT / "data" / "curation_log.json").write_text(json.dumps(log, indent=1, ensure_ascii=False))

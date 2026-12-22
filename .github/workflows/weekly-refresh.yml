@@ -19,9 +19,19 @@ jobs:
     timeout-minutes: 30
     env:
       IK_API_TOKEN: ${{ secrets.IK_API_TOKEN }}
-      # Curation runs on Deepanshu's Claude subscription (`claude setup-token`,
-      # valid one year), not the metered API. No ANTHROPIC_API_KEY here on purpose:
-      # with no key in the env there is nothing for a failure to fall back to and bill.
+      # Curation backend. "api" is the metered Claude API (Deepanshu's choice,
+      # 22 Dec 2026: the run stands on its own, no yearly token, no logged-in
+      # machine). "cli" is his Claude subscription through `claude -p`, as it ran
+      # from 2 Nov 2026; switching back is this one word.
+      LLM_BACKEND: api
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      # Spend limits the pipeline holds itself to (pipeline/llm_api.py). The
+      # month's total is kept in data/api_spend.json, committed below. The hard
+      # ceiling is on Anthropic's side: prepaid credits, auto-reload off.
+      LLM_MONTHLY_CAP_USD: "30"
+      LLM_RUN_CAP_USD: "5"
+      # Only read when LLM_BACKEND is "cli". The CLI path strips ANTHROPIC_API_KEY
+      # from its own environment, so the subscription never bills the API.
       CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
     steps:
       - uses: actions/checkout@v4
@@ -31,9 +41,10 @@ jobs:
           python-version: "3.12"
 
       - name: Install dependencies
-        run: pip install certifi
+        run: pip install certifi anthropic
 
       - name: Install Claude Code CLI (subscription inference backend)
+        if: env.LLM_BACKEND == 'cli'
         run: npm install -g @anthropic-ai/claude-code
 
       - name: Fetch new orders from Indian Kanoon
@@ -41,6 +52,14 @@ jobs:
 
       - name: LLM curation (classify candidates, write gists)
         run: python3 pipeline/auto_curate.py
+
+      # A web check on High Court matters Indian Kanoon does not carry. It writes
+      # a review queue (data/hc_watch.json) and never touches the page.
+      - name: High Court watch (web check, review queue only)
+        # must never cost the week's commit; the check further down turns the
+        # run red if this step did not finish
+        continue-on-error: true
+        run: python3 pipeline/hc_watch.py
 
       - name: Commit and push updates
         run: |
@@ -73,6 +92,12 @@ jobs:
           # a human has to look at it, so the run must not go green
           if today and log.get("gave_up"):
               sys.exit("Curation gave up on: " + json.dumps(log["gave_up"], ensure_ascii=False))
+          w = pathlib.Path("data/hc_watch.json")
+          watch = json.loads(w.read_text()) if w.exists() else {}
+          if watch.get("checked") != datetime.date.today().isoformat():
+              sys.exit("High Court watch did not finish: data/hc_watch.json was not written today.")
+          if watch.get("llm_unavailable"):
+              sys.exit("High Court watch did not run: " + watch["llm_unavailable"])
           print("curation ok (or nothing to curate)")
           EOF
 

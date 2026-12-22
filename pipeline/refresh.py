@@ -32,7 +32,12 @@ def all_queries() -> list:
     both = []
     for q in qs:
         both.append(q)
-        both.append(q.replace("doctypes:supremecourt", "doctypes:scorders"))
+        # Supreme Court queries run twice (judgments, then daily orders). A High
+        # Court query names its own doctype and runs once: without this check it
+        # was appended twice and paid for twice.
+        twin = q.replace("doctypes:supremecourt", "doctypes:scorders")
+        if twin != q:
+            both.append(twin)
     return both
 
 
@@ -138,7 +143,13 @@ def main() -> None:
     # filed as a second Phalodi case). build_registry writes the real list.
     unassigned_tids = {str(u["tid"]) for u in
                        json.loads((RAW / "_unassigned.json").read_text())}
-    unassigned_new = [d for d in new_docs if str(d["tid"]) in unassigned_tids]
+    unassigned_all = [d for d in new_docs if str(d["tid"]) in unassigned_tids]
+    # The classifier and its inclusion rule are written for the Supreme Court.
+    # A High Court document no case claimed (a tagged matter, another PIL that
+    # cites the tracked case number) is listed for a person to look at instead.
+    is_sc = lambda d: "supreme court" in (d.get("docsource") or "supreme court").lower()
+    unassigned_new = [d for d in unassigned_all if is_sc(d)]
+    high_court_unassigned = [d for d in unassigned_all if not is_sc(d)]
     # ledger deadlines that crossed 'due' since the last refresh — the flip to
     # overdue happens client-side and would otherwise go unannounced
     week_ago = (date.today() - timedelta(days=7)).isoformat()
@@ -172,7 +183,7 @@ def main() -> None:
             stale_listings.append({
                 "case": spec["id"], "listed_for": listed,
                 "latest_order_on_record": latest_by_id.get(spec["id"]),
-                "note": "hearing date passed with no order fetched yet — check the SC website / IK directly",
+                "note": "hearing date passed with no order fetched yet — check the court's website / IK directly",
             })
 
     report = {
@@ -192,6 +203,11 @@ def main() -> None:
             {"tid": d["tid"], "date": d["publishdate"], "title": ctitle(d["title"]),
              "headline": ctitle(d.get("headline") or "")[:200]}
             for d in sorted(unassigned_new, key=lambda x: x.get("publishdate") or "")
+        ],
+        "high_court_unassigned": [
+            {"tid": d["tid"], "date": d["publishdate"], "title": ctitle(d["title"]),
+             "court": d.get("docsource")}
+            for d in sorted(high_court_unassigned, key=lambda x: x.get("publishdate") or "")
         ],
     }
     (ROOT / "data" / "refresh_report.json").write_text(json.dumps(report, indent=1, ensure_ascii=False))

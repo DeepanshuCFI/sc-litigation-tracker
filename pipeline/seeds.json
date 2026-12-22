@@ -54,6 +54,16 @@
    "search_queries": [
     "\"Thungala Dhana Laxmi\" doctypes:supremecourt"
    ]
+  },
+  {
+   "id": "cg-hc-wppil-37-2024",
+   "title": "In the Matter of Suo Moto Public Interest Litigation v. State of Chhattisgarh (road accidents)",
+   "case_number": "WPPIL 37/2024",
+   "court": "High Court of Chhattisgarh",
+   "why_seeded": "High Court suo motu PIL on road deaths across Chhattisgarh. Searched by case number because Indian Kanoon gives every Chhattisgarh suo motu PIL the same title; the doctype is Indian Kanoon's own spelling.",
+   "search_queries": [
+    "\"WPPIL No. 37 of 2024\" doctypes:chattisgarh"
+   ]
   }
  ],
  "discovery_queries": [

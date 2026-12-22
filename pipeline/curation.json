@@ -760,6 +760,98 @@
         }
       },
       "next_listing": "11 February 2027 (per order of 2026-12-10)"
+    },
+    {
+      "id": "cg-hc-wppil-37-2024",
+      "match": [
+        "in the matter of suo moto public interest"
+      ],
+      "match_source": "Chattisgarh High Court",
+      "match_query": "WPPIL No. 37 of 2024",
+      "title": "In the Matter of Suo Moto Public Interest Litigation v. State of Chhattisgarh (road accidents)",
+      "case_number": "WPPIL 37/2024",
+      "court": "High Court of Chhattisgarh",
+      "case_type": "Suo motu PIL",
+      "status": "pending",
+      "filed_year": 2024,
+      "themes": [
+        "black spots",
+        "highways",
+        "enforcement"
+      ],
+      "topics": [
+        "highways",
+        "road engineering",
+        "enforcement"
+      ],
+      "why_it_matters": "The Chhattisgarh High Court took this up on its own motion on 24 May 2024, after a pickup carrying 36 tendu-leaf collectors fell into a ditch near Kawardha and killed 19 people of the Baiga tribe, and after reports of 107 road deaths in four years on the highways around Bilaspur. It has since kept the State's Chief Secretary and the highway authorities answering on affidavit about black spots, encroachments, liquor outlets beside highways and speed enforcement, with Court Commissioners inspecting sites on the ground.",
+      "latest_development": "26 November 2026: the State's response to the Court Commissioners' suggested remedial measures was taken on record. The matter is listed again on 5 January 2027.",
+      "next_listing": "5 January 2027 (per order of 2026-11-26)",
+      "order_notes": {
+        "2024-05-24": {
+          "gist": "Suo motu PIL registered on news reports of the Kawardha pickup crash (19 dead) and of 107 road deaths in four years around Bilaspur. The Transport Commissioner and two highway officers were told to file personal affidavits on the steps taken under the Supreme Court's Rajaseekaran directions and on whether District Road Safety Committees are working.",
+          "significance": "major"
+        },
+        "2026-08-06": {
+          "gist": "The Court found the Chief Secretary's affidavit largely general and silent on the ten identified black spots, seven of them in Raipur district, and on recent crashes in Surguja. It ordered a fresh affidavit by 13 August 2026.",
+          "significance": "major"
+        },
+        "2026-08-13": {
+          "gist": "The Chief Secretary's fresh affidavit on black spots was filed. The Court then directed the Chief Secretary and the regional highway officer at Raipur to file affidavits on compliance with the Supreme Court's 13 April 2026 directions in In Re: Phalodi Accident.",
+          "significance": "major"
+        },
+        "2026-09-01": {
+          "gist": "After the Court Commissioners inspected the Raipur black spots, the Chief Secretary was directed to file a personal affidavit on ten points, among them the status of each black spot, encroachments and dhabas, liquor shops near highways, lighting and signage, divider cuts, enforcement and speed control, backed by documents and photographs.",
+          "significance": "major"
+        },
+        "2026-10-09": {
+          "gist": "The Chief Secretary's affidavit was taken on record. The amici said remedial measures suggested earlier had never been acted on. Their compilation was to be handed to counsel for the State and the highway authorities, with steps taken reported by the next date.",
+          "significance": "major"
+        },
+        "2026-11-26": {
+          "gist": "The State's response to the Court Commissioners' suggestions was taken on record.",
+          "significance": "routine"
+        }
+      }
+    },
+    {
+      "id": "raj-hc-road-public-safety-2025",
+      "match": [
+        "tackling the issue of road and public safety"
+      ],
+      "match_source": "Rajasthan High Court",
+      "title": "In Re: In the Matter of Tackling the Issue of 'Road and Public Safety'",
+      "case_number": "D.B. Civil Writ Petition 21674/2025 (as reported; verify)",
+      "court": "Rajasthan High Court",
+      "case_type": "Suo motu PIL",
+      "status": "pending",
+      "filed_year": 2025,
+      "themes": [
+        "highways",
+        "institutions",
+        "post-crash care"
+      ],
+      "topics": [
+        "highways",
+        "institutions"
+      ],
+      "why_it_matters": "The Rajasthan High Court at Jodhpur took this up on its own motion on 4 November 2025, after newspaper reports that a series of crashes had claimed nearly one hundred lives in two weeks, among them a bus fire near Jaisalmer and a crash on the Bharatmala highway. It called on the Union, six State departments and the National Highways Authority to say what they would do about road and public safety, and appointed five lawyers as amici curiae to propose steps. The Supreme Court took up the Bharatmala crash on its own motion six days later (In Re: Phalodi Accident, in the Supreme Court docket above).",
+      "latest_development": "4 November 2025: suo motu PIL registered, responses sought from the Union, the State and the highway authority, five amici curiae appointed. Later orders in this matter are not on Indian Kanoon, so this entry is kept by hand.",
+      "next_listing": "13 November 2025 (per order of 2025-11-04)",
+      "manual_orders": [
+        {
+          "date": "2025-11-04",
+          "link": "https://www.verdictum.in/pdf_upload/2068002167420251-629452-1watermark-1753410.pdf",
+          "source": "Rajasthan High Court order, copy published by Verdictum"
+        }
+      ],
+      "order_notes": {
+        "2025-11-04": {
+          "gist": "The Court registered a suo motu PIL on road and public safety, asked the Union, the State's Home, Transport, Public Works, Health, Revenue and Local Bodies departments and the highway authority for a preliminary response, and appointed five amici curiae to file agreed suggestions.",
+          "significance": "major"
+        }
+      },
+      "web_watch": true
     }
   ],
   "notable_judgments": [

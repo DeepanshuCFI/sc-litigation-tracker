@@ -53,6 +53,34 @@ IK's citation graph fills in slowly, so weekly would be waste.
 Rebuild chain after editing curation.json:
 `python3 pipeline/build_registry.py && python3 pipeline/build_dashboard.py`
 
+## High Courts (demo branch `high-courts-demo`, 22 Dec 2026 — not merged)
+A short, hand-picked list of High Court suo motu matters sits in its own section of the page.
+It is not a sweep of every High Court.
+- A case with a `court` other than the Supreme Court goes to the High Courts section. Its
+  directions are listed on the case and stay out of the Supreme Court ledger and every headline count.
+- Matching (`build_registry.doc_matches`): `match_source` pins the court as Indian Kanoon names it
+  (`Chattisgarh High Court`, their spelling); `match_query` requires the document to have been found
+  by the case-number query, because Indian Kanoon gives every Chhattisgarh suo motu PIL the same title.
+- Seed a High Court case in `pipeline/seeds.json` by case number and doctype
+  (`"WPPIL No. 37 of 2024" doctypes:chattisgarh`), then run `python3 pipeline/backfill_seed.py <seed-id>`
+  once to pull its earlier orders (Rs 0.50 a search page). The weekly refresh keeps it current after that.
+- Indian Kanoon does not carry every High Court's order sheets (the Rajasthan matter has none). Such a
+  case is kept by hand (`manual_orders` with a link and a named source) and marked `"web_watch": true`.
+  `pipeline/hc_watch.py` then checks the web for it each week and writes `data/hc_watch.json`: a review
+  queue for a person to verify, never the page.
+- High Courts set deadlines as dates ("before the next date"). `compute_due` reads `by 9 October 2026`
+  as the due date; the extra extraction rule applies to High Court orders only.
+
+## Curation backend: subscription or API
+`LLM_BACKEND` chooses who answers `auto_curate.ask()`:
+- `cli` (the default in code): the Claude subscription through `claude -p`. Needs `CLAUDE_CODE_OAUTH_TOKEN`.
+- `api` (set in the workflow on this branch): the Claude API, `pipeline/llm_api.py`, model
+  `claude-opus-5-5`. Needs the `ANTHROPIC_API_KEY` secret. Every call is priced from the usage the API
+  returns and added to `data/api_spend.json`; a call that could take the month past
+  `LLM_MONTHLY_CAP_USD` (30) or the run past `LLM_RUN_CAP_USD` (5) is not sent, the work stays queued
+  and the run fails loudly. Keep the account on prepaid credits with auto-reload off: that is the hard
+  ceiling, the cap in code is the early warning.
+
 ## Data source
 Indian Kanoon API (api.indiankanoon.org). Costs: search ₹0.50/page, doc ₹0.20, docmeta ₹0.02.
 Weekly refresh ≈ ₹15–20. SC daily orders are `doctypes:scorders`; judgments are `doctypes:supremecourt`.

@@ -1029,6 +1029,81 @@
       "due": null,
       "theme": "institutions",
       "status": "ongoing"
+    },
+    {
+      "id": "cg-hc-wppil-37-2024-20260806-0",
+      "case_id": "cg-hc-wppil-37-2024",
+      "order_date": "2026-08-06",
+      "order_tid": 59968906,
+      "directive": "File a fresh affidavit giving the present status of all ten identified black spots in the State, seven of them in Raipur district, the action taken to fix them with timelines for the remaining works, and the action taken on the recent road accidents named in the Court Commissioner's report.",
+      "authority": "Chief Secretary, Chhattisgarh",
+      "granted": "by 13 August 2026",
+      "due": "2026-08-13",
+      "theme": "road engineering",
+      "status": "complied",
+      "status_note": "The order of 13 August 2026 records that the Chief Secretary filed the affidavit that day."
+    },
+    {
+      "id": "cg-hc-wppil-37-2024-20260813-0",
+      "case_id": "cg-hc-wppil-37-2024",
+      "order_date": "2026-08-13",
+      "order_tid": 142325151,
+      "directive": "File an affidavit showing compliance in Chhattisgarh with the Supreme Court's directions of 13 April 2026 in In Re: Phalodi Accident.",
+      "authority": "Chief Secretary, Chhattisgarh",
+      "granted": "by 1 September 2026",
+      "due": "2026-09-01",
+      "theme": "highways",
+      "status_note": "The orders of 1 September, 9 October and 26 November 2026 do not say whether this affidavit was filed."
+    },
+    {
+      "id": "cg-hc-wppil-37-2024-20260813-1",
+      "case_id": "cg-hc-wppil-37-2024",
+      "order_date": "2026-08-13",
+      "order_tid": 142325151,
+      "directive": "File an affidavit showing compliance on national highways in Chhattisgarh with the Supreme Court's directions of 13 April 2026 in In Re: Phalodi Accident.",
+      "authority": "NHAI (Regional Officer, Raipur)",
+      "granted": "by 1 September 2026",
+      "due": "2026-09-01",
+      "theme": "highways",
+      "status_note": "The orders of 1 September, 9 October and 26 November 2026 do not say whether this affidavit was filed."
+    },
+    {
+      "id": "cg-hc-wppil-37-2024-20260901-0",
+      "case_id": "cg-hc-wppil-37-2024",
+      "order_date": "2026-09-01",
+      "order_tid": 92567359,
+      "directive": "File a personal affidavit, with documents and photographs, on ten points from the Court Commissioners' inspection of the Raipur black spots: the status of each black spot, removal of encroachments, dhabas and illegal parking, liquor shops near highways, lighting and signage, divider cuts, enforcement, speed control, awareness work, road widening and a standing monitoring mechanism.",
+      "authority": "Chief Secretary, Chhattisgarh",
+      "granted": "by 9 October 2026",
+      "due": "2026-10-09",
+      "theme": "road engineering",
+      "status": "complied",
+      "status_note": "The order of 9 October 2026 takes the Chief Secretary's affidavit on record."
+    },
+    {
+      "id": "cg-hc-wppil-37-2024-20261009-0",
+      "case_id": "cg-hc-wppil-37-2024",
+      "order_date": "2026-10-09",
+      "order_tid": 14302411,
+      "directive": "Tell the Court what steps have been taken on the amici curiae's compilation of remedial measures.",
+      "authority": "State of Chhattisgarh",
+      "granted": "by 26 November 2026",
+      "due": "2026-11-26",
+      "theme": "road engineering",
+      "status": "complied",
+      "status_note": "The order of 26 November 2026 takes the State's response to the suggestions on record."
+    },
+    {
+      "id": "cg-hc-wppil-37-2024-20261009-1",
+      "case_id": "cg-hc-wppil-37-2024",
+      "order_date": "2026-10-09",
+      "order_tid": 14302411,
+      "directive": "Tell the Court what steps have been taken on the amici curiae's compilation of remedial measures for national highways.",
+      "authority": "NHAI",
+      "granted": "by 26 November 2026",
+      "due": "2026-11-26",
+      "theme": "highways",
+      "status_note": "The order of 26 November 2026 records a response from the State. It does not mention one from the highway authorities."
     }
   ]
 }
