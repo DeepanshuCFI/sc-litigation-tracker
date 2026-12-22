@@ -1,51 +1,54 @@
 {
- "refresh_date": "2026-12-15",
- "fromdate_window": "05-11-2026",
- "search_pages": 68,
- "approx_cost_inr": 34.0,
- "new_docs_total": 4,
- "queries_total": 68,
+ "refresh_date": "2026-12-22",
+ "fromdate_window": "12-11-2026",
+ "search_pages": 73,
+ "approx_cost_inr": 36.5,
+ "new_docs_total": 2,
+ "queries_total": 73,
  "queries_failed": 0,
  "failed_queries": [],
- "cases_with_new_orders": [
-  "savelife-emergency-care-726-2024"
- ],
- "new_order_counts": {
-  "savelife-emergency-care-726-2024": 1
- },
+ "cases_with_new_orders": [],
+ "new_order_counts": {},
  "newly_overdue": [],
  "stale_listings": [
   {
    "case": "gohar-mohammed-2022",
    "listed_for": "2026-12-01",
    "latest_order_on_record": "2026-11-02",
-   "note": "hearing date passed with no order fetched yet — check the SC website / IK directly"
+   "note": "hearing date passed with no order fetched yet — check the court's website / IK directly"
   },
   {
    "case": "national-insurance-company-limited-2026",
    "listed_for": "2026-10-20",
    "latest_order_on_record": "2026-09-22",
-   "note": "hearing date passed with no order fetched yet — check the SC website / IK directly"
+   "note": "hearing date passed with no order fetched yet — check the court's website / IK directly"
+  },
+  {
+   "case": "raj-hc-road-public-safety-2025",
+   "listed_for": "2025-11-13",
+   "latest_order_on_record": "2025-11-04",
+   "note": "hearing date passed with no order fetched yet — check the court's website / IK directly"
+  },
+  {
+   "case": "raj-hc-himmat-singh-gehlot-2025",
+   "listed_for": "2026-12-14",
+   "latest_order_on_record": "2026-11-25",
+   "note": "hearing date passed with no order fetched yet — check the court's website / IK directly"
+  },
+  {
+   "case": "bom-hc-kolhapur-potholes-2026",
+   "listed_for": "2026-12-18",
+   "latest_order_on_record": "2026-12-03",
+   "note": "hearing date passed with no order fetched yet — check the court's website / IK directly"
   }
  ],
  "new_unassigned_candidates": [
   {
-   "tid": 87284553,
-   "date": "2026-12-03",
-   "title": "Prachi vs Satish on 3 December, 2026",
-   "headline": " Prachi vs Satish on 3 December, 2026 \n\n Author:  Aravind Kumar  \n\n Bench:  Aravind Kumar  \n\n                                        IN THE"
-  },
-  {
-   "tid": 58875886,
-   "date": "2026-12-09",
-   "title": "Padmaraju S.L vs Managing Director B.M.T.C on 9 December, 2026",
-   "headline": " Padmaraju S.L vs Managing Director B.M.T.C on 9 December, 2026 \n\n 2026"
-  },
-  {
-   "tid": 193261850,
-   "date": "2026-12-10",
-   "title": "The Oriental Insurance Co. Ltd vs Tuni Pati on 10 December, 2026",
-   "headline": "Edition dated 16.11.2026, which records that 75% of hit and\n\nrun victims miss out on compensation. What has been stated in the\n\nreport has persuaded ... same. The\n\nsaid report indicates that an update"
+   "tid": 147566977,
+   "date": "2026-12-18",
+   "title": "Praveen Kumar vs The State Of Bihar on 18 December, 2026",
+   "headline": "instant case a young man, who was involved in a\n                                          road accident while he was away from his home\n                                          town, had to face the "
   }
- ]
+ ],
+ "high_court_unassigned": []
 }

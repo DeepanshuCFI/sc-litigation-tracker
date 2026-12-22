@@ -7843,5 +7843,39 @@
   "queries": [
    "\"W.P.(PIL) No.5842 of 2025\" doctypes:jharkhand"
   ]
+ },
+ "150222613": {
+  "tid": 150222613,
+  "title": "S.<b>Rajaseekaran</b> vs Union Of India And Ors on 16 December, 2026",
+  "publishdate": "2026-12-16",
+  "docsource": "Supreme Court - Daily Orders",
+  "headline": "<b>Rajaseekaran</b> vs Union Of India And Ors on 16 December, 2026 \n\n                 ITEM NO.302             COURT NO.6                   SECTION ... RECORD OF PROCEEDINGS\n\n\n\n                              Writ Petition (Civil)      No.   295/2012\n\n\n                S.<b>RAJASEEKARAN</b>                                       Petitioner(s)\n\n\n                                                     VERSU",
+  "citation": null,
+  "queries": [
+   "\"Rajaseekaran\" doctypes:scorders",
+   "\"road safety\" doctypes:scorders",
+   "\"black spot\" road doctypes:scorders",
+   "\"pedestrian safety\" doctypes:scorders",
+   "\"road accident\" directions doctypes:scorders",
+   "helmet \"Motor Vehicles Act\" doctypes:scorders",
+   "\"National Road Safety\" doctypes:scorders",
+   "\"hit and run\" compensation doctypes:scorders",
+   "\"driving licence\" directions doctypes:scorders",
+   "\"cashless treatment\" doctypes:scorders",
+   "\"overloading\" \"motor vehicles\" doctypes:scorders",
+   "\"footpath\" road doctypes:scorders",
+   "\"National Highway\" fatality directions doctypes:scorders"
+  ]
+ },
+ "147566977": {
+  "tid": 147566977,
+  "title": "Praveen Kumar vs The State Of Bihar on 18 December, 2026",
+  "publishdate": "2026-12-18",
+  "docsource": "Supreme Court of India",
+  "headline": "instant case a young man, who was involved in a\n                                          <b>road</b> <b>accident</b> while he was away from his home\n                                          town, had to face the wrath ... identical situation where the\n\n accused was remanded on his appearance, despite a <b>direction</b>\n\n from the High Court that the bail application be considered",
+  "citation": null,
+  "queries": [
+   "\"road accident\" directions doctypes:supremecourt"
+  ]
  }
 }

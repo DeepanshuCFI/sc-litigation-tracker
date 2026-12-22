@@ -1,0 +1,45 @@
+{
+ "checked": "2026-12-22",
+ "cases": [
+  {
+   "case": "raj-hc-road-public-safety-2025",
+   "title": "In Re: In the Matter of Tackling the Issue of 'Road and Public Safety'",
+   "latest_order_on_record": "2025-11-04",
+   "updates": [],
+   "note": "I found no hearing or order in this case after 2025-11-04. My search was cut short because the search tool hit its usage limit. I could not run searches for the 13 November 2025 hearing, Hindi-language reports or the High Court's case-status pages, so a later order may still exist. What the sources confirm: I opened the 2025-11-04 order at https://s3.courtbook.in/2025/11/2068002167420251-629452.pdf. It is from the Jodhpur bench, before Dr. Justice Pushpendra Singh Bhati and Justice Anuroop Singhi. It lists the matter for 2025-11-13. The order does not state a case number, so I could not confirm 21674/2025 from the order itself. The PDF file name contains the digits 21674 and 2025, but I am not treating that as proof. Reports by Verdictum, LiveLaw, SCC Online, Free Press Journal and Devdiscourse cover only the 2025-11-04 order and its 2025-11-13 listing. I found nothing reporting what happened on 2025-11-13. A related but separate case is Himmat Singh Gehlot v State of Rajasthan (24826/2025), at Jodhpur before Justices Bhati and Sandeep Shah. In an order dated 05/02/2026, it directed the removal of encroachments from highway right of way and set up district highway safety task forces. LiveLaw reports it was listed for 2026-03-10. Sources: https://www.livelaw.in/amp/high-court/rajasthan-high-court/rajasthan-high-court-highway-encroachments-religious-structures-523525 and https://www.pinkcitypost.com/raj-hc-directs-removal-of-2216-encroachments-within-national-highway-row-across-state-cites-article-21-road-safety-duty/. These sources do not say it is linked to the suo motu PIL, so I have not recorded it as an update. Next step: check the hcraj.nic.in case status for the Jodhpur suo motu PIL, starting with what happened on 2025-11-13."
+  }
+ ],
+ "new_matters": [
+  {
+   "court": "High Court of Kerala",
+   "title": "Suo Motu v. State of Kerala (the source says the title still needs checking)",
+   "case_number": "Not stated in source",
+   "started": "Not stated in source",
+   "what_it_is_about": "A suo motu case on illegal changes to motor vehicles. These include unauthorised official emblems, name boards and lights. LawChakra tags it as a road-safety matter. It says the case is about enforcing vehicle safety rules. This is a borderline fit, because the 2026-12-22 hearing was about strobe lights, name boards and tinted glass, not road deaths.",
+   "latest": "A Division Bench heard the case on 2026-12-22. The judges were Justice Anil K. Narendran and Justice Muralee Krishna S. The Bench recorded that vehicles with blue-red strobe lights and unauthorised name boards are used in public places, and that some enter the High Court premises. The State must say whether Rule 100(2) and (3) of the Central Motor Vehicles Rules, 1989 were broken in a 2026-12-18 incident in the Mangalapuram police station area. These rules set how clear windscreens and windows must be. The Bench also asked whether the Government has allowed a name board and strobe lights on the Administrator General of Kerala's vehicle. Justice Narendran said orally that the Bench had passed three orders and the Transport Commissioner had done nothing. The case was listed for 2026-12-23. No final direction yet. Source is LawChakra, not a preferred reporter. I did not open the order.",
+   "source_urls": [
+    "https://lawchakra.in/high-court/kerala-high-court/commissioner-kerala-hc/"
+   ],
+   "first_reported": true
+  }
+ ],
+ "errors": [],
+ "how_to_use": "Review queue only. Read each source; add what holds up to pipeline/curation.json by hand. Nothing here is published.",
+ "discovery_note": "The search stopped early because the search and fetch tools hit their usage limit. It is not complete. The Kerala list above may also be missing the update from the 2026-12-23 listing. (1) Left out because no hearing since 2026-12-01 could be confirmed: Suo Motu In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala & Ors., WP(C) No. 35016 of 2026, High Court of Kerala, Division Bench of Justice Raja Vijayaraghavan V. and Justice K.V. Jayakumar. The court registered it on its own motion over continuing deaths on the State's roads. In its 2026-11-30 order, the court told Kochi buses to display the Traffic Eye number within two weeks. It also added Kochi civic bodies as parties over pedestrian safety. LiveLaw says the case was posted to 2026-12-14. I found no source confirming that hearing took place. This is the most significant new suo motu road-safety matter I found. Check the court's cause list or order. URLs: https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-road-safety-bus-timing-561119 ; https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-road-safety-pedestrians-pathways-margins-561047 ; https://www.verdictum.in/kerala-high-court/suo-motu-in-re-road-safety-in-kerala-v-chief-secretary-government-of-kerala-wpc-no-35016-of-2026-1625645 . (2) Not opened, so not checked: the LiveLaw Kerala weekly round-up for 2026-12-14 to 2026-12-20 (https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-weekly-round-up-december-2026-563468). Also a Hans India item on the Jharkhand High Court and stray cattle on roads (https://www.thehansindia.com/news/national/jharkhand-hc-seeks-compliance-report-from-state-centre-over-stray-dogs-and-cattle-on-roads-1139521). Its search listing was about 46 days old. (3) Left out because the search listing shows a public interest petition, not a suo motu case: a Delhi High Court case on potholes (https://barandbench.com/news/delhi-high-court-seeks-response-from-state-on-pil-seeking-action-on-potholes-open-manholes). I found no other High Court suo motu road-safety matters, outside your tracked list, with a hearing or order since 2026-12-01.",
+ "seen": [
+  "new|High Court of Kerala|Not stated in source"
+ ],
+ "llm_backend": "api",
+ "api_spend": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "calls": 2,
+  "run_usd": 2.9779,
+  "month": "2026-12",
+  "month_usd": 3.0063,
+  "monthly_cap_usd": 30.0,
+  "input_tokens": 655952,
+  "output_tokens": 11707,
+  "web_searches": 12
+ }
+}

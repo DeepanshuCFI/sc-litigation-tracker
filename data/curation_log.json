@@ -1,51 +1,29 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-22",
  "classified": [
   {
-   "tid": 87284553,
-   "date": "2026-12-03",
-   "title": "Prachi vs Satish on 3 December, 2026",
+   "tid": 147566977,
+   "date": "2026-12-18",
+   "title": "Praveen Kumar vs The State Of Bihar on 18 December, 2026",
    "action": "ignore",
-   "reason": "Individual motor accident compensation appeal seeking enhancement of quantum for one injured claimant; the Court applies settled principles (Pranay Sethi, Arvind Kumar Mishra, Abhimanyu Pratap Singh) to the facts and lays down no new rule binding on all MACTs or insurers, so there is no systemic road-safety relief."
-  },
-  {
-   "tid": 58875886,
-   "date": "2026-12-09",
-   "title": "Padmaraju S.L vs Managing Director B.M.T.C on 9 December, 2026",
-   "action": "notable",
-   "reason": "Individual MACT compensation appeal with no systemic relief, but the reportable judgment articulates generally applicable principles on apportioning contributory negligence — including a rebuttable res ipsa loquitur presumption against heavy vehicles that hit two-wheelers from behind, and the reiterated preponderance-of-probability standard — which every MACT and High Court applying apportionment must follow."
-  },
-  {
-   "tid": 193261850,
-   "date": "2026-12-10",
-   "title": "The Oriental Insurance Co. Ltd vs Tuni Pati on 10 December, 2026",
-   "action": "track",
-   "reason": "Although it originates as an insurer's SLP against a MACT award, the Court is using it as an umbrella matter issuing nationwide systemic directions — State/UT-level SITs headed by an IG of Police to probe fraudulent/collusive motor accident claims, standardised insurer referral proformas, affidavits from every insurance company's CMD/MD, integration of Union ministry portals, and SLSA/DLSA awareness campaigns plus bi-monthly monitoring on the hit-and-run compensation scheme. It is a continuing mandamus with amici curiae and all States/UTs impleaded."
+   "reason": "Criminal matter under Section 498A IPC and the Dowry Prohibition Act, concerning a Magistrate's defiance of a Supreme Court bail order. It mentions a motor accident case only in a quoted Kerala precedent and gives no road-safety relief or MACT/insurer precedent."
   }
  ],
- "gists": [
-  {
-   "case": "savelife-emergency-care-726-2024",
-   "date": "2026-12-11",
-   "gist": "Recording that 13 States, six Union Territories and the Union of India have still not filed responses to the interim directions of 26 May 2026, the Court granted the remaining 10 States and the Union of India one last opportunity of four weeks to file compliance affidavits, warning that Chief Secretaries/Administrators will be summoned to explain non-compliance. Fresh notices were ordered to five Union Territories (Chandigarh, Dadra & Nagar Haveli and Daman & Diu, Delhi, Jammu & Kashmir and Lakshadweep) through their Chief Secretaries/Administrators, who must remain personally present if affidavits are not filed by the next date.",
-   "significance": "major",
-   "latest_development": "On 11 December 2026, the Court found compliance with its 26 May 2026 interim directions largely lacking — only 17 States having filed affidavits — and gave the 10 defaulting States and the Union of India a final four weeks, with fresh notices and a personal-appearance warning to the Chief Secretaries of five Union Territories.",
-   "next_listing": "2 February 2027"
-  }
- ],
+ "gists": [],
  "errors": [],
- "new_directions": [
-  {
-   "case": "savelife-emergency-care-726-2024",
-   "directive": "The remaining 10 States (Andhra Pradesh, Assam, Goa, Jharkhand, Meghalaya, Rajas",
-   "due": "2027-01-08"
-  },
-  {
-   "case": "savelife-emergency-care-726-2024",
-   "directive": "The Union of India is granted time to file its compliance affidavit regarding th",
-   "due": "2027-01-08"
-  }
- ],
- "doc_fetches": 4,
- "approx_doc_cost_inr": 0.8
+ "llm_backend": "api",
+ "api_spend": {
+  "model": "claude-opus-5-5",
+  "effort": "high",
+  "calls": 1,
+  "run_usd": 0.0284,
+  "month": "2026-12",
+  "month_usd": 0.0284,
+  "monthly_cap_usd": 30.0,
+  "input_tokens": 4575,
+  "output_tokens": 504,
+  "web_searches": 0
+ },
+ "doc_fetches": 1,
+ "approx_doc_cost_inr": 0.2
 }

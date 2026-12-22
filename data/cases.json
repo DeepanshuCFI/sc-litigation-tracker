@@ -2,8 +2,8 @@
  "meta": {
   "built": "2026-12-22",
   "source": "Indian Kanoon API (doctypes: supremecourt + scorders; High Court cases by case number)",
-  "raw_docs": 697,
-  "assigned_docs": 281
+  "raw_docs": 699,
+  "assigned_docs": 282
  },
  "cases": [
   {
@@ -692,10 +692,8 @@
     },
     {
      "date": "2026-12-16",
-     "tid": null,
-     "link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf",
-     "manual": true,
-     "source": "Supreme Court of India website",
+     "tid": 150222613,
+     "link": "https://indiankanoon.org/doc/150222613/",
      "gist": "Justices Pardiwala and Viswanathan said the information received from most State Governments on the Court's road-safety directions was 'highly disappointing'. All State Governments must formulate and notify rules under Sections 138(1A) and 210-D of the Motor Vehicles Act within three months; the Court said it may otherwise proceed in contempt and require the Chief Secretary concerned to appear in person. Interim relief under Section 164A: the ASG stated that the Compensation to Victims (Interim Relief) Scheme, 2026 will be notified in the Official Gazette within three weeks, and the Union of India, GIC and NIC were directed to make it functional in all respects within 8 to 12 weeks. The Union is to examine interim compensation where the vehicle is uninsured. Road accident data: the order records 1,84,769 road deaths in 2025, 506 a day, and asks the Union to respond to suggestions on annual and district-wise reporting. Also: States and UTs are to respond on VLTD command centres and panic buttons; the two remaining works at the Delhi High Court crossing are to be finished within 10 days; the BMC is to respond on pedestrian network mapping and master pedestrian plans. Listed on 24 February 2027 at 3 pm.",
      "significance": "major"
     }
