@@ -278,7 +278,7 @@ a.stat:hover{text-decoration:none}
 .dpill.ongoing{background:var(--brand-lite);color:var(--muted);border:1px solid var(--border)}
 .dmeta{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;font-size:13px;color:var(--muted)}
 .dmeta b{color:var(--dark);font-weight:500}
-.authchip{font-family:Montserrat;font-size:11px;font-weight:600;letter-spacing:.06em;border-radius:9999px;padding:4px 12px;background:color-mix(in srgb,var(--brand) 8%,transparent);border:1px solid color-mix(in srgb,var(--brand) 20%,transparent);color:var(--brand);white-space:nowrap}
+.authchip{font-family:Montserrat;font-size:11px;font-weight:600;letter-spacing:.06em;border-radius:9999px;padding:4px 12px;background:color-mix(in srgb,var(--brand) 8%,transparent);border:1px solid color-mix(in srgb,var(--brand) 20%,transparent);color:var(--brand);white-space:normal;max-width:100%;line-height:1.45}
 .dmeta .dcase{font-style:italic}
 .ledger-note{margin-top:20px;font-size:13px;color:var(--muted);max-width:820px;border-left:3px solid var(--border);padding-left:16px;font-style:italic}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}

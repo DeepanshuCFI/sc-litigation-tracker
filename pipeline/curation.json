@@ -1140,6 +1140,66 @@
           "significance": "major"
         }
       }
+    },
+    {
+      "id": "ker-hc-road-safety-2026",
+      "match": [
+        "road safety in kerala"
+      ],
+      "match_source": "Kerala High Court",
+      "title": "Suo Motu, In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala",
+      "case_number": "WP(C) 35016/2026 (arising out of WP(C) 15090/2020)",
+      "court": "High Court of Kerala",
+      "case_type": "Suo motu writ petition",
+      "status": "pending",
+      "filed_year": 2026,
+      "themes": [
+        "institutions",
+        "enforcement",
+        "road engineering",
+        "pedestrian safety",
+        "black spots"
+      ],
+      "topics": [
+        "institutions",
+        "enforcement",
+        "road engineering",
+        "pedestrian safety"
+      ],
+      "why_it_matters": "The Kerala High Court registered this case on its own motion in 2026, out of a public interest petition an advocate filed in 2020. Its order of 24 September 2026 said hundreds of lives could be saved if the authorities worked together, and that the time had come for comprehensive, time-bound directions. It set out directions under 17 heads, from local roads, speed enforcement and private bus timings to accident black spots and funding, and made the Chief Secretary the nodal authority. It also ordered an Integrated Road Safety Monitoring Platform, on which every road safety defect is to have a named officer, a remedy and a time limit. Twenty-one authorities are respondents, among them State departments, the national highway authority, the electricity board and the water authority. The Court has since widened the case to pedestrian safety in Kochi.",
+      "latest_development": "30 November 2026: after two pedestrians were killed in Kochi, the Court added the city's civic bodies as parties, asked for a detailed affidavit on footpaths, crossings and road markings, and ordered the 'Traffic Eye' complaint number onto every bus within two weeks. It listed the case for 14 December 2026. Indian Kanoon does not carry this case, so this entry is kept by hand. The order of 15 October 2026 is not on record here.",
+      "next_listing": "14 December 2026 (per order of 2026-11-30)",
+      "manual_orders": [
+        {
+          "date": "2026-09-24",
+          "link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf",
+          "source": "Kerala High Court order in WP(C) 15090/2020, from which this case arose; copy published by LiveLaw"
+        },
+        {
+          "date": "2026-11-03",
+          "link": "https://www.verdictum.in/pdf_upload/2026/11/12/2157003501620262watermark-1787559.pdf",
+          "source": "Kerala High Court order, copy published by Verdictum"
+        },
+        {
+          "date": "2026-11-30",
+          "link": "https://www.livelaw.in/pdf_upload/2026/12/03/road-safety-0112-715668.pdf",
+          "source": "Kerala High Court order, copy published by LiveLaw"
+        }
+      ],
+      "order_notes": {
+        "2026-09-24": {
+          "gist": "Passed in the 2020 petition this case grew out of. The Court said hundreds of lives could be saved with a concerted effort, and that the time had come for comprehensive, time-bound directions. It set them out under 17 heads. Among them: a road inventory by every local body in 60 days, bus timetables that do not force speeding, GPS tracking on all stage carriage buses in six months, action at every accident black spot, and an Integrated Road Safety Monitoring Platform to be working in six months. The Chief Secretary is the nodal authority and a first compliance report was due in 75 days. The Court said a suo motu case, 'In Re: Road Safety in Kerala', should be registered with 21 authorities as respondents.",
+          "significance": "major"
+        },
+        "2026-11-03": {
+          "gist": "Only the Public Works Department and the Transport Commissioner had replied to the September directions. The Court found the Public Works affidavit general and silent on the Comptroller and Auditor General's findings, and asked for a detailed one with the records it had called for. It noted that the State has 726 enforcement cameras but only four speed detection systems, and told the Transport Commissioner to find high-risk locations, install more and report. The other respondents got three more weeks to bring concrete proposals. The police chief is to nominate an officer to the platform's steering committee.",
+          "significance": "major"
+        },
+        "2026-11-30": {
+          "gist": "The Court turned to pedestrians after two women were killed in Kochi in November, one on a stretch with no footpath and one at a signal junction. Citing the Supreme Court on the right to walk on footpaths, it added Kochi's municipal corporation, two development authorities, the Smart Mission, Kochi Metro, the National Informatics Centre and the district's private bus operators as parties. It asked for a detailed affidavit on road ownership, footpaths, crossings, traffic engineering staff and spending. It ordered the 'Traffic Eye' complaint number onto the front and rear of every bus within two weeks. It said it does not approve of a separate road safety plan with IIT Madras, if one has been decided outside the statutory framework. Next hearing 14 December 2026.",
+          "significance": "major"
+        }
+      }
     }
   ],
   "notable_judgments": [

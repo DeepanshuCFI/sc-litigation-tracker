@@ -2595,6 +2595,63 @@
    "order_count": 3,
    "first_order": "2025-10-15",
    "latest_order": "2026-05-13"
+  },
+  {
+   "id": "ker-hc-road-safety-2026",
+   "title": "Suo Motu, In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala",
+   "case_number": "WP(C) 35016/2026 (arising out of WP(C) 15090/2020)",
+   "court": "High Court of Kerala",
+   "case_type": "Suo motu writ petition",
+   "status": "pending",
+   "filed_year": 2026,
+   "themes": [
+    "institutions",
+    "enforcement",
+    "road engineering",
+    "pedestrian safety",
+    "black spots"
+   ],
+   "topics": [
+    "institutions",
+    "enforcement",
+    "road engineering",
+    "pedestrian safety"
+   ],
+   "why_it_matters": "The Kerala High Court registered this case on its own motion in 2026, out of a public interest petition an advocate filed in 2020. Its order of 24 September 2026 said hundreds of lives could be saved if the authorities worked together, and that the time had come for comprehensive, time-bound directions. It set out directions under 17 heads, from local roads, speed enforcement and private bus timings to accident black spots and funding, and made the Chief Secretary the nodal authority. It also ordered an Integrated Road Safety Monitoring Platform, on which every road safety defect is to have a named officer, a remedy and a time limit. Twenty-one authorities are respondents, among them State departments, the national highway authority, the electricity board and the water authority. The Court has since widened the case to pedestrian safety in Kochi.",
+   "latest_development": "30 November 2026: after two pedestrians were killed in Kochi, the Court added the city's civic bodies as parties, asked for a detailed affidavit on footpaths, crossings and road markings, and ordered the 'Traffic Eye' complaint number onto every bus within two weeks. It listed the case for 14 December 2026. Indian Kanoon does not carry this case, so this entry is kept by hand. The order of 15 October 2026 is not on record here.",
+   "next_listing": "14 December 2026 (per order of 2026-11-30)",
+   "orders": [
+    {
+     "date": "2026-09-24",
+     "tid": null,
+     "link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf",
+     "manual": true,
+     "source": "Kerala High Court order in WP(C) 15090/2020, from which this case arose; copy published by LiveLaw",
+     "gist": "Passed in the 2020 petition this case grew out of. The Court said hundreds of lives could be saved with a concerted effort, and that the time had come for comprehensive, time-bound directions. It set them out under 17 heads. Among them: a road inventory by every local body in 60 days, bus timetables that do not force speeding, GPS tracking on all stage carriage buses in six months, action at every accident black spot, and an Integrated Road Safety Monitoring Platform to be working in six months. The Chief Secretary is the nodal authority and a first compliance report was due in 75 days. The Court said a suo motu case, 'In Re: Road Safety in Kerala', should be registered with 21 authorities as respondents.",
+     "significance": "major"
+    },
+    {
+     "date": "2026-11-03",
+     "tid": null,
+     "link": "https://www.verdictum.in/pdf_upload/2026/11/12/2157003501620262watermark-1787559.pdf",
+     "manual": true,
+     "source": "Kerala High Court order, copy published by Verdictum",
+     "gist": "Only the Public Works Department and the Transport Commissioner had replied to the September directions. The Court found the Public Works affidavit general and silent on the Comptroller and Auditor General's findings, and asked for a detailed one with the records it had called for. It noted that the State has 726 enforcement cameras but only four speed detection systems, and told the Transport Commissioner to find high-risk locations, install more and report. The other respondents got three more weeks to bring concrete proposals. The police chief is to nominate an officer to the platform's steering committee.",
+     "significance": "major"
+    },
+    {
+     "date": "2026-11-30",
+     "tid": null,
+     "link": "https://www.livelaw.in/pdf_upload/2026/12/03/road-safety-0112-715668.pdf",
+     "manual": true,
+     "source": "Kerala High Court order, copy published by LiveLaw",
+     "gist": "The Court turned to pedestrians after two women were killed in Kochi in November, one on a stretch with no footpath and one at a signal junction. Citing the Supreme Court on the right to walk on footpaths, it added Kochi's municipal corporation, two development authorities, the Smart Mission, Kochi Metro, the National Informatics Centre and the district's private bus operators as parties. It asked for a detailed affidavit on road ownership, footpaths, crossings, traffic engineering staff and spending. It ordered the 'Traffic Eye' complaint number onto the front and rear of every bus within two weeks. It said it does not approve of a separate road safety plan with IIT Madras, if one has been decided outside the statutory framework. Next hearing 14 December 2026.",
+     "significance": "major"
+    }
+   ],
+   "order_count": 3,
+   "first_order": "2026-09-24",
+   "latest_order": "2026-11-30"
   }
  ],
  "notable_judgments": [
@@ -3662,6 +3719,21 @@
    "link": "https://indiankanoon.org/doc/92567359/"
   },
   {
+   "id": "ker-hc-road-safety-2026-20260924-2",
+   "case_id": "ker-hc-road-safety-2026",
+   "order_date": "2026-09-24",
+   "order_tid": null,
+   "order_link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf",
+   "directive": "Constitute a District Road Safety Monitoring Committee in every district where none exists. The committee must meet at least once a month.",
+   "authority": "District Collectors",
+   "granted": "within 15 days",
+   "due": "2026-10-09",
+   "theme": "institutions",
+   "case_title": "Suo Motu, In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala",
+   "court": "High Court of Kerala",
+   "link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf"
+  },
+  {
    "id": "nic-20260922-consolidated",
    "case_id": "national-insurance-company-limited-2026",
    "order_date": "2026-09-22",
@@ -3674,6 +3746,21 @@
    "case_title": "National Insurance Company Limited vs Smt. Thungala Dhana Laxmi",
    "court": "Supreme Court of India",
    "link": "https://indiankanoon.org/doc/6030964/"
+  },
+  {
+   "id": "ker-hc-road-safety-2026-20260924-0",
+   "case_id": "ker-hc-road-safety-2026",
+   "order_date": "2026-09-24",
+   "order_tid": null,
+   "order_link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf",
+   "directive": "Release adequate funds to develop and run the Integrated Road Safety Monitoring Platform.",
+   "authority": "Finance Department, Kerala",
+   "granted": "within 30 days",
+   "due": "2026-10-24",
+   "theme": "institutions",
+   "case_title": "Suo Motu, In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala",
+   "court": "High Court of Kerala",
+   "link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf"
   },
   {
    "id": "rajaseekaran-20260915-mathura-road",
@@ -3757,6 +3844,22 @@
    "case_title": "In the Matter of Safety on the Highways v. State of Rajasthan (earlier Himmat Singh Gehlot v. State of Rajasthan)",
    "court": "Rajasthan High Court",
    "link": "https://indiankanoon.org/doc/127453475/"
+  },
+  {
+   "id": "ker-hc-road-safety-2026-20260924-3",
+   "case_id": "ker-hc-road-safety-2026",
+   "order_date": "2026-09-24",
+   "order_tid": null,
+   "order_link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf",
+   "directive": "Prepare an inventory of the roads under each local body's control, with the condition of each road and the safety defects that need fixing.",
+   "authority": "Every local body in Kerala",
+   "granted": "within 60 days",
+   "due": "2026-11-23",
+   "theme": "road engineering",
+   "status_note": "The Local Self Government Department's affidavit, noted in the order of 30 November 2026, says municipal and panchayat secretaries were told to send in reports. The Court has not recorded that the inventories are complete.",
+   "case_title": "Suo Motu, In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala",
+   "court": "High Court of Kerala",
+   "link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf"
   },
   {
    "id": "rajaseekaran-20260915-vltd-report",
@@ -3992,6 +4095,52 @@
    "link": "https://indiankanoon.org/doc/103028781/"
   },
   {
+   "id": "ker-hc-road-safety-2026-20260924-9",
+   "case_id": "ker-hc-road-safety-2026",
+   "order_date": "2026-09-24",
+   "order_tid": null,
+   "order_link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf",
+   "directive": "File the first consolidated compliance report, in tabular form, collating the reports of all agencies. Quarterly reports follow.",
+   "authority": "Chief Secretary, Kerala",
+   "granted": "within 75 days",
+   "due": "2026-12-08",
+   "theme": "institutions",
+   "status_note": "On 30 November 2026 the Court asked every respondent for a status report at the next hearing, listed for 14 December 2026.",
+   "case_title": "Suo Motu, In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala",
+   "court": "High Court of Kerala",
+   "link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf"
+  },
+  {
+   "id": "ker-hc-road-safety-2026-20261130-0",
+   "case_id": "ker-hc-road-safety-2026",
+   "order_date": "2026-11-30",
+   "order_tid": null,
+   "order_link": "https://www.livelaw.in/pdf_upload/2026/12/03/road-safety-0112-715668.pdf",
+   "directive": "Display the 'Traffic Eye' complaint number 6238100100 on the front and rear of every public and private bus, so that people can report speeding and dangerous driving.",
+   "authority": "Commissioner of Police, Kochi, and the Transport Commissioner",
+   "granted": "within two weeks",
+   "due": "2026-12-14",
+   "theme": "enforcement",
+   "case_title": "Suo Motu, In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala",
+   "court": "High Court of Kerala",
+   "link": "https://www.livelaw.in/pdf_upload/2026/12/03/road-safety-0112-715668.pdf"
+  },
+  {
+   "id": "ker-hc-road-safety-2026-20261130-2",
+   "case_id": "ker-hc-road-safety-2026",
+   "order_date": "2026-11-30",
+   "order_tid": null,
+   "order_link": "https://www.livelaw.in/pdf_upload/2026/12/03/road-safety-0112-715668.pdf",
+   "directive": "Name a senior officer as nodal officer, with a team, to see that the Court's directions are carried out, and give the Court their details.",
+   "authority": "Every respondent",
+   "granted": "by the next hearing, listed for 14 December 2026",
+   "due": "2026-12-14",
+   "theme": "institutions",
+   "case_title": "Suo Motu, In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala",
+   "court": "High Court of Kerala",
+   "link": "https://www.livelaw.in/pdf_upload/2026/12/03/road-safety-0112-715668.pdf"
+  },
+  {
    "id": "oriental-insurance-2026-20261210-0",
    "case_id": "oriental-insurance-2026",
    "order_date": "2026-12-10",
@@ -4047,6 +4196,37 @@
    "case_title": "SaveLIFE Foundation v. Union of India (Emergency Care)",
    "court": "Supreme Court of India",
    "link": "https://indiankanoon.org/doc/163541000/"
+  },
+  {
+   "id": "ker-hc-road-safety-2026-20260924-4",
+   "case_id": "ker-hc-road-safety-2026",
+   "order_date": "2026-09-24",
+   "order_tid": null,
+   "order_link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf",
+   "directive": "Revise the running times and timetables attached to private bus permits, after GPS-based studies, so that no bus has to break the speed limit to keep its schedule.",
+   "authority": "Regional Transport Authorities, with the Transport Commissioner",
+   "granted": "within 120 days",
+   "due": "2027-01-22",
+   "theme": "enforcement",
+   "status_note": "The order of 30 November 2026 records that a stakeholders' meeting was held on 13 November 2026 and that Regional Transport Officers were told to begin with Ernakulam and Kozhikode districts.",
+   "case_title": "Suo Motu, In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala",
+   "court": "High Court of Kerala",
+   "link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf"
+  },
+  {
+   "id": "ker-hc-road-safety-2026-20260924-8",
+   "case_id": "ker-hc-road-safety-2026",
+   "order_date": "2026-09-24",
+   "order_tid": null,
+   "order_link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf",
+   "directive": "Prepare a geo-referenced list of all accident black spots within 60 days. Install lighting, speed cameras, warning signs and bar markings at every identified black spot within four months.",
+   "authority": "NATPAC, Public Works Department and NHAI",
+   "granted": "list within 60 days; works within four months",
+   "due": "2027-01-24",
+   "theme": "road engineering",
+   "case_title": "Suo Motu, In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala",
+   "court": "High Court of Kerala",
+   "link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf"
   },
   {
    "id": "tripura-hc-pil-6-2026-20260908-1",
@@ -4136,6 +4316,70 @@
    "case_title": "S. Rajaseekaran v. Union of India",
    "court": "Supreme Court of India",
    "link": "https://api.sci.gov.in/supremecourt/2012/20376/20376_2012_6_302_77290_Order_16-Dec-2026.pdf"
+  },
+  {
+   "id": "ker-hc-road-safety-2026-20260924-1",
+   "case_id": "ker-hc-road-safety-2026",
+   "order_date": "2026-09-24",
+   "order_tid": null,
+   "order_link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf",
+   "directive": "Develop the Integrated Road Safety Monitoring Platform and put it into operation. It must let citizens report road hazards, route each one to the officer responsible, and track black spots, safety audits and enforcement.",
+   "authority": "Kerala Road Safety Authority, with a Steering Committee",
+   "granted": "within six months",
+   "due": "2027-03-24",
+   "theme": "institutions",
+   "status_note": "On 3 November 2026 the Court reminded the Transport Commissioner that the platform must carry all ten modules it had listed, and must not stop at combining existing systems.",
+   "case_title": "Suo Motu, In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala",
+   "court": "High Court of Kerala",
+   "link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf"
+  },
+  {
+   "id": "ker-hc-road-safety-2026-20260924-5",
+   "case_id": "ker-hc-road-safety-2026",
+   "order_date": "2026-09-24",
+   "order_tid": null,
+   "order_link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf",
+   "directive": "Fit all stage carriage buses, private buses included, with GPS tracking devices. The Transport Department must have access to the data to check running times and speed.",
+   "authority": "Transport Department, Kerala",
+   "granted": "within six months",
+   "due": "2027-03-24",
+   "theme": "enforcement",
+   "status_note": "The Transport Commissioner told the Court that 2,35,236 public transport vehicles are registered on the State's SurakshaMitr tracking portal (order of 3 November 2026).",
+   "case_title": "Suo Motu, In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala",
+   "court": "High Court of Kerala",
+   "link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf"
+  },
+  {
+   "id": "ker-hc-road-safety-2026-20260924-7",
+   "case_id": "ker-hc-road-safety-2026",
+   "order_date": "2026-09-24",
+   "order_tid": null,
+   "order_link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf",
+   "directive": "Bring electronic monitoring and enforcement under Section 136A of the Motor Vehicles Act into operation on all State Highways and identified high-risk urban roads.",
+   "authority": "Transport Commissioner, Kerala Police and Kerala Road Safety Authority",
+   "granted": "within six months",
+   "due": "2027-03-24",
+   "theme": "enforcement",
+   "status_note": "On 3 November 2026 the Court recorded the State's account that 726 enforcement cameras operate under the Safe Kerala project, only four of them speed detection systems.",
+   "case_title": "Suo Motu, In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala",
+   "court": "High Court of Kerala",
+   "link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf"
+  },
+  {
+   "id": "ker-hc-road-safety-2026-20260924-6",
+   "case_id": "ker-hc-road-safety-2026",
+   "order_date": "2026-09-24",
+   "order_tid": null,
+   "order_link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf",
+   "directive": "Set up an Expert Committee to study and recommend a reformed operating model for private buses. The Court said the root cause of racing between buses is that each operator keeps the fares it collects. The committee must report to the State and the Court within 180 days of being set up.",
+   "authority": "Transport Commissioner; Expert Committee",
+   "granted": "committee within 90 days; report within 180 days of its constitution",
+   "due": "2027-04-29",
+   "theme": "institutions",
+   "status_note": "The Transport Commissioner constituted the committee on 31 October 2026 (order of 30 November 2026). Its report falls due 180 days after that date.",
+   "case_title": "Suo Motu, In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala",
+   "court": "High Court of Kerala",
+   "link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf"
   },
   {
    "id": "phalodi-20260413-drone",
@@ -4395,6 +4639,51 @@
    "case_title": "Court on its Own Motion v. State of Jharkhand (Harmu Bypass Road, Ranchi)",
    "court": "High Court of Jharkhand",
    "link": "https://indiankanoon.org/doc/116906834/"
+  },
+  {
+   "id": "ker-hc-road-safety-2026-20261103-0",
+   "case_id": "ker-hc-road-safety-2026",
+   "order_date": "2026-11-03",
+   "order_tid": null,
+   "order_link": "https://www.verdictum.in/pdf_upload/2026/11/12/2157003501620262watermark-1787559.pdf",
+   "directive": "File a detailed affidavit that answers the Comptroller and Auditor General's findings on road quality, sets out what has been done and what is proposed, and produce the records the Court called for.",
+   "authority": "Public Works Department, Kerala",
+   "granted": "no date fixed",
+   "due": null,
+   "theme": "road engineering",
+   "case_title": "Suo Motu, In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala",
+   "court": "High Court of Kerala",
+   "link": "https://www.verdictum.in/pdf_upload/2026/11/12/2157003501620262watermark-1787559.pdf"
+  },
+  {
+   "id": "ker-hc-road-safety-2026-20261103-1",
+   "case_id": "ker-hc-road-safety-2026",
+   "order_date": "2026-11-03",
+   "order_tid": null,
+   "order_link": "https://www.verdictum.in/pdf_upload/2026/11/12/2157003501620262watermark-1787559.pdf",
+   "directive": "Identify locations with frequent speeding and crashes, install more speed violation detection systems there, and report the locations, the number proposed and the time frame.",
+   "authority": "Transport Commissioner, Kerala",
+   "granted": "no date fixed",
+   "due": null,
+   "theme": "enforcement",
+   "case_title": "Suo Motu, In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala",
+   "court": "High Court of Kerala",
+   "link": "https://www.verdictum.in/pdf_upload/2026/11/12/2157003501620262watermark-1787559.pdf"
+  },
+  {
+   "id": "ker-hc-road-safety-2026-20261130-1",
+   "case_id": "ker-hc-road-safety-2026",
+   "order_date": "2026-11-30",
+   "order_tid": null,
+   "order_link": "https://www.livelaw.in/pdf_upload/2026/12/03/road-safety-0112-715668.pdf",
+   "directive": "File a comprehensive affidavit on the roads within Kochi's municipal limits: who owns and maintains each road, footpaths and crossings, traffic engineering staff, coordination between agencies and money spent on pedestrian safety.",
+   "authority": "Kochi Municipal Corporation",
+   "granted": "no date fixed",
+   "due": null,
+   "theme": "pedestrian safety",
+   "case_title": "Suo Motu, In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala",
+   "court": "High Court of Kerala",
+   "link": "https://www.livelaw.in/pdf_upload/2026/12/03/road-safety-0112-715668.pdf"
   }
  ],
  "borderline_excluded": [
