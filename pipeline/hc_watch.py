@@ -21,6 +21,7 @@ Usage: python3 pipeline/hc_watch.py [--no-discovery]
 
 import argparse
 import json
+import os
 import sys
 from datetime import date
 from pathlib import Path
@@ -32,6 +33,13 @@ from build_registry import is_supreme_court
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_PATH = ROOT / "data" / "hc_watch.json"
+
+# How far one check may look: web searches, and pages opened. The first live run
+# (22 Dec 2026) stopped early at 6 and 4. On the API these larger limits apply
+# once its prompt cache is seen working, which keeps the cost of the extra
+# reading down (llm_api.research); until then that backend stays at 6 and 4.
+MAX_SEARCHES = int(os.environ.get("HC_WATCH_MAX_SEARCHES", "12"))
+MAX_FETCHES = int(os.environ.get("HC_WATCH_MAX_FETCHES", "8"))
 
 SYSTEM = (
     "You check Indian court news for Crashfree India's road-safety litigation tracker. Report only "
@@ -138,7 +146,8 @@ def main() -> None:
         if ac.LLM_DOWN["reason"]:
             break
         try:
-            res = ac.research(SYSTEM, case_prompt(spec, latest.get(spec["id"])), CASE_SCHEMA)
+            res = ac.research(SYSTEM, case_prompt(spec, latest.get(spec["id"])), CASE_SCHEMA,
+                              MAX_SEARCHES, MAX_FETCHES)
             updates = []
             for u in res.get("updates", []):
                 key = f"{spec['id']}|{u.get('date')}"
@@ -156,7 +165,8 @@ def main() -> None:
         try:
             since = date.today().replace(day=1).isoformat()   # this month; the sweep runs weekly
             known = [f"{s['title']} ({s.get('court')})" for s in hc]
-            res = ac.research(SYSTEM, discovery_prompt(known, since), DISCOVERY_SCHEMA)
+            res = ac.research(SYSTEM, discovery_prompt(known, since), DISCOVERY_SCHEMA,
+                              MAX_SEARCHES, MAX_FETCHES)
             for m in res.get("matters", []):
                 key = f"new|{m.get('court')}|{m.get('case_number') or m.get('title')}"
                 out["new_matters"].append({**m, "first_reported": key not in seen})

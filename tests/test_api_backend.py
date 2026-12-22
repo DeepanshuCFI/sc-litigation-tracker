@@ -26,10 +26,11 @@ SCHEMA = {"type": "object", "properties": {"gist": {"type": "string"}},
 
 
 def reply(text='{"gist": "ok"}', stop="end_turn", tokens_in=9000, tokens_out=700, searches=0,
-          model="claude-opus-5-5"):
-    usage = NS(input_tokens=tokens_in, output_tokens=tokens_out, cache_creation_input_tokens=None,
-               cache_read_input_tokens=None,
-               server_tool_use=NS(web_search_requests=searches) if searches else None)
+          model="claude-opus-5-5", fetches=0, cache_read=None, cache_write=None):
+    usage = NS(input_tokens=tokens_in, output_tokens=tokens_out, cache_creation_input_tokens=cache_write,
+               cache_read_input_tokens=cache_read,
+               server_tool_use=(NS(web_search_requests=searches, web_fetch_requests=fetches)
+                                if searches or fetches else None))
     return NS(content=[NS(type="thinking", thinking=""), NS(type="text", text=text)],
               stop_reason=stop, usage=usage, model=model)
 
@@ -74,7 +75,8 @@ class Base(unittest.TestCase):
         patches = [
             mock.patch.object(llm_api, "SPEND_PATH", self.spend_path),
             mock.patch.dict(llm_api.RUN, {"usd": 0.0, "calls": 0, "input_tokens": 0,
-                                          "output_tokens": 0, "web_searches": 0}),
+                                          "output_tokens": 0, "web_searches": 0,
+                                          "cache_read_tokens": 0, "cache_write_tokens": 0}),
             mock.patch.dict(os.environ, {"LLM_MONTHLY_CAP_USD": "30", "LLM_RUN_CAP_USD": "5"}),
             mock.patch.dict(llm_api._CLIENT, {"client": None}),
             mock.patch.dict(ac.LLM_DOWN, {"reason": None}),
@@ -97,6 +99,15 @@ class Pricing(Base):
         # 9,000 in at $4 and 700 out at $20 per million, plus two searches at a cent each
         usd = llm_api.cost_usd("claude-opus-5-5", reply(searches=2).usage)
         self.assertAlmostEqual(usd, 9000 * 4 / 1e6 + 700 * 20 / 1e6 + 0.02, places=6)
+
+    def test_tokens_read_back_from_the_cache_are_priced_at_the_cached_rate(self):
+        # 1,000 fresh, 20,000 written to the cache at 1.25x, 100,000 read back at 0.05x
+        usage = reply(tokens_in=1000, tokens_out=0, cache_write=20000, cache_read=100000).usage
+        self.assertAlmostEqual(llm_api.cost_usd("claude-opus-5-5", usage),
+                               (1000 + 1.25 * 20000 + 0.05 * 100000) * 4 / 1e6, places=6)
+        # a model with no cached rate on file is counted at 0.10x, never less
+        self.assertAlmostEqual(llm_api.cost_usd("claude-opus-5", usage),
+                               (1000 + 1.25 * 20000 + 0.10 * 100000) * 5 / 1e6, places=6)
 
     def test_an_unknown_model_is_priced_at_the_dearest_rate(self):
         usage = reply().usage
@@ -198,6 +209,99 @@ class WebStep(Base):
         self.assertEqual((month["calls"], month["web_searches"]), (2, 4))
 
 
+WEB_SCHEMA = {"type": "object", "required": ["updates", "note"]}
+FOUND = '{"updates": [], "note": "nothing new"}'
+
+
+def limits(request):
+    return [t["max_uses"] for t in request["tools"]]
+
+
+class WebLimits(Base):
+    """The High Court watch asks for 12 searches and 8 pages. Re-reading that much
+    without the prompt cache would cost several times more, so the larger limits
+    are used only once a web call has been seen reading from the cache."""
+
+    def research(self, client, searches=12, fetches=8):
+        llm_api.set_client(client)
+        return llm_api.research("system", "what happened?", WEB_SCHEMA, searches, fetches)
+
+    def test_caching_is_asked_for_and_long_pages_are_cut(self):
+        client = FakeClient([reply(text=FOUND)])
+        self.research(client)
+        sent = client.sent[0]
+        self.assertEqual(sent["cache_control"], {"type": "ephemeral"})
+        self.assertEqual(sent["tools"][1]["max_content_tokens"], llm_api.FETCH_MAX_CONTENT_TOKENS)
+
+    def test_until_the_cache_is_seen_working_the_base_limits_hold(self):
+        client = FakeClient([reply(text=FOUND, searches=6, fetches=4)])   # no cached reads at all
+        self.research(client)
+        self.assertEqual(limits(client.sent[0]), [6, 4])
+        self.assertFalse(llm_api.web_cache_working())
+        self.assertEqual(self.spend()["web_cache"]["working"], False)
+
+    def test_once_the_cache_is_seen_working_the_larger_limits_are_used(self):
+        client = FakeClient([reply(text=FOUND, searches=6, fetches=4, tokens_in=4000,
+                                   cache_write=60000, cache_read=270000),
+                             reply(text=FOUND, searches=12, fetches=8, cache_read=900000)])
+        self.research(client)
+        self.assertEqual(limits(client.sent[0]), [6, 4])
+        self.assertTrue(llm_api.web_cache_working())
+        self.research(client)
+        self.assertEqual(limits(client.sent[1]), [12, 8])
+        month = self.spend()["months"][llm_api.month_key()]
+        self.assertEqual((month["cache_write_tokens"], month["cache_read_tokens"]), (60000, 1170000))
+        self.assertEqual(llm_api.run_summary()["web_limits"], "raised")
+
+    def test_a_later_call_with_no_cached_reads_drops_back_to_the_base_limits(self):
+        client = FakeClient([reply(text=FOUND, searches=6, fetches=4, cache_read=270000),
+                             reply(text=FOUND, searches=12, fetches=8),      # the cache did not serve it
+                             reply(text=FOUND)])
+        for _ in range(3):
+            self.research(client)
+        self.assertEqual([limits(r) for r in client.sent], [[6, 4], [12, 8], [6, 4]])
+
+    def test_a_call_that_barely_searched_proves_nothing_either_way(self):
+        client = FakeClient([reply(text=FOUND, searches=6, fetches=4, cache_read=270000),
+                             reply(text=FOUND, searches=1)])
+        self.research(client)
+        self.research(client)
+        self.assertTrue(llm_api.web_cache_working())
+
+    def test_a_few_cached_tokens_are_not_taken_as_proof(self):
+        client = FakeClient([reply(text=FOUND, searches=6, fetches=4, cache_read=900)])
+        self.research(client)
+        self.assertFalse(llm_api.web_cache_working())
+
+    def test_a_smaller_request_is_never_raised(self):
+        client = FakeClient([reply(text=FOUND, searches=6, fetches=4, cache_read=270000),
+                             reply(text=FOUND)])
+        self.research(client)
+        self.research(client, searches=3, fetches=2)
+        self.assertEqual(limits(client.sent[1]), [3, 2])
+
+    def test_if_the_api_refuses_the_cached_shape_the_old_request_is_sent(self):
+        self.spend_path.write_text(json.dumps({"months": {}, "web_cache": {"working": True}}))
+        client = FakeClient([BadRequestError("cache_control: unexpected")],
+                            plain_replies=[reply(text=FOUND, searches=6, fetches=4)])
+        self.assertEqual(self.research(client), {"updates": [], "note": "nothing new"})
+        self.assertEqual(limits(client.sent[0]), [12, 8])
+        plain = client.plain_sent[0]
+        self.assertNotIn("cache_control", plain)
+        self.assertEqual(limits(plain), [6, 4])                  # uncached, so not the larger limits
+        self.assertFalse(llm_api.web_cache_working())            # and it stays there next time
+
+    def test_three_raised_checks_fit_inside_one_runs_limit(self):
+        # what the weekly run does: two watched cases and the sweep for new matters
+        worst = llm_api.worst_case_web_usd(3000, llm_api.MAX_TOKENS, 12, 8)
+        typical = 1.30
+        self.assertLess(2 * typical + worst, llm_api.run_cap())
+
+    def test_the_watch_asks_for_twelve_searches_and_eight_pages(self):
+        import hc_watch
+        self.assertEqual((hc_watch.MAX_SEARCHES, hc_watch.MAX_FETCHES), (12, 8))
+
+
 class Switch(Base):
     """auto_curate.ask() picks the backend from LLM_BACKEND."""
 
@@ -285,6 +389,24 @@ class RealSdk(Base):
         llm_api.research("system", "what happened?", {"type": "object", "required": ["updates", "note"]})
         self.assertEqual(seen[1][1]["messages"][1]["role"], "assistant")
         self.assertEqual(self.spend()["months"][llm_api.month_key()]["web_searches"], 3)
+
+    def test_web_step_goes_out_with_caching_on_and_cached_reads_are_counted(self):
+        done = self.body('{"updates": [], "note": ""}', searches=6)
+        done["usage"].update({"input_tokens": 4000, "cache_creation_input_tokens": 60000,
+                              "cache_read_input_tokens": 270000})
+        done["usage"]["server_tool_use"]["web_fetch_requests"] = 4
+        c, seen = self.client([done])
+        llm_api.set_client(c)
+        llm_api.research("system", "what happened?", {"type": "object", "required": ["updates", "note"]}, 12, 8)
+        sent = seen[0][1]
+        self.assertEqual(sent["cache_control"], {"type": "ephemeral"})
+        self.assertEqual(sent["tools"][1], {"type": "web_fetch_20260318", "name": "web_fetch", "max_uses": 4,
+                                            "max_content_tokens": llm_api.FETCH_MAX_CONTENT_TOKENS})
+        month = self.spend()["months"][llm_api.month_key()]
+        self.assertEqual(month["cache_read_tokens"], 270000)
+        self.assertAlmostEqual(month["usd"], (4000 + 1.25 * 60000 + 0.05 * 270000) * 4 / 1e6
+                               + 700 * 20 / 1e6 + 0.06, places=4)
+        self.assertTrue(llm_api.web_cache_working())
 
 
 if __name__ == "__main__":

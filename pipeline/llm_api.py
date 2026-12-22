@@ -46,10 +46,28 @@ PRICES = {
 }
 WEB_SEARCH_USD = 0.01          # $10 per 1,000 searches; web fetch has no charge of its own
 CACHE_WRITE, CACHE_READ = 1.25, 0.10
+# A cached read costs 0.05x of input on this model (Anthropic's prompt caching
+# page, read 22 Dec 2026). Any other model is counted at 0.10x, which can only
+# over-count against the cap.
+CACHE_READ_BY_MODEL = {"claude-opus-5-5": 0.05}
 # worst-case input a web step can pull in, for the check made before sending
 TOKENS_PER_SEARCH, TOKENS_PER_FETCH = 15000, 25000
 
-RUN = {"usd": 0.0, "calls": 0, "input_tokens": 0, "output_tokens": 0, "web_searches": 0}
+# The web step. Each search or page it opens is re-read on every later step of
+# the same request, so its cost grows with the square of the number of steps
+# unless those re-reads come from the prompt cache. The larger limits a caller
+# asks for are therefore used only once a web call has been seen reading from
+# the cache; until then, and after any call that should have and did not, the
+# step keeps to the limits below. The first live web call on 22 Dec 2026 ran at
+# these limits with no caching: about 328,000 input tokens for ten searches and
+# pages, or roughly 6,000 tokens for each one.
+BASE_SEARCHES, BASE_FETCHES = 6, 4
+FETCH_MAX_CONTENT_TOKENS = 20000     # a long page is cut here before it is read
+TOKENS_PER_WEB_USE_CACHED = 10000    # the 6,000 measured, with room to spare
+MIN_CACHE_READ = 5000                # fewer cached tokens read back than this is not proof
+
+RUN = {"usd": 0.0, "calls": 0, "input_tokens": 0, "output_tokens": 0, "web_searches": 0,
+       "cache_read_tokens": 0, "cache_write_tokens": 0}
 _CLIENT = {"client": None}
 
 # Errors that mean "no call will work until a person does something", by class
@@ -108,7 +126,7 @@ def cost_usd(model: str, usage) -> float:
     p_in, p_out = _price(model)
     tokens_in = (_get(usage, "input_tokens")
                  + CACHE_WRITE * _get(usage, "cache_creation_input_tokens")
-                 + CACHE_READ * _get(usage, "cache_read_input_tokens"))
+                 + CACHE_READ_BY_MODEL.get(model, CACHE_READ) * _get(usage, "cache_read_input_tokens"))
     searches = _get(_get(usage, "server_tool_use", {}) or {}, "web_search_requests")
     return (tokens_in * p_in + _get(usage, "output_tokens") * p_out) / 1e6 + searches * WEB_SEARCH_USD
 
@@ -120,6 +138,35 @@ def worst_case_usd(prompt_chars: int, max_tokens: int, searches: int = 0, fetche
     p_in, p_out = _price(MODEL)
     tokens_in = prompt_chars / 2.5 + searches * TOKENS_PER_SEARCH + fetches * TOKENS_PER_FETCH
     return rounds * (tokens_in * p_in + max_tokens * p_out) / 1e6 + searches * WEB_SEARCH_USD
+
+
+def worst_case_web_usd(prompt_chars: int, max_tokens: int, searches: int, fetches: int) -> float:
+    """An upper estimate for a web call whose re-reads come from the cache: each
+    search or page is written to the cache once, then read back on every later
+    step. Sized from the one live run on record, so it is an estimate."""
+    p_in, p_out = _price(MODEL)
+    uses = searches + fetches
+    new = prompt_chars / 2.5 + uses * TOKENS_PER_WEB_USE_CACHED
+    reread = CACHE_READ_BY_MODEL.get(MODEL, CACHE_READ) * new * uses / 2
+    return ((CACHE_WRITE * new + reread) * p_in + max_tokens * p_out) / 1e6 + searches * WEB_SEARCH_USD
+
+
+def web_cache_working() -> bool:
+    """True once a web call has been seen reading its own results back from the
+    prompt cache, and no later call has failed to. Kept with the month's spend."""
+    return bool(load_spend().get("web_cache", {}).get("working"))
+
+
+def note_web_cache(cache_read_tokens: int, web_uses: int) -> None:
+    """Record what the last web call showed. A call that made fewer than two
+    searches or page opens had nothing to re-read, so it proves nothing."""
+    working = cache_read_tokens >= MIN_CACHE_READ
+    if not working and web_uses < 2:
+        return
+    spend = load_spend()
+    spend["web_cache"] = {"working": working, "seen": date.today().isoformat(),
+                          "cache_read_tokens": cache_read_tokens, "web_uses": web_uses}
+    SPEND_PATH.write_text(json.dumps(spend, indent=1, ensure_ascii=False))
 
 
 def reserve(worst: float) -> None:
@@ -146,9 +193,16 @@ def record(model: str, usage, label: str) -> float:
     RUN["input_tokens"] += _get(usage, "input_tokens")
     RUN["output_tokens"] += _get(usage, "output_tokens")
     RUN["web_searches"] += searches
+    cache_read = _get(usage, "cache_read_input_tokens")
+    cache_write = _get(usage, "cache_creation_input_tokens")
+    RUN["cache_read_tokens"] = RUN.get("cache_read_tokens", 0) + cache_read
+    RUN["cache_write_tokens"] = RUN.get("cache_write_tokens", 0) + cache_write
     spend = load_spend()
     m = spend["months"].setdefault(month_key(), {
         "usd": 0.0, "calls": 0, "input_tokens": 0, "output_tokens": 0, "web_searches": 0})
+    if cache_read or cache_write:
+        m["cache_read_tokens"] = m.get("cache_read_tokens", 0) + cache_read
+        m["cache_write_tokens"] = m.get("cache_write_tokens", 0) + cache_write
     m["usd"] = round(m["usd"] + usd, 4)
     m["calls"] += 1
     m["input_tokens"] += _get(usage, "input_tokens")
@@ -167,7 +221,10 @@ def run_summary() -> dict:
             "run_usd": round(RUN["usd"], 4), "month": month_key(),
             "month_usd": round(spent_this_month(), 4), "monthly_cap_usd": monthly_cap(),
             "input_tokens": RUN["input_tokens"], "output_tokens": RUN["output_tokens"],
-            "web_searches": RUN["web_searches"]}
+            "web_searches": RUN["web_searches"],
+            "cache_read_tokens": RUN.get("cache_read_tokens", 0),
+            "cache_write_tokens": RUN.get("cache_write_tokens", 0),
+            "web_limits": "raised" if web_cache_working() else "base"}
 
 
 def set_client(client) -> None:
@@ -294,33 +351,62 @@ def ask_json(system: str, user: str, schema: dict, label: str = "curation") -> d
     return parse_object(_text(resp), schema)
 
 
-def research(system: str, user: str, schema: dict, max_searches: int = 6, max_fetches: int = 4,
-             label: str = "web") -> dict:
+def _web_uses(usage) -> int:
+    tools = _get(usage, "server_tool_use", {}) or {}
+    return _get(tools, "web_search_requests") + _get(tools, "web_fetch_requests")
+
+
+def _web_tools(searches: int, fetches: int) -> list:
+    return [{"type": "web_search_20260318", "name": "web_search", "max_uses": searches},
+            {"type": "web_fetch_20260318", "name": "web_fetch", "max_uses": fetches,
+             "max_content_tokens": FETCH_MAX_CONTENT_TOKENS}]
+
+
+def research(system: str, user: str, schema: dict, max_searches: int = BASE_SEARCHES,
+             max_fetches: int = BASE_FETCHES, label: str = "web") -> dict:
     """A call that may search the web and open pages before it answers.
 
     Citations and an enforced output schema cannot be combined, so the schema
     goes in the prompt here and the reply is parsed. The server can pause a long
-    web turn (stop_reason pause_turn); the turn is then sent back to continue."""
+    web turn (stop_reason pause_turn); the turn is then sent back to continue.
+
+    Prompt caching is switched on for the request, which makes the API cache
+    each search result and page before its next step, so later steps read what
+    was gathered at the cached price. Limits above the base ones are used only
+    while that is known to be working (see web_cache_working)."""
     client = _client()
-    tools = [{"type": "web_search_20260318", "name": "web_search", "max_uses": max_searches},
-             {"type": "web_fetch_20260318", "name": "web_fetch", "max_uses": max_fetches}]
+    raised = web_cache_working()
+    searches = max_searches if raised else min(max_searches, BASE_SEARCHES)
+    fetches = max_fetches if raised else min(max_fetches, BASE_FETCHES)
     messages = [{"role": "user", "content": f"{user}\n\nWhen you have finished looking, "
                  f"{_schema_note(schema)}"}]
     prompt_chars = len(system) + len(messages[0]["content"])
-    reserve(worst_case_usd(prompt_chars, MAX_TOKENS, max_searches, max_fetches))
-    resp = None
+    if raised:
+        worst = worst_case_web_usd(prompt_chars, MAX_TOKENS, searches, fetches)
+    else:
+        worst = worst_case_usd(prompt_chars, MAX_TOKENS, searches, fetches)
+    reserve(worst)
+    resp, cache_read, uses = None, 0, 0
     for _ in range(MAX_RESUMES + 1):
-        kwargs = dict(model=MODEL, max_tokens=MAX_TOKENS, system=system, messages=messages,
-                      tools=tools, thinking={"type": "adaptive"},
-                      output_config={"effort": EFFORT})
-        resp = _send(client, kwargs)
-        record(_get(resp, "model", MODEL) or MODEL, _get(resp, "usage", {}), label)
+        base = dict(model=MODEL, max_tokens=MAX_TOKENS, system=system, messages=messages,
+                    thinking={"type": "adaptive"}, output_config={"effort": EFFORT})
+        cached = dict(base, tools=_web_tools(searches, fetches), cache_control={"type": "ephemeral"})
+        # if the API will not take the cached shape, fall back to the request as
+        # it was first sent on 22 Dec 2026: no caching, and so the base limits
+        plain = dict(base, tools=_web_tools(min(searches, BASE_SEARCHES), min(fetches, BASE_FETCHES)))
+        resp = _send(client, cached, plain)
+        usage = _get(resp, "usage", {})
+        record(_get(resp, "model", MODEL) or MODEL, usage, label)
+        cache_read += _get(usage, "cache_read_input_tokens")
+        uses += _web_uses(usage)
         if _get(resp, "stop_reason", "") != "pause_turn":
             break
         messages.append({"role": "assistant", "content": _get(resp, "content", [])})
         # a continued turn re-reads what it has gathered: check the budget again
-        reserve(worst_case_usd(prompt_chars, MAX_TOKENS, max_searches, max_fetches))
+        reserve(worst)
     else:
+        note_web_cache(cache_read, uses)
         raise RuntimeError(f"web step still paused after {MAX_RESUMES} continuations")
+    note_web_cache(cache_read, uses)
     _check_stop(resp)
     return parse_object(_text(resp), schema)
