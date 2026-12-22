@@ -924,6 +924,222 @@
         }
       },
       "web_watch": true
+    },
+    {
+      "id": "raj-hc-himmat-singh-gehlot-2025",
+      "match": [
+        "himmat singh gehlot",
+        "safety on the highways"
+      ],
+      "match_source": "Rajasthan High Court",
+      "match_query": "CW-24826/2025",
+      "title": "In the Matter of Safety on the Highways v. State of Rajasthan (earlier Himmat Singh Gehlot v. State of Rajasthan)",
+      "case_number": "D.B. Civil Writ Petition 24826/2025",
+      "court": "Rajasthan High Court",
+      "case_type": "PIL (continued as suo motu proceedings)",
+      "status": "pending",
+      "filed_year": 2025,
+      "themes": [
+        "highways",
+        "enforcement",
+        "institutions"
+      ],
+      "topics": [
+        "highways",
+        "enforcement",
+        "institutions"
+      ],
+      "why_it_matters": "This began as a public interest petition about a weighbridge and royalty check post standing beside a national highway at Jodhpur, about 300 metres from where four people died in a crash. The highway authority's own figures then showed 2,216 structures inside the right of way of national highways across Rajasthan. On 5 February 2026 the Rajasthan High Court at Jodhpur ordered all of them removed or relocated within two months. It also set out a statewide scheme: a highway safety task force in every district, GPS and GIS mapping, no new licences near highways without clearance, and a timeline for State rules on roadside activity. On 13 March 2026 it found that the petitioner had a personal stake, removed him as petitioner, and kept the case going on its own motion as \"In the matter of Safety on the Highways\".",
+      "latest_development": "1 October 2026: the Court noted that the State's response to its orders of 5 February and 13 July had not been received. It told the highway authority to survey and mark every structure inside the prohibited lines along national highways, and the State's urban, revenue and municipal bodies to remove them with police help, with a compliance report in six weeks. On 25 November 2026 the matter was put off to the week beginning 14 December 2026.",
+      "order_notes": {
+        "2026-01-22": {
+          "gist": "A company running a weighbridge beside the highway was added as a party. Its counsel assured the Court that anything standing within 75 metres of the centre of the highway would be removed. The Court ordered removal by 6 February, failing which the authorities must remove it by 9 February. It also asked the State and the highway authority for affidavits on unauthorised structures along highways across Rajasthan.",
+          "significance": "major"
+        },
+        "2026-02-05": {
+          "gist": "The highway authority's figures showed 2,216 structures inside the right of way of national highways in Rajasthan: 1,232 commercial, 881 residential and 103 religious. The Court held that none can be regularised and ordered all removed or relocated within two months, after notice and a hearing. It ordered a District Highway Safety Task Force in every district within seven days, GPS and GIS mapping, a review of licences near highways within 15 days, and a district-wise status report in two months.",
+          "significance": "major"
+        },
+        "2026-03-13": {
+          "gist": "The weighbridge had been moved beyond 75 metres and was allowed to operate, subject to a site check. The Court found that the petitioner had not disclosed his family's interest in mining and weighbridges. It removed him as petitioner, asked why he should not pay costs of Rs 25 lakh, and barred him from filing public interest petitions. It kept the case going on its own motion as \"In the matter of Safety on the Highways\" and appointed three advocates as amici curiae.",
+          "significance": "major"
+        },
+        "2026-05-15": {
+          "gist": "Heard with two older petitions listed at the Jaipur bench. The State said it was in the process of complying with the earlier orders. Status and progress reports are to be placed before the Court periodically.",
+          "significance": "routine"
+        },
+        "2026-07-13": {
+          "gist": "The Court said the steps taken so far were not satisfactory. It told the highway authority and the State to file a joint affidavit with a comprehensive plan for managing national highways. The plan must cover encroachments, parking on the carriageway, stray cattle, service lanes, barricades and openings, patrolling, and setbacks for buildings beside highways. It must name the officers personally responsible.",
+          "significance": "major"
+        },
+        "2026-08-20": {
+          "gist": "Two applicants were allowed to join as intervenors. The cases were sent back to the bench that had been monitoring them and listed for 25 August 2026.",
+          "significance": "routine"
+        },
+        "2026-10-01": {
+          "gist": "The amici curiae said the State had not reported compliance. The Court noted that the State's response to its orders of 5 February and 13 July had not been received. It told the highway authority to survey and mark every structure inside the prohibited lines along national highways. Urban, revenue and municipal bodies must then remove them on priority, with police help on request. A compliance report is due in six weeks.",
+          "significance": "major"
+        },
+        "2026-11-25": {
+          "gist": "Put off, on request, to the week beginning 14 December 2026.",
+          "significance": "routine"
+        }
+      },
+      "next_listing": "14 December 2026 (per order of 2026-11-25, which lists it in the week beginning that day)"
+    },
+    {
+      "id": "tripura-hc-pil-6-2026",
+      "match": [
+        "court on its own motion",
+        "- vs -"
+      ],
+      "match_source": "Tripura High Court",
+      "match_query": "TRHC010012332026",
+      "title": "Court on its Own Motion v. Union of India (National Highways 108B and 208)",
+      "case_number": "WP(C)(PIL) 6/2026",
+      "court": "High Court of Tripura",
+      "case_type": "Suo motu PIL",
+      "status": "pending",
+      "filed_year": 2026,
+      "themes": [
+        "highways",
+        "road engineering",
+        "institutions"
+      ],
+      "topics": [
+        "highways",
+        "road engineering"
+      ],
+      "why_it_matters": "The Tripura High Court took this up on its own motion on 7 July 2026, after newspapers described two national highways as \"death traps\" of potholes and broken surfaces. National Highway 108B links Khowai to Agartala. National Highway 208 runs from Kumarghat to Sabroom. Stretches of both run along the Bangladesh border, in an area with no railway line. In a 47-page judgment on 8 September 2026 the Court held that NHIDCL, the central highway corporation in charge, had failed in its duty of care. It ordered bi-weekly progress reports on repairs, an audit of the roads by the Border Roads Organisation, and an inquiry by the Union into corruption and collusion with contractors.",
+      "latest_development": "15 December 2026: the Court recorded its dissatisfaction with the clean chit the Union of India gave NHIDCL. It told the Border Roads Organisation to begin its audit of the stretches on 1 January 2027 and report by 30 January 2027. The matter is listed again on 12 January 2027.",
+      "order_notes": {
+        "2026-07-07": {
+          "gist": "Suo motu PIL on the state of National Highways 108B and 208. The highway corporation NHIDCL was added as a party and every respondent was told to file a reply. The District Legal Services Authority, Khowai, was told to inspect the road and report.",
+          "significance": "major"
+        },
+        "2026-07-28": {
+          "gist": "NHIDCL got a last chance to file its reply, by 5 August 2026.",
+          "significance": "routine"
+        },
+        "2026-08-05": {
+          "gist": "The Court heard the State, NHIDCL and the Union. Order reserved.",
+          "significance": "routine"
+        },
+        "2026-09-08": {
+          "gist": "Judgment. The Court held that NHIDCL had failed in its duty of care and that the stretches put travellers' lives at risk. It ordered bi-weekly progress reports on repairs to four stretches, an audit by the Border Roads Organisation with a report by 30 January 2027, and an inquiry by the Union into corruption and collusion with contractors, to report by 1 December 2026. It asked the State to explore civil or criminal proceedings against NHIDCL and its contractors. The legal services authority's inspection, point by point along the road, is annexed.",
+          "significance": "major"
+        },
+        "2026-09-22": {
+          "gist": "NHIDCL filed a fresh affidavit. A copy went to the Advocate General for the State's suggestions.",
+          "significance": "routine"
+        },
+        "2026-09-30": {
+          "gist": "NHIDCL reported action against its contractors, a consultant engaged to advise on repairs, and a retired Director General (Road Development) appointed as Special Observer. The State agreed with these steps but said work on the ground must keep pace. The Court asked for an affidavit on fresh tenders and on the State's suggestions.",
+          "significance": "major"
+        },
+        "2026-10-14": {
+          "gist": "The Court read NHIDCL's progress report of 13 October. The Advocate General is to say on the next date whether the State is satisfied with the work.",
+          "significance": "routine"
+        },
+        "2026-11-17": {
+          "gist": "NHIDCL had filed no bi-weekly report after 14 October, despite the judgment. The Court gave it until 24 November. The State's public works department said more than 64 per cent of one section of National Highway 208 is badly damaged, and that gravel filling turns into mud traps in heavy rain. NHIDCL was told to act on the State's views at once.",
+          "significance": "major"
+        },
+        "2026-11-24": {
+          "gist": "The Court read NHIDCL's report of 23 November and said not much seemed to have changed since the September report. The Union's report was awaited.",
+          "significance": "routine"
+        },
+        "2026-12-02": {
+          "gist": "Listed for 14 December 2026.",
+          "significance": "routine"
+        },
+        "2026-12-15": {
+          "gist": "NHIDCL's fourth report gave 10 February 2027 as its target for medium-term repairs. The Court recorded its dissatisfaction with the clean chit the Union gave NHIDCL, noting that about Rs 7 crore a kilometre had been spent on these highways. It told the Border Roads Organisation to start its audit on 1 January 2027 and report by 30 January 2027.",
+          "significance": "major"
+        }
+      },
+      "next_listing": "12 January 2027 (per order of 2026-12-15)"
+    },
+    {
+      "id": "bom-hc-kolhapur-potholes-2026",
+      "match": [
+        "high court on its own motion"
+      ],
+      "match_source": "Bombay High Court",
+      "match_query": "HCBM070150742026",
+      "title": "High Court on its Own Motion v. State of Maharashtra (Kolhapur potholes)",
+      "case_number": "Suo Motu PIL 3/2026 (Kolhapur Circuit Bench)",
+      "court": "Bombay High Court",
+      "case_type": "Suo motu PIL",
+      "status": "pending",
+      "filed_year": 2026,
+      "themes": [
+        "road engineering",
+        "municipal duty"
+      ],
+      "topics": [
+        "road engineering"
+      ],
+      "why_it_matters": "The Bombay High Court's circuit bench at Kolhapur took this up on its own motion on 4 November 2026, from a Times of India report that the city's roads were full of potholes while contractors refused to start repairs. The municipal corporation had approved 64 road repair projects worth Rs 62 crore, but contractors said a rise in asphalt prices had made them unviable. The Court said a two-wheeler rider could fall into such potholes at night, with injuries that may be fatal, and that the corporation must act with alacrity. The case is heard with an earlier petition, PIL 91 of 2025.",
+      "latest_development": "3 December 2026: the municipal corporation filed its reply and said the contractors had begun work. The amicus curiae asked for time and the matter was put off to 18 December 2026.",
+      "order_notes": {
+        "2026-11-04": {
+          "gist": "The Court registered a Times of India report on Kolhapur's potholes as a suo motu PIL. Contractors had refused to start 64 approved repair projects worth Rs 62 crore, citing asphalt prices. The Court said the corporation must restore the roads to a safe condition quickly, and appointed an advocate as amicus curiae to prepare the petition. The corporation's counsel said he would take instructions so that repairs start as soon as possible.",
+          "significance": "major"
+        },
+        "2026-11-19": {
+          "gist": "Put off to 25 November 2026 at the corporation's request.",
+          "significance": "routine"
+        },
+        "2026-11-25": {
+          "gist": "The corporation said contractors had not done the work despite being given the tenders, and that a final notice gave them seven days before cancellation. The Court asked the corporation for a reply affidavit on its compliance with the High Court's guidelines from an earlier suo motu case, as set out in the amicus curiae's chart. The case was tagged with PIL 91 of 2025.",
+          "significance": "major"
+        },
+        "2026-12-03": {
+          "gist": "The corporation filed its reply and said the contractors had begun work. Heard with PIL 91 of 2025. Put off to 18 December 2026 at the amicus curiae's request.",
+          "significance": "routine"
+        }
+      },
+      "next_listing": "18 December 2026 (per order of 2026-12-03)"
+    },
+    {
+      "id": "jh-hc-pil-5842-2025",
+      "match": [
+        "court on its own motion",
+        "- vs -"
+      ],
+      "match_source": "Jharkhand High Court",
+      "match_query": "W.P.(PIL) No.5842 of 2025",
+      "title": "Court on its Own Motion v. State of Jharkhand (Harmu Bypass Road, Ranchi)",
+      "case_number": "W.P.(PIL) 5842/2025",
+      "court": "High Court of Jharkhand",
+      "case_type": "Suo motu PIL",
+      "status": "disposed",
+      "filed_year": 2025,
+      "themes": [
+        "pedestrian safety",
+        "road engineering"
+      ],
+      "topics": [
+        "pedestrian safety",
+        "road engineering"
+      ],
+      "why_it_matters": "The Jharkhand High Court took this up on its own motion in 2025, on a Dainik Bhaskar report about road safety on Harmu Bypass Road in Ranchi, where schoolchildren cross between Kishoreganj Chowk and Bharat Mata Chowk, and at other busy points in the city. After the Court said that officers would otherwise have to appear in person, the road department reported that zebra crossings, divider painting, road markings and safety signs were in place on that stretch. The Court closed the case on 13 May 2026 with two directions: pursue a foot overbridge for the students, and keep the measures maintained and under periodic review.",
+      "latest_development": "13 May 2026: disposed of. The Court accepted the road department's affidavit, told the State to pursue a foot overbridge with JUIDCO, and told its Road Division to maintain the roads and review the safety measures periodically. The order that registered the case is not on Indian Kanoon.",
+      "order_notes": {
+        "2025-10-15": {
+          "gist": "The State got two weeks to file its reply.",
+          "significance": "routine"
+        },
+        "2025-11-21": {
+          "gist": "No reply had been filed. The Court gave two more weeks and said the officers at fault would otherwise have to appear in person.",
+          "significance": "routine"
+        },
+        "2026-05-13": {
+          "gist": "Disposed of. The road department's affidavit said zebra crossings, divider painting, road markings and safety signs were complete between Kishoreganj Chowk and Bharat Mata Chowk. The Court told the State to pursue a foot overbridge with JUIDCO for the schoolchildren. It also told the State to maintain the roads and review the measures periodically, given rising traffic and the high incidence of road accidents.",
+          "significance": "major"
+        }
+      }
     }
   ],
   "notable_judgments": [

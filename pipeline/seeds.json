@@ -64,6 +64,46 @@
    "search_queries": [
     "\"WPPIL No. 37 of 2024\" doctypes:chattisgarh"
    ]
+  },
+  {
+   "id": "raj-hc-himmat-singh-gehlot-2025",
+   "title": "In the Matter of Safety on the Highways v. State of Rajasthan (earlier Himmat Singh Gehlot v. State of Rajasthan)",
+   "case_number": "D.B. Civil Writ Petition 24826/2025",
+   "court": "Rajasthan High Court",
+   "why_seeded": "PIL on roadside structures along highways that the Rajasthan High Court converted into suo motu proceedings on highway safety. Searched by the case stamp printed on every page of its orders.",
+   "search_queries": [
+    "\"CW-24826/2025\" doctypes:highcourts"
+   ]
+  },
+  {
+   "id": "tripura-hc-pil-6-2026",
+   "title": "Court on its Own Motion v. Union of India (National Highways 108B and 208)",
+   "case_number": "WP(C)(PIL) 6/2026",
+   "court": "High Court of Tripura",
+   "why_seeded": "Suo motu PIL on the condition of national highways in Tripura. Searched by the court record number so that only this matter's orders come back; Indian Kanoon gives every suo motu matter of this court the same title.",
+   "search_queries": [
+    "\"TRHC010012332026\" doctypes:tripura"
+   ]
+  },
+  {
+   "id": "bom-hc-kolhapur-potholes-2026",
+   "title": "High Court on its Own Motion v. State of Maharashtra (Kolhapur potholes)",
+   "case_number": "Suo Motu PIL 3/2026 (Kolhapur Circuit Bench)",
+   "court": "Bombay High Court",
+   "why_seeded": "Suo motu PIL on potholes and stalled road repairs in Kolhapur. Searched by the court record number so that only this matter's orders come back; Indian Kanoon gives every suo motu matter of this court the same title.",
+   "search_queries": [
+    "\"HCBM070150742026\" doctypes:bombay"
+   ]
+  },
+  {
+   "id": "jh-hc-pil-5842-2025",
+   "title": "Court on its Own Motion v. State of Jharkhand (Harmu Bypass Road, Ranchi)",
+   "case_number": "W.P.(PIL) 5842/2025",
+   "court": "High Court of Jharkhand",
+   "why_seeded": "Suo motu PIL on road safety measures on the Harmu Bypass Road in Ranchi. Searched by case number so that only this matter's orders come back; Indian Kanoon gives every suo motu matter of this court the same title.",
+   "search_queries": [
+    "\"W.P.(PIL) No.5842 of 2025\" doctypes:jharkhand"
+   ]
   }
  ],
  "discovery_queries": [
