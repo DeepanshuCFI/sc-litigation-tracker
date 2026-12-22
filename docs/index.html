@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Court Watch: Road Safety in the Supreme Court — Crashfree India</title>
-<meta name="description" content="Every systemic road-safety case before the Supreme Court of India, tracked order by order — plus a live ledger of the deadlines the court set and what came of them.">
+<title>Court Watch: Road Safety in the Supreme Court and High Courts — Crashfree India</title>
+<meta name="description" content="Every systemic road-safety case before the Supreme Court of India, tracked order by order, with a live ledger of the deadlines the court set and what came of them. Plus selected suo motu matters in the High Courts.">
 <link rel="canonical" href="https://courtwatch.crashfreeindia.org/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Crashfree India">
-<meta property="og:title" content="Court Watch — road safety in the Supreme Court of India">
-<meta property="og:description" content="Every systemic road-safety case before the Supreme Court, tracked order by order — and a live ledger of the deadlines the court set.">
+<meta property="og:title" content="Court Watch — road safety in the Supreme Court and High Courts">
+<meta property="og:description" content="Every systemic road-safety case before the Supreme Court, tracked order by order, with a live ledger of the deadlines the court set. Plus selected suo motu matters in the High Courts.">
 <meta property="og:url" content="https://courtwatch.crashfreeindia.org/">
 <meta property="og:image" content="https://courtwatch.crashfreeindia.org/og-card.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -63,6 +63,8 @@ section{border-top:1px solid var(--border);scroll-margin-top:76px}
 .hero .glow{position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 18% 18%,color-mix(in srgb,var(--brand) 22%,transparent),transparent 60%)}
 .hero h1{margin-top:24px;max-width:920px;font-size:clamp(40px,6vw,64px);font-weight:700;line-height:1.02;letter-spacing:-.01em}
 .hero h1 .accent{color:var(--brand)}
+/* three lines on a phone: "Road safety in the" must fit one line, so the size follows the width */
+@media(max-width:520px){.hero h1{font-size:min(40px,9vw)}}
 .hero .meta{margin-top:16px;font-size:14px;color:var(--muted)}
 .cta-row{margin-top:32px;display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 28px;border-radius:9999px;font-family:Geist;font-size:16px;cursor:pointer;transition:.15s;text-decoration:none}
@@ -357,10 +359,10 @@ footer{border-top:1px solid var(--border);background:var(--white)}
 <section class="hero">
   <div class="glow" aria-hidden="true"></div>
   <div class="wrap">
-    <span class="eyebrow">Litigation Tracker · Supreme Court of India</span>
-    <h1>Road safety in the<br><span class="accent">Supreme Court of India.</span></h1>
-    <p class="lead">Every systemic road-safety case before the Supreme Court — public interest litigation, suo motu matters and appeals that produced nationwide directions — tracked order by order, alongside the judgments that set precedent for crash victims.</p>
-    <p class="meta">Last refreshed <b id="last-refresh"></b> · Source: Indian Kanoon (Supreme Court judgments + daily orders) · Refreshes automatically every Tuesday</p>
+    <span class="eyebrow">Litigation Tracker · Supreme Court and High Courts</span>
+    <h1>Road safety in the<br><span class="accent">Supreme Court<br>and High Courts.</span></h1>
+    <p class="lead">Every systemic road-safety case before the Supreme Court, tracked order by order: public interest litigation, suo motu matters and appeals that produced nationwide directions, alongside the judgments that set precedent for crash victims. Plus a short, hand-picked list of matters the High Courts took up on their own motion.</p>
+    <p class="meta">Last refreshed <b id="last-refresh"></b> · Source: Indian Kanoon (Supreme Court judgments and daily orders, High Court orders where it carries them) · Refreshes automatically every Tuesday</p>
     <div class="cta-row">
       <a class="btn btn-primary" href="#ledger">See what's come due
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></svg></a>
@@ -551,7 +553,7 @@ footer{border-top:1px solid var(--border);background:var(--white)}
     <p class="ft-note">Order gists are working summaries prepared for advocacy tracking, not legal advice and not court records. Full text of every order is linked to Indian Kanoon. Case discovery runs weekly across judgments and daily orders; newly filed systemic matters are flagged automatically. Inclusion rule: systemic relief in — individual compensation appeals out, unless they set precedent (those join the precedent feed). A deadline shown as passed means no compliance order has been recorded yet — it is not, by itself, a finding that any authority failed.</p>
     <div class="ft-bottom">
       <div class="copyright">© 2026 Crashfree India. All rights reserved.</div>
-      <div class="tag-line">Source: Supreme Court judgments &amp; daily orders via Indian Kanoon · Refreshed automatically every Tuesday · Independently compiled in good faith — errors possible, corrections welcome at <a href="mailto:info@crashfreeindia.org">info@crashfreeindia.org</a> · Not affiliated with the Supreme Court of India or any government body</div>
+      <div class="tag-line">Source: Supreme Court judgments &amp; daily orders and High Court orders via Indian Kanoon; an order added by hand names its source · Refreshed automatically every Tuesday · Independently compiled in good faith — errors possible, corrections welcome at <a href="mailto:info@crashfreeindia.org">info@crashfreeindia.org</a> · Not affiliated with the Supreme Court of India, any High Court or any government body</div>
     </div>
   </div>
 </footer>
