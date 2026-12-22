@@ -2,8 +2,8 @@
  "meta": {
   "built": "2026-12-22",
   "source": "Indian Kanoon API (doctypes: supremecourt + scorders; High Court cases by case number)",
-  "raw_docs": 699,
-  "assigned_docs": 282
+  "raw_docs": 755,
+  "assigned_docs": 338
  },
  "cases": [
   {
@@ -2652,6 +2652,456 @@
    "order_count": 3,
    "first_order": "2026-09-24",
    "latest_order": "2026-11-30"
+  },
+  {
+   "id": "hp-hc-cwpil-110-2024",
+   "title": "Court on its Own Motion v. State of Himachal Pradesh (National Highway 5, Shimla to Narkanda)",
+   "case_number": "CWPIL 110/2024",
+   "court": "High Court of Himachal Pradesh",
+   "case_type": "Suo motu PIL",
+   "status": "pending",
+   "filed_year": 2024,
+   "themes": [
+    "highways",
+    "road engineering"
+   ],
+   "topics": [
+    "highways",
+    "road engineering"
+   ],
+   "why_it_matters": "The Himachal Pradesh High Court began this case on its own motion in December 2024, on a communication about blocked drains and water running over the road between Theog, Hatkoti and Rohru and between Theog and Shimla. It has grown into a case on National Highway 5 from Dhalli, near Shimla, to Narkanda. The Court calls it one of the State's important highways: the apple belt depends on it, and it leads on to Kinnaur and the border at Shipki La. When an engineer swore that the road was in good condition, the Court sent the Secretary of the District Legal Services Authority to inspect it. His report found most of it full of potholes. The Court made the Superintending Engineer pay costs of Rs 10,000 from his own pocket for giving it a wrong picture. In April 2026 it said the road had become a dirt track, and that two heavy monsoons were no excuse. Since then the State has ended the contracts of two firms that were bound to maintain the road, the Union road transport ministry has approved funds for repairs, and the stretch has been handed to the National Highways Authority of India (NHAI).",
+   "latest_development": "30 November 2026: the State and NHAI asked for more time to comply with the earlier orders. NHAI has still to file its affidavit as the body now in charge of the road, and the State has to give details of the ministry's approval of Rs 73.47 crore for repairs. The case is listed again on 31 December 2026.",
+   "next_listing": "31 December 2026 (per order of 2026-11-30)",
+   "orders": [
+    {
+     "date": "2024-12-09",
+     "tid": 174610030,
+     "link": "https://indiankanoon.org/doc/174610030/",
+     "gist": "The Court issued notice on its own motion. The State was given three weeks to reply.",
+     "significance": "routine"
+    },
+    {
+     "date": "2024-12-30",
+     "tid": 162745445,
+     "link": "https://indiankanoon.org/doc/162745445/",
+     "gist": "The State had not filed its reply. The Court told it to do so by the next date.",
+     "significance": "routine"
+    },
+    {
+     "date": "2025-03-19",
+     "tid": 173139802,
+     "link": "https://indiankanoon.org/doc/173139802/",
+     "gist": "The State asked for more time to reply. Adjourned to 1 May 2025.",
+     "significance": "routine"
+    },
+    {
+     "date": "2025-06-04",
+     "tid": 24065466,
+     "link": "https://indiankanoon.org/doc/24065466/",
+     "gist": "The State again asked for more time to reply. Listed on 10 July 2025.",
+     "significance": "routine"
+    },
+    {
+     "date": "2025-07-10",
+     "tid": 94644480,
+     "link": "https://indiankanoon.org/doc/94644480/",
+     "gist": "The Public Works Department admitted that roadside drains were blocked by landslide debris and that retaining walls were damaged. The Court was not satisfied with its affidavit, which did not say where the blockages were or which stretches had funds sanctioned. It asked for a better affidavit on who must maintain which part of the road, and added the Union road transport ministry as a party.",
+     "significance": "major"
+    },
+    {
+     "date": "2025-08-07",
+     "tid": 197738584,
+     "link": "https://indiankanoon.org/doc/197738584/",
+     "gist": "The Deputy Commissioner was given four weeks to file a reply.",
+     "significance": "routine"
+    },
+    {
+     "date": "2025-09-11",
+     "tid": 120356875,
+     "link": "https://indiankanoon.org/doc/120356875/",
+     "gist": "The State's new affidavit said the road from Theog to Shimla was in good condition. The Court said that was not correct. The State also said repair estimates were pending with the Union ministry, while the ministry said none were. The Court asked the Engineer-in-Chief and the Superintending Engineer for specific affidavits, and asked the Secretary of the District Legal Services Authority, Shimla, to inspect the road and report with photographs.",
+     "significance": "major"
+    },
+    {
+     "date": "2025-11-18",
+     "tid": 192580018,
+     "link": "https://indiankanoon.org/doc/192580018/",
+     "gist": "The legal services authority's report found most of the road full of potholes, some filled with water and others loosely covered with stones. The Superintending Engineer apologised for his earlier affidavit. The Court made him pay costs of Rs 10,000 personally, to the Chief Justice Disaster Relief Fund, and asked the authority's Secretary to inspect the road again and check the repair work.",
+     "significance": "major"
+    },
+    {
+     "date": "2026-01-08",
+     "tid": 111189539,
+     "link": "https://indiankanoon.org/doc/111189539/",
+     "gist": "The second inspection report was placed on record. The Court warned that the costs would double if they were not deposited by the next date.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-03-13",
+     "tid": 51232407,
+     "link": "https://indiankanoon.org/doc/51232407/",
+     "gist": "The State confirmed that the costs of Rs 10,000 had been deposited.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-04-21",
+     "tid": 43174856,
+     "link": "https://indiankanoon.org/doc/43174856/",
+     "gist": "The second inspection found most of the Shimla to Theog road repaired, but 2 to 3 km near Fagu still broken. It recommended rebuilding the whole road, because the lower layers had eroded. The Court widened the case to the Theog to Narkanda stretch, which it was told was in worse shape. It said the highway had become a dirt track and that two heavy monsoons were no excuse. It called the Engineer-in-Chief and the Chief Engineer to give a road map for the Dhalli to Narkanda road, and asked what proposals had been sent to the Union.",
+     "significance": "major"
+    },
+    {
+     "date": "2026-05-21",
+     "tid": 149258193,
+     "link": "https://indiankanoon.org/doc/149258193/",
+     "gist": "The Engineer-in-Chief admitted extensive damage to the road, which was resurfaced between 2021 and 2024. Two contractors bound to maintain it for five years had not done the work, and their contracts were ended. Patch work was done on 55 km, with 14 km left. An estimate of Rs 86 crore to strengthen the road went to the Union ministry on 28 March 2026. The Court asked for an affidavit on payments made to the contractors and the penalties imposed. It said work must stop during the monsoon and restart only after the rains, in September 2026, so that the funds are not misused.",
+     "significance": "major"
+    },
+    {
+     "date": "2026-07-01",
+     "tid": 47589120,
+     "link": "https://indiankanoon.org/doc/47589120/",
+     "gist": "The Union said the ministry's finance wing had cleared an estimate of Rs 82.51 crore and that sanction would come within ten days. The Court asked for an affidavit explaining the delay. The Engineer-in-Chief said no payment was made to the contractors in the maintenance period, that penalties of Rs 72.62 lakh and Rs 23.18 lakh were imposed on them and are under challenge in court, and that the potholes from Dhalli to Narkanda had been repaired.",
+     "significance": "major"
+    },
+    {
+     "date": "2026-08-17",
+     "tid": 125808870,
+     "link": "https://indiankanoon.org/doc/125808870/",
+     "gist": "The Union ministry said the Rs 82.51 crore estimate reached it on 18 May 2026 and was recommended two days later, so there was no delay on its side. It sanctioned the work on 20 July 2026, with NHAI to run the tender. The Dhalli to Suru stretch of National Highway 5 was handed to NHAI on 31 July 2026. The Court added NHAI as a party.",
+     "significance": "major"
+    },
+    {
+     "date": "2026-09-30",
+     "tid": 132582014,
+     "link": "https://indiankanoon.org/doc/132582014/",
+     "gist": "NHAI asked for more time to file its affidavit. The Court asked the State to give details of the ministry's approval of 20 July 2026, which was for a modified amount of Rs 73.47 crore.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-11-30",
+     "tid": 123447850,
+     "link": "https://indiankanoon.org/doc/123447850/",
+     "gist": "The State and NHAI asked for more time to comply with the earlier orders. Listed on 31 December 2026.",
+     "significance": "routine"
+    }
+   ],
+   "order_count": 16,
+   "first_order": "2024-12-09",
+   "latest_order": "2026-11-30"
+  },
+  {
+   "id": "mn-hc-pil-20-2025",
+   "title": "Registrar General, High Court of Manipur v. State of Manipur (roads across Manipur)",
+   "case_number": "PIL 20/2025",
+   "court": "High Court of Manipur",
+   "case_type": "Suo motu PIL",
+   "status": "pending",
+   "filed_year": 2025,
+   "themes": [
+    "road engineering",
+    "highways"
+   ],
+   "topics": [
+    "road engineering",
+    "highways"
+   ],
+   "why_it_matters": "The Manipur High Court registered this case in its own name in 2025, with its Registrar General as petitioner. It did so on a Supreme Court order of 30 July 2025 in Civil Appeal 9920/2025 (Umri Pooph Pratappur (UPP) Tollways v. M.P. Road Development Corporation). The case is about the repair and upkeep of critical roads across Manipur. The Court has reports on the roads from the District Legal Services Authorities, and on 1 April 2026 its counsel placed photographs of potholes, taken with a GPS camera, before it. The State's answer that day was that work is in progress. The Court then asked the Principal Secretary (Works) for an Action Taken Report, district by district, with time frames. That report was filed on 31 July 2026. The orders on Indian Kanoon do not set out what the Supreme Court's order said, or what the reports found.",
+   "latest_development": "2 November 2026: the State's Action Taken Report of 31 July 2026 is now on record. Counsel for the High Court asked for time to read it and respond. The case is listed again on 21 January 2027.",
+   "next_listing": "21 January 2027 (per order of 2026-11-02)",
+   "orders": [
+    {
+     "date": "2025-08-11",
+     "tid": 193460401,
+     "link": "https://indiankanoon.org/doc/193460401/",
+     "gist": "The Court issued notice to the State and its four co-respondents in the suo motu PIL, and told the Advocate General to file an action taken report. He said more authorities may need to be added as parties.",
+     "significance": "major"
+    },
+    {
+     "date": "2025-09-08",
+     "tid": 98664078,
+     "link": "https://indiankanoon.org/doc/98664078/",
+     "gist": "The Advocate General said the repair and maintenance of critical road stretches in the affected areas was under way, and asked for time. Listed on 6 October 2025.",
+     "significance": "routine"
+    },
+    {
+     "date": "2025-10-06",
+     "tid": 126477087,
+     "link": "https://indiankanoon.org/doc/126477087/",
+     "gist": "Adjourned at the request of both sides.",
+     "significance": "routine"
+    },
+    {
+     "date": "2025-10-17",
+     "tid": 104677873,
+     "link": "https://indiankanoon.org/doc/104677873/",
+     "gist": "Listed along with an application, MC(PIL) 35/2025, and adjourned to 11 November 2025.",
+     "significance": "routine"
+    },
+    {
+     "date": "2025-11-11",
+     "tid": 9708997,
+     "link": "https://indiankanoon.org/doc/9708997/",
+     "gist": "Adjourned at the State's request.",
+     "significance": "routine"
+    },
+    {
+     "date": "2025-12-17",
+     "tid": 94823515,
+     "link": "https://indiankanoon.org/doc/94823515/",
+     "gist": "Adjourned again at the State's request, to 12 February 2026.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-02-12",
+     "tid": 98170028,
+     "link": "https://indiankanoon.org/doc/98170028/",
+     "gist": "Nobody appeared for the High Court's side. The Court adjourned the case to 1 April 2026 to give its counsel a chance.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-04-01",
+     "tid": 118837842,
+     "link": "https://indiankanoon.org/doc/118837842/",
+     "gist": "Counsel for the High Court said some roads across Manipur had been repaired but substantial work remained, and showed photographs of potholes. The Advocate General said work was in progress and that money had been set aside for the new financial year. The Court asked the Principal Secretary (Works) for an Action Taken Report within six weeks, giving the action taken in each district and answering the points in the District Legal Services Authorities' reports, with time frames.",
+     "significance": "major"
+    },
+    {
+     "date": "2026-05-14",
+     "tid": 180631870,
+     "link": "https://indiankanoon.org/doc/180631870/",
+     "gist": "The State asked for two more weeks to file the report. Listed on 28 May 2026.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-06-01",
+     "tid": 2973509,
+     "link": "https://indiankanoon.org/doc/2973509/",
+     "gist": "Adjourned at the State's request, to 28 July 2026.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-07-28",
+     "tid": 51599794,
+     "link": "https://indiankanoon.org/doc/51599794/",
+     "gist": "The State said its Action Taken Report was ready and that it had given an advance copy to counsel for the High Court, who asked for time to respond. Listed on 14 September 2026.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-09-14",
+     "tid": 93407626,
+     "link": "https://indiankanoon.org/doc/93407626/",
+     "gist": "The State said it had filed the report on 31 July 2026, but it was not before the Court. The Court told the Registry to place it on the file.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-11-02",
+     "tid": 21512067,
+     "link": "https://indiankanoon.org/doc/21512067/",
+     "gist": "The Action Taken Report of 31 July 2026 is on record. Counsel for the High Court asked for time to read it and respond. Listed on 21 January 2027.",
+     "significance": "routine"
+    }
+   ],
+   "order_count": 13,
+   "first_order": "2025-08-11",
+   "latest_order": "2026-11-02"
+  },
+  {
+   "id": "bom-hc-pil-71-2013",
+   "title": "High Court on its Own Motion v. State of Maharashtra (potholes and open manholes)",
+   "case_number": "PIL 71/2013 (Original Side)",
+   "court": "Bombay High Court",
+   "case_type": "Suo motu PIL",
+   "status": "pending",
+   "filed_year": 2013,
+   "themes": [
+    "road engineering",
+    "victim compensation",
+    "municipal duty"
+   ],
+   "topics": [
+    "road engineering",
+    "victim compensation"
+   ],
+   "why_it_matters": "The Bombay High Court registered this case on its own motion on 29 July 2013, on a letter from one of its judges, Justice G. S. Patel, about the state of Mumbai's roads and the deaths and spinal injuries that potholes cause to two-wheeler riders. It has stayed open ever since. In 2017 the Court extended it to every municipal corporation and council in Maharashtra. On 13 October 2025, in a 77-page order, the Court said the same problems returned every monsoon despite its orders since 2015. It held that good and safe roads are part of the right to life, and ordered compensation for people killed or injured by potholes or open manholes: Rs 6 lakh for a death and Rs 50,000 to Rs 2.5 lakh for an injury. The body in charge of the road must pay within six to eight weeks and recover the money from the officers, engineers or contractors at fault. A committee of the civic chief and the Secretary of the District Legal Services Authority decides each claim. Every reported pothole must be attended to within 48 hours. The tracker follows this case from September 2025. Its earlier orders are not summarised here.",
+   "latest_development": "7 December 2026: the National Highways Authority of India (NHAI) has filed an application in the case. The Court said it appeared to seek a review of the compensation order of 13 October 2025, and sent it to a bench that includes Justice Sandesh Patil, one of the two judges who passed that order. The order sets no next date.",
+   "orders": [
+    {
+     "date": "2025-09-12",
+     "tid": 108766282,
+     "link": "https://indiankanoon.org/doc/108766282/",
+     "gist": "Ruju Thakker, an advocate who appears in person in this case, told the Court that at least four people had died because of potholes: two in Bhiwandi, one in Mumbai and one in Thane. The Court called senior officers of those corporations and of the State road corporation, MSRDC, to the next hearing, and said it would then take up compensation for the deaths. It asked whether the corporations would pay the medical bills of people injured by potholes.",
+     "significance": "major"
+    },
+    {
+     "date": "2025-10-13",
+     "tid": 152689185,
+     "link": "https://indiankanoon.org/doc/152689185/",
+     "gist": "In a 77-page order the Court held that good and safe roads are part of the right to life, and that the bodies in charge of roads must compensate people killed or injured by potholes or open manholes. It fixed Rs 6 lakh for a death and Rs 50,000 to Rs 2.5 lakh for an injury, set up committees to decide claims, ordered potholes attended to within 48 hours of a complaint, and made senior officers personally answerable for late payment. It sent the death of a boy in an open manhole in Kalyan-Dombivli to the committee.",
+     "significance": "major"
+    },
+    {
+     "date": "2025-11-24",
+     "tid": 85741784,
+     "link": "https://indiankanoon.org/doc/85741784/",
+     "gist": "The State, the Mumbai region's road agencies and several corporations reported that the claims committees had been set up and publicised. Most said they had received no complaints. The Court told the committees to take up the four deaths noted in its October order, gave Thane one week to place its cases before its committee, and told every corporation to file its data on open manholes.",
+     "significance": "major"
+    },
+    {
+     "date": "2025-12-02",
+     "tid": 48705776,
+     "link": "https://indiankanoon.org/doc/48705776/",
+     "gist": "Ms Thakker applied for data on 19 deaths reported in the press, and for a report on compliance with the Court's 2018 orders. The Court issued notice to the State and the other respondents.",
+     "significance": "routine"
+    },
+    {
+     "date": "2025-12-15",
+     "tid": 125314820,
+     "link": "https://indiankanoon.org/doc/125314820/",
+     "gist": "Kalyan-Dombivli Municipal Corporation showed that it had paid Rs 6 lakh to the father of the boy who died in an open manhole. Bhiwandi said two complaints were before its committee. The Court sent two new cases to the committees: a two-year-old hurt in a fall into an open stormwater chamber in Thane, and a man killed in Palghar district when his scooter hit a pothole and a truck ran over him. It asked Thane, Bhiwandi and Mumbai for their inquiry reports. Mumbai's corporation said it would attend to the potholes shown in Ms Thakker's photographs within 48 hours.",
+     "significance": "major"
+    },
+    {
+     "date": "2026-01-14",
+     "tid": 80359724,
+     "link": "https://indiankanoon.org/doc/80359724/",
+     "gist": "Thane Municipal Corporation got a last chance to file its reply, by 30 January 2026.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-06-15",
+     "tid": 88160183,
+     "link": "https://indiankanoon.org/doc/88160183/",
+     "gist": "Mumbai and Thane said they would file affidavits on compliance with the Court's order of 26 June 2023. The Court told Kalyan-Dombivli to state how many manholes it has and how many are fitted with protective grills, and told all the corporations to file affidavits on compliance with its 2018 orders within three weeks.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-07-06",
+     "tid": 124915965,
+     "link": "https://indiankanoon.org/doc/124915965/",
+     "gist": "Mumbai's corporation said all 26 wards had been told to inspect every manhole cover within ten days, that an opened manhole would now be barricaded with lights and a staff member posted beside it, and that it would publish WhatsApp numbers for complaints. It said 1,325 of 1,600 pothole complaints had been resolved. On the death of a 16-month-old child in an open chamber in Thane, the committee had awarded Rs 75,000. The Court said the committee had overlooked or ignored its order fixing Rs 6 lakh for a death, and called its approach insensitive. It asked for the police record of the incident.",
+     "significance": "major"
+    },
+    {
+     "date": "2026-07-15",
+     "tid": 139215750,
+     "link": "https://indiankanoon.org/doc/139215750/",
+     "gist": "Ms Thakker said she would apply to change the order of 6 July 2026. The matter was taken off the list at her request.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-08-06",
+     "tid": 31443703,
+     "link": "https://indiankanoon.org/doc/31443703/",
+     "gist": "The Court asked Ms Thakker to give her grievances in a note to Mumbai's corporation by 8 August 2026. Listed on 20 August 2026.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-09-10",
+     "tid": 39926941,
+     "link": "https://indiankanoon.org/doc/39926941/",
+     "gist": "The Court allowed Ms Thakker's application and changed its order of 6 July 2026 in the terms she had asked for. This order does not set out the changes.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-12-07",
+     "tid": 146072780,
+     "link": "https://indiankanoon.org/doc/146072780/",
+     "gist": "NHAI filed an application in the case. The Court said it appeared to seek a review of the compensation order of 13 October 2025, and sent it to a bench that includes Justice Sandesh Patil, who was on the bench that passed that order.",
+     "significance": "major"
+    }
+   ],
+   "order_count": 12,
+   "first_order": "2025-09-12",
+   "latest_order": "2026-12-07"
+  },
+  {
+   "id": "cg-hc-wppil-25-2026",
+   "title": "In the Matter of Suo Moto Public Interest Litigation v. State of Chhattisgarh (stray cattle on roads)",
+   "case_number": "WPPIL 25/2026",
+   "court": "High Court of Chhattisgarh",
+   "case_type": "Suo motu PIL",
+   "status": "disposed",
+   "filed_year": 2026,
+   "themes": [
+    "stray cattle on roads",
+    "highways"
+   ],
+   "topics": [
+    "highways"
+   ],
+   "why_it_matters": "The Chhattisgarh High Court took this up on its own motion on 4 May 2026, the day after Dainik Bhaskar reported on a cattle shelter (gaudham) at Lakhasar, near Bilaspur. The shelter was built to keep stray cattle off the roads and so prevent accidents. The report counted 131 cattle on a 7 km stretch of road nearby, sitting in the carriageway while vehicles passed between them. It also said 205 cattle were packed into one small enclosure with no fodder or water. The Court said shelters must not exist only on paper, and that effective steps must be taken to stop stray cattle endangering human life on public roads. The State denied the overcrowding. It said 36 shelters had been sanctioned under its Goudham Yojana and 64 more were under consideration. On 14 May 2026 the Court recorded that it had repeatedly been told that stray cattle remain on public roads despite the shelters. Two months later it closed the case, leaving the subject to an earlier case on cattle shelters, WPPIL 95/2025. It closed that case too on 15 October 2026. Neither closing order contains a direction about roads.",
+   "latest_development": "13 July 2026: the Court closed this case. It said the same subject was already before it in WPPIL 95/2025, a case about the care of cattle in shelters, and left the issues to be taken up there. On 15 October 2026 it closed that case as well. It said the Government was taking adequate steps and that no further monitoring was needed at this stage, and added that it could take up a similar issue again if one arose.",
+   "orders": [
+    {
+     "date": "2026-05-04",
+     "tid": 35177875,
+     "link": "https://indiankanoon.org/doc/35177875/",
+     "gist": "Suo motu PIL on a Dainik Bhaskar report: 131 stray cattle counted on a 7 km stretch of road near Bilaspur, and 205 cattle said to be packed into one small enclosure at the Lakhasar shelter. The Court said shelters must work on the ground and that steps must be taken to stop stray cattle endangering life on public roads. It added the Secretary of the Livestock Department as a party and asked for his personal affidavit.",
+     "significance": "major"
+    },
+    {
+     "date": "2026-05-14",
+     "tid": 120244259,
+     "link": "https://indiankanoon.org/doc/120244259/",
+     "gist": "The State's affidavit denied the overcrowding. It said the shelter covers 25 acres, has three sheds and holds about 219 cattle, and that 36 shelters have been sanctioned across the State with 64 more under consideration. The Court recorded that it had repeatedly been told that stray cattle remain on public roads despite the shelters, and kept the case pending for monitoring.",
+     "significance": "major"
+    },
+    {
+     "date": "2026-07-13",
+     "tid": 156408441,
+     "link": "https://indiankanoon.org/doc/156408441/",
+     "gist": "The State said no further cattle deaths had been reported and that the same subject was pending in WPPIL 95/2025. The Court closed this case and left the issues to be taken up in that one.",
+     "significance": "major"
+    },
+    {
+     "date": "2026-10-15",
+     "tid": null,
+     "link": "https://indiankanoon.org/doc/170253007/",
+     "manual": true,
+     "source": "Chhattisgarh High Court order in the connected case, WPPIL 95/2025 (Indian Kanoon)",
+     "gist": "Order in the connected case, WPPIL 95/2025, which began in October 2025 on a report of cows dying of hunger and thirst in shelters at Beltara and Sukulkari. The Court noted the State's figures: 46 temporary shelters holding 4,160 cattle, 118 gaushalas holding 37,632 animals, and 36 shelters approved under the Goudham Yojana. It found that the Government was taking adequate steps and closed the case. It said it could take up a similar issue again if one arose.",
+     "significance": "major"
+    }
+   ],
+   "order_count": 4,
+   "first_order": "2026-05-04",
+   "latest_order": "2026-10-15"
+  },
+  {
+   "id": "all-hc-yamuna-eway-bus-fire-2026",
+   "title": "In Re: Nine Dead as Bus Erupts in Flames on Yamuna E-Way v. State of U.P.",
+   "case_number": "Writ-C 39454/2026",
+   "court": "Allahabad High Court",
+   "case_type": "Suo motu writ petition",
+   "status": "pending",
+   "filed_year": 2026,
+   "themes": [
+    "enforcement",
+    "vehicle standards",
+    "bus safety"
+   ],
+   "topics": [
+    "enforcement",
+    "licensing and vehicles"
+   ],
+   "why_it_matters": "The Allahabad High Court took this up on its own motion on 25 September 2026, when newspapers reported that nine passengers had died in a sleeper bus that caught fire on the Yamuna Expressway in Greater Noida. Justice Saurabh Shyam Shamshery noted three earlier bus accidents of the same kind in Uttar Pradesh since 2023. The last of them killed 13 people on the same expressway in December 2025. He also noted a statement made in the Rajya Sabha that about 45 fire incidents had killed 64 passengers across India between January 2023 and 10 December 2025. The Court said air-conditioned sleeper buses appeared to be running without proper checks or fire extinguishers, and with drivers and conductors who are not trained for an emergency. The same afternoon it heard the Chief Secretary, the Director General of Police and the Additional Chief Secretary (Transport) by video link. It set out the standards a sleeper bus must meet: AIS-052 on bus body design, AIS-119 on sleeper coaches, and AIS-135 on fire detection and suppression. It asked the State for affidavits on sleeper bus permits, inspections and prosecutions over the last three years. The Supreme Court is hearing an application about the same fire in S. Rajaseekaran v. Union of India, in the Supreme Court docket above.",
+   "latest_development": "25 September 2026: the Court registered the case, heard the State's senior officers the same afternoon and called for affidavits. The Chief Secretary assured it that he would look into the matter personally and that buses would be inspected at night, when they mostly run. The case was listed on 13 October 2026. LiveLaw reported on 20 October 2026 that the Court had since issued notice to the Union road transport ministry and fixed 17 November 2026 for the next hearing. The tracker has not read that order, or any later one. They are not on Indian Kanoon, so this entry is kept by hand.",
+   "next_listing": "13 October 2026 (per order of 2026-09-25)",
+   "orders": [
+    {
+     "date": "2026-09-25",
+     "tid": null,
+     "link": "https://www.livelaw.in/pdf_upload/2026/09/26/in-re-nine-dead-as-bus-erupts-in-flames-on-yamuna-e-way-702687.pdf",
+     "manual": true,
+     "source": "Allahabad High Court order, copy published by LiveLaw",
+     "gist": "The Court took up the Yamuna Expressway sleeper bus fire on its own motion and had the case registered the same day. It heard the Chief Secretary, the Director General of Police and the Additional Chief Secretary (Transport) by video link. It said the checking of such buses must be stepped up, and that if the bus did not meet the safety standards, action must follow against the permit holder as well as the driver and conductor. It asked for affidavits on sleeper bus permits, inspections and prosecutions over three years, and listed the case on 13 October 2026.",
+     "significance": "major"
+    }
+   ],
+   "order_count": 1,
+   "first_order": "2026-09-25",
+   "latest_order": "2026-09-25"
   }
  ],
  "notable_judgments": [
@@ -3042,6 +3492,22 @@
    "link": "https://indiankanoon.org/doc/197125754/"
   },
   {
+   "id": "hp-hc-cwpil-110-2024-20250911-0",
+   "case_id": "hp-hc-cwpil-110-2024",
+   "order_date": "2025-09-11",
+   "order_tid": 120356875,
+   "directive": "Inspect the road from Theog to Shimla and report on its condition, with photographs.",
+   "authority": "Secretary, District Legal Services Authority, Shimla",
+   "granted": "by 14 October 2025",
+   "due": "2025-10-14",
+   "theme": "highways",
+   "status": "complied",
+   "status_note": "Report dated 7 October 2025, recorded in the order of 18 November 2025.",
+   "case_title": "Court on its Own Motion v. State of Himachal Pradesh (National Highway 5, Shimla to Narkanda)",
+   "court": "High Court of Himachal Pradesh",
+   "link": "https://indiankanoon.org/doc/120356875/"
+  },
+  {
    "id": "rajaseekaran-nrsb-2025",
    "case_id": "rajaseekaran-295-2012",
    "order_date": "2025-05-14",
@@ -3056,6 +3522,68 @@
    "case_title": "S. Rajaseekaran v. Union of India",
    "court": "Supreme Court of India",
    "link": "https://indiankanoon.org/doc/166094161/"
+  },
+  {
+   "id": "bom-hc-pil-71-2013-20251013-6",
+   "case_id": "bom-hc-pil-71-2013",
+   "order_date": "2025-10-13",
+   "order_tid": 152689185,
+   "directive": "File compliance reports: complaints received by the committees, compensation paid, action taken against contractors and officers, fines imposed on contractors, and departmental action taken.",
+   "authority": "All respondent authorities",
+   "granted": "by 21 November 2025",
+   "due": "2025-11-21",
+   "theme": "institutions",
+   "status_note": "Affidavits from the State and several corporations were taken on record on 24 November and 15 December 2025.",
+   "case_title": "High Court on its Own Motion v. State of Maharashtra (potholes and open manholes)",
+   "court": "Bombay High Court",
+   "link": "https://indiankanoon.org/doc/152689185/"
+  },
+  {
+   "id": "bom-hc-pil-71-2013-20251124-0",
+   "case_id": "bom-hc-pil-71-2013",
+   "order_date": "2025-11-24",
+   "order_tid": 85741784,
+   "directive": "Submit the data on open manholes called for by the order of 13 October 2025.",
+   "authority": "All municipal corporations",
+   "granted": "by 15 December 2025",
+   "due": "2025-12-15",
+   "theme": "road engineering",
+   "status_note": "On 15 December 2025 the corporations asked for more time to file the data.",
+   "case_title": "High Court on its Own Motion v. State of Maharashtra (potholes and open manholes)",
+   "court": "Bombay High Court",
+   "link": "https://indiankanoon.org/doc/85741784/"
+  },
+  {
+   "id": "hp-hc-cwpil-110-2024-20251118-0",
+   "case_id": "hp-hc-cwpil-110-2024",
+   "order_date": "2025-11-18",
+   "order_tid": 192580018,
+   "directive": "Pay costs of Rs 10,000 personally, into the Chief Justice Disaster Relief Fund, for giving the Court an incorrect picture of the road.",
+   "authority": "Superintending Engineer, National Highways Circle, Shimla",
+   "granted": "before 29 December 2025",
+   "due": "2025-12-29",
+   "theme": "institutions",
+   "status": "complied",
+   "status_note": "The State confirmed the deposit on 13 March 2026, after the Court warned on 8 January 2026 that the costs would double.",
+   "case_title": "Court on its Own Motion v. State of Himachal Pradesh (National Highway 5, Shimla to Narkanda)",
+   "court": "High Court of Himachal Pradesh",
+   "link": "https://indiankanoon.org/doc/192580018/"
+  },
+  {
+   "id": "hp-hc-cwpil-110-2024-20251118-1",
+   "case_id": "hp-hc-cwpil-110-2024",
+   "order_date": "2025-11-18",
+   "order_tid": 192580018,
+   "directive": "Inspect the road again and report whether the photographs of repairs show the true picture and whether the repair work is being done properly.",
+   "authority": "Secretary, District Legal Services Authority, Shimla",
+   "granted": "by 29 December 2025",
+   "due": "2025-12-29",
+   "theme": "highways",
+   "status": "complied",
+   "status_note": "Report placed on record on 8 January 2026 and discussed in the order of 21 April 2026.",
+   "case_title": "Court on its Own Motion v. State of Himachal Pradesh (National Highway 5, Shimla to Narkanda)",
+   "court": "High Court of Himachal Pradesh",
+   "link": "https://indiankanoon.org/doc/192580018/"
   },
   {
    "id": "raj-hc-himmat-singh-gehlot-2025-20260205-2",
@@ -3174,6 +3702,53 @@
    "link": "https://indiankanoon.org/doc/78882038/"
   },
   {
+   "id": "mn-hc-pil-20-2025-20260401-0",
+   "case_id": "mn-hc-pil-20-2025",
+   "order_date": "2026-04-01",
+   "order_tid": 118837842,
+   "directive": "File an Action Taken Report on the repair of roads, giving the action taken in each district and answering the points raised in the District Legal Services Authorities' reports, with time frames.",
+   "authority": "Principal Secretary (Works), Government of Manipur",
+   "granted": "within six weeks, by 13 May 2026",
+   "due": "2026-05-13",
+   "theme": "road engineering",
+   "status": "complied",
+   "status_note": "Filed late. The State asked for more time on 14 May 2026 and filed the report on 31 July 2026; the order of 2 November 2026 records it.",
+   "case_title": "Registrar General, High Court of Manipur v. State of Manipur (roads across Manipur)",
+   "court": "High Court of Manipur",
+   "link": "https://indiankanoon.org/doc/118837842/"
+  },
+  {
+   "id": "cg-hc-wppil-25-2026-20260504-0",
+   "case_id": "cg-hc-wppil-25-2026",
+   "order_date": "2026-05-04",
+   "order_tid": 35177875,
+   "directive": "File a personal affidavit on the newspaper report, setting out the steps the department has taken to improve the condition of the cattle shelters.",
+   "authority": "Secretary, Department of Livestock Development, Chhattisgarh",
+   "granted": "before 14 May 2026",
+   "due": "2026-05-14",
+   "theme": "institutions",
+   "status": "complied",
+   "status_note": "Affidavit recorded in the order of 14 May 2026.",
+   "case_title": "In the Matter of Suo Moto Public Interest Litigation v. State of Chhattisgarh (stray cattle on roads)",
+   "court": "High Court of Chhattisgarh",
+   "link": "https://indiankanoon.org/doc/35177875/"
+  },
+  {
+   "id": "hp-hc-cwpil-110-2024-20260421-0",
+   "case_id": "hp-hc-cwpil-110-2024",
+   "order_date": "2026-04-21",
+   "order_tid": 43174856,
+   "directive": "Come before the Court with a road map: within what period the road from Dhalli to Narkanda will be put back in shape.",
+   "authority": "Engineer-in-Chief, Public Works Department, and the Chief Engineer",
+   "granted": "by 21 May 2026",
+   "due": "2026-05-21",
+   "theme": "highways",
+   "status_note": "The Engineer-in-Chief appeared on 21 May 2026 with an affidavit on patch work and an estimate sent to the Union ministry.",
+   "case_title": "Court on its Own Motion v. State of Himachal Pradesh (National Highway 5, Shimla to Narkanda)",
+   "court": "High Court of Himachal Pradesh",
+   "link": "https://indiankanoon.org/doc/43174856/"
+  },
+  {
    "id": "phalodi-20260413-k",
    "case_id": "phalodi-smwpc-9-2025",
    "order_date": "2026-04-13",
@@ -3284,6 +3859,36 @@
    "case_title": "In Re: Phalodi Accident (Suo Motu)",
    "court": "Supreme Court of India",
    "link": "https://indiankanoon.org/doc/78882038/"
+  },
+  {
+   "id": "hp-hc-cwpil-110-2024-20260521-0",
+   "case_id": "hp-hc-cwpil-110-2024",
+   "order_date": "2026-05-21",
+   "order_tid": 149258193,
+   "directive": "File an affidavit on the payments made to the two maintenance contractors during the defect liability period, and the penalties imposed on them.",
+   "authority": "Public Works Department, Himachal Pradesh",
+   "granted": "by 1 July 2026",
+   "due": "2026-07-01",
+   "theme": "institutions",
+   "status": "complied",
+   "status_note": "Affidavit of the Engineer-in-Chief, recorded in the order of 1 July 2026.",
+   "case_title": "Court on its Own Motion v. State of Himachal Pradesh (National Highway 5, Shimla to Narkanda)",
+   "court": "High Court of Himachal Pradesh",
+   "link": "https://indiankanoon.org/doc/149258193/"
+  },
+  {
+   "id": "bom-hc-pil-71-2013-20260706-0",
+   "case_id": "bom-hc-pil-71-2013",
+   "order_date": "2026-07-06",
+   "order_tid": 124915965,
+   "directive": "Get the police record of the death of the child in the open chamber near Dnyanasadhana College, Thane: any accidental death report, complaint or information received.",
+   "authority": "State of Maharashtra",
+   "granted": "by 14 July 2026",
+   "due": "2026-07-14",
+   "theme": "victim compensation",
+   "case_title": "High Court on its Own Motion v. State of Maharashtra (potholes and open manholes)",
+   "court": "Bombay High Court",
+   "link": "https://indiankanoon.org/doc/124915965/"
   },
   {
    "id": "phalodi-20260713-affidavits",
@@ -3589,6 +4194,22 @@
    "link": "https://indiankanoon.org/doc/134817703/"
   },
   {
+   "id": "hp-hc-cwpil-110-2024-20260701-0",
+   "case_id": "hp-hc-cwpil-110-2024",
+   "order_date": "2026-07-01",
+   "order_tid": 47589120,
+   "directive": "File an affidavit explaining the delay in sanctioning the repair estimate for the road.",
+   "authority": "Ministry of Road Transport and Highways",
+   "granted": "by 17 August 2026",
+   "due": "2026-08-17",
+   "theme": "highways",
+   "status": "complied",
+   "status_note": "Affidavit recorded on 17 August 2026: the estimate reached the ministry on 18 May 2026 and was sanctioned on 20 July 2026.",
+   "case_title": "Court on its Own Motion v. State of Himachal Pradesh (National Highway 5, Shimla to Narkanda)",
+   "court": "High Court of Himachal Pradesh",
+   "link": "https://indiankanoon.org/doc/47589120/"
+  },
+  {
    "id": "savelife-20260526-a",
    "case_id": "savelife-emergency-care-726-2024",
    "order_date": "2026-05-26",
@@ -3689,6 +4310,21 @@
    "link": "https://indiankanoon.org/doc/79241526/"
   },
   {
+   "id": "hp-hc-cwpil-110-2024-20260817-0",
+   "case_id": "hp-hc-cwpil-110-2024",
+   "order_date": "2026-08-17",
+   "order_tid": 125808870,
+   "directive": "File an affidavit as the newly added respondent, now in charge of the Dhalli to Suru stretch of National Highway 5.",
+   "authority": "National Highways Authority of India",
+   "granted": "by 30 September 2026",
+   "due": "2026-09-30",
+   "theme": "highways",
+   "status_note": "NHAI asked for more time on 30 September 2026 and again on 30 November 2026.",
+   "case_title": "Court on its Own Motion v. State of Himachal Pradesh (National Highway 5, Shimla to Narkanda)",
+   "court": "High Court of Himachal Pradesh",
+   "link": "https://indiankanoon.org/doc/125808870/"
+  },
+  {
    "id": "phalodi-smwpc-9-2025-20261006-0",
    "case_id": "phalodi-smwpc-9-2025",
    "order_date": "2026-10-06",
@@ -3732,6 +4368,51 @@
    "case_title": "Suo Motu, In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala",
    "court": "High Court of Kerala",
    "link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf"
+  },
+  {
+   "id": "all-hc-yamuna-eway-bus-fire-2026-20260925-0",
+   "case_id": "all-hc-yamuna-eway-bus-fire-2026",
+   "order_date": "2026-09-25",
+   "order_tid": null,
+   "order_link": "https://www.livelaw.in/pdf_upload/2026/09/26/in-re-nine-dead-as-bus-erupts-in-flames-on-yamuna-e-way-702687.pdf",
+   "directive": "State on affidavit how many permits were issued to sleeper buses in the last three years, whether the required safety standards were checked before each permit was issued, with documents, and whether bus designs were changed to add space or the buses used to carry parcels.",
+   "authority": "Transport Department, Uttar Pradesh",
+   "granted": "before 13 October 2026",
+   "due": "2026-10-13",
+   "theme": "enforcement",
+   "case_title": "In Re: Nine Dead as Bus Erupts in Flames on Yamuna E-Way v. State of U.P.",
+   "court": "Allahabad High Court",
+   "link": "https://www.livelaw.in/pdf_upload/2026/09/26/in-re-nine-dead-as-bus-erupts-in-flames-on-yamuna-e-way-702687.pdf"
+  },
+  {
+   "id": "all-hc-yamuna-eway-bus-fire-2026-20260925-1",
+   "case_id": "all-hc-yamuna-eway-bus-fire-2026",
+   "order_date": "2026-09-25",
+   "order_tid": null,
+   "order_link": "https://www.livelaw.in/pdf_upload/2026/09/26/in-re-nine-dead-as-bus-erupts-in-flames-on-yamuna-e-way-702687.pdf",
+   "directive": "State on affidavit the checking points at the State's borders and the steps taken for surprise checks. Say whether, when a bus is inspected, passengers' statements are recorded, the fire extinguisher is checked, passengers are told about the emergency exit, and the driver and conductor know what to do in an emergency.",
+   "authority": "Transport Department, Uttar Pradesh",
+   "granted": "before 13 October 2026",
+   "due": "2026-10-13",
+   "theme": "enforcement",
+   "case_title": "In Re: Nine Dead as Bus Erupts in Flames on Yamuna E-Way v. State of U.P.",
+   "court": "Allahabad High Court",
+   "link": "https://www.livelaw.in/pdf_upload/2026/09/26/in-re-nine-dead-as-bus-erupts-in-flames-on-yamuna-e-way-702687.pdf"
+  },
+  {
+   "id": "all-hc-yamuna-eway-bus-fire-2026-20260925-2",
+   "case_id": "all-hc-yamuna-eway-bus-fire-2026",
+   "order_date": "2026-09-25",
+   "order_tid": null,
+   "order_link": "https://www.livelaw.in/pdf_upload/2026/09/26/in-re-nine-dead-as-bus-erupts-in-flames-on-yamuna-e-way-702687.pdf",
+   "directive": "Give details of the criminal action taken over such accidents in the last three years, and its outcome. Set out the action proposed and any other measures needed to stop such accidents.",
+   "authority": "State of Uttar Pradesh",
+   "granted": "before 13 October 2026",
+   "due": "2026-10-13",
+   "theme": "enforcement",
+   "case_title": "In Re: Nine Dead as Bus Erupts in Flames on Yamuna E-Way v. State of U.P.",
+   "court": "Allahabad High Court",
+   "link": "https://www.livelaw.in/pdf_upload/2026/09/26/in-re-nine-dead-as-bus-erupts-in-flames-on-yamuna-e-way-702687.pdf"
   },
   {
    "id": "nic-20260922-consolidated",
@@ -4061,6 +4742,21 @@
    "case_title": "In the Matter of Suo Moto Public Interest Litigation v. State of Chhattisgarh (road accidents)",
    "court": "High Court of Chhattisgarh",
    "link": "https://indiankanoon.org/doc/14302411/"
+  },
+  {
+   "id": "hp-hc-cwpil-110-2024-20260930-0",
+   "case_id": "hp-hc-cwpil-110-2024",
+   "order_date": "2026-09-30",
+   "order_tid": 132582014,
+   "directive": "Give details of the ministry's approval of 20 July 2026, which was for a modified amount of Rs 73.47 crore and requires NHAI to run the tender.",
+   "authority": "State of Himachal Pradesh",
+   "granted": "on or before 30 November 2026",
+   "due": "2026-11-30",
+   "theme": "highways",
+   "status_note": "The State asked for more time on 30 November 2026. The case is listed on 31 December 2026.",
+   "case_title": "Court on its Own Motion v. State of Himachal Pradesh (National Highway 5, Shimla to Narkanda)",
+   "court": "High Court of Himachal Pradesh",
+   "link": "https://indiankanoon.org/doc/132582014/"
   },
   {
    "id": "tripura-hc-pil-6-2026-20260908-2",
@@ -4684,6 +5380,140 @@
    "case_title": "Suo Motu, In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala",
    "court": "High Court of Kerala",
    "link": "https://www.livelaw.in/pdf_upload/2026/12/03/road-safety-0112-715668.pdf"
+  },
+  {
+   "id": "bom-hc-pil-71-2013-20251013-0",
+   "case_id": "bom-hc-pil-71-2013",
+   "order_date": "2025-10-13",
+   "order_tid": 152689185,
+   "directive": "Pay compensation for deaths and injuries caused by potholes or open manholes: Rs 6 lakh to the heirs of a person killed, and Rs 50,000 to Rs 2.5 lakh for an injury, depending on how serious it is.",
+   "authority": "The body in charge of the road: municipal corporations and councils, MMRDA, MSRDC, MHADA, Mumbai Port Trust, NHAI or the Public Works Department",
+   "granted": "within six to eight weeks of the claim",
+   "due": null,
+   "theme": "victim compensation",
+   "status": "ongoing",
+   "status_note": "Kalyan-Dombivli paid Rs 6 lakh in one case, recorded on 15 December 2025. On 6 July 2026 the Court faulted a Thane committee for awarding Rs 75,000 for a child's death. NHAI has applied against this order; see the order of 7 December 2026.",
+   "case_title": "High Court on its Own Motion v. State of Maharashtra (potholes and open manholes)",
+   "court": "Bombay High Court",
+   "link": "https://indiankanoon.org/doc/152689185/"
+  },
+  {
+   "id": "bom-hc-pil-71-2013-20251013-1",
+   "case_id": "bom-hc-pil-71-2013",
+   "order_date": "2025-10-13",
+   "order_tid": 152689185,
+   "directive": "Set up a committee to decide these claims in every area: the municipal chief, the District Collector or the head of the road agency, with the Secretary of the District Legal Services Authority. It must meet within seven days of learning of a death or accident, and at least once every fifteen days after that.",
+   "authority": "Municipal corporations and councils, District Collectors and road agencies in Maharashtra",
+   "granted": "no date fixed",
+   "due": null,
+   "theme": "victim compensation",
+   "status": "complied",
+   "status_note": "On 24 November 2025 the State said committees had been formed in every municipal corporation, council and nagar panchayat. The Public Works Department issued its order on 19 November 2025 and the Rural Development Department on 11 December 2025.",
+   "case_title": "High Court on its Own Motion v. State of Maharashtra (potholes and open manholes)",
+   "court": "Bombay High Court",
+   "link": "https://indiankanoon.org/doc/152689185/"
+  },
+  {
+   "id": "bom-hc-pil-71-2013-20251013-2",
+   "case_id": "bom-hc-pil-71-2013",
+   "order_date": "2025-10-13",
+   "order_tid": 152689185,
+   "directive": "Report every death or injury caused by a pothole or open manhole to the committee.",
+   "authority": "Officer in charge of the police station concerned",
+   "granted": "within 48 hours of the incident",
+   "due": null,
+   "theme": "victim compensation",
+   "case_title": "High Court on its Own Motion v. State of Maharashtra (potholes and open manholes)",
+   "court": "Bombay High Court",
+   "link": "https://indiankanoon.org/doc/152689185/"
+  },
+  {
+   "id": "bom-hc-pil-71-2013-20251013-3",
+   "case_id": "bom-hc-pil-71-2013",
+   "order_date": "2025-10-13",
+   "order_tid": 152689185,
+   "directive": "Attend to every pothole once it is reported. Failure to do so is gross negligence and calls for departmental action against the officers and contractors responsible.",
+   "authority": "Every municipal body and road agency in Maharashtra",
+   "granted": "within 48 hours of the complaint",
+   "due": null,
+   "theme": "road engineering",
+   "status": "ongoing",
+   "case_title": "High Court on its Own Motion v. State of Maharashtra (potholes and open manholes)",
+   "court": "Bombay High Court",
+   "link": "https://indiankanoon.org/doc/152689185/"
+  },
+  {
+   "id": "bom-hc-pil-71-2013-20251013-4",
+   "case_id": "bom-hc-pil-71-2013",
+   "order_date": "2025-10-13",
+   "order_tid": 152689185,
+   "directive": "Recover the compensation paid from the officers, engineers or contractors found responsible. Take disciplinary and penal action for defective or substandard work, including blacklisting, penalties and departmental or criminal proceedings.",
+   "authority": "Municipal corporations and councils, District Collectors and road agencies in Maharashtra",
+   "granted": "standing",
+   "due": null,
+   "theme": "enforcement",
+   "status": "ongoing",
+   "case_title": "High Court on its Own Motion v. State of Maharashtra (potholes and open manholes)",
+   "court": "Bombay High Court",
+   "link": "https://indiankanoon.org/doc/152689185/"
+  },
+  {
+   "id": "bom-hc-pil-71-2013-20251013-5",
+   "case_id": "bom-hc-pil-71-2013",
+   "order_date": "2025-10-13",
+   "order_tid": 152689185,
+   "directive": "Give wide publicity to these directions, so that affected people and families can approach the committees.",
+   "authority": "State of Maharashtra",
+   "granted": "no date fixed",
+   "due": null,
+   "theme": "victim compensation",
+   "status_note": "Affidavits recorded on 24 November and 15 December 2025 describe notices on websites, notice boards and in newspapers.",
+   "case_title": "High Court on its Own Motion v. State of Maharashtra (potholes and open manholes)",
+   "court": "Bombay High Court",
+   "link": "https://indiankanoon.org/doc/152689185/"
+  },
+  {
+   "id": "bom-hc-pil-71-2013-20260615-0",
+   "case_id": "bom-hc-pil-71-2013",
+   "order_date": "2026-06-15",
+   "order_tid": 88160183,
+   "directive": "State on affidavit the exact number of manholes in the city and the exact number fitted with protective grills.",
+   "authority": "Kalyan-Dombivli Municipal Corporation",
+   "granted": "no date fixed; next hearing 29 June 2026",
+   "due": null,
+   "theme": "road engineering",
+   "case_title": "High Court on its Own Motion v. State of Maharashtra (potholes and open manholes)",
+   "court": "Bombay High Court",
+   "link": "https://indiankanoon.org/doc/88160183/"
+  },
+  {
+   "id": "bom-hc-pil-71-2013-20260615-1",
+   "case_id": "bom-hc-pil-71-2013",
+   "order_date": "2026-06-15",
+   "order_tid": 88160183,
+   "directive": "File affidavits of compliance with the Court's orders of 24 February 2018 and 12 April 2018.",
+   "authority": "All respondent corporations",
+   "granted": "within three weeks of the order being uploaded",
+   "due": null,
+   "theme": "institutions",
+   "case_title": "High Court on its Own Motion v. State of Maharashtra (potholes and open manholes)",
+   "court": "Bombay High Court",
+   "link": "https://indiankanoon.org/doc/88160183/"
+  },
+  {
+   "id": "all-hc-yamuna-eway-bus-fire-2026-20260925-3",
+   "case_id": "all-hc-yamuna-eway-bus-fire-2026",
+   "order_date": "2026-09-25",
+   "order_tid": null,
+   "order_link": "https://www.livelaw.in/pdf_upload/2026/09/26/in-re-nine-dead-as-bus-erupts-in-flames-on-yamuna-e-way-702687.pdf",
+   "directive": "If the bus that caught fire did not meet the bus body, sleeper coach and fire safety standards, take action against the permit holder as well as the driver and conductor. The Court said a ban on that operator's buses could also be considered.",
+   "authority": "State of Uttar Pradesh",
+   "granted": "no date fixed",
+   "due": null,
+   "theme": "enforcement",
+   "case_title": "In Re: Nine Dead as Bus Erupts in Flames on Yamuna E-Way v. State of U.P.",
+   "court": "Allahabad High Court",
+   "link": "https://www.livelaw.in/pdf_upload/2026/09/26/in-re-nine-dead-as-bus-erupts-in-flames-on-yamuna-e-way-702687.pdf"
   }
  ],
  "borderline_excluded": [

@@ -104,6 +104,46 @@
    "search_queries": [
     "\"W.P.(PIL) No.5842 of 2025\" doctypes:jharkhand"
    ]
+  },
+  {
+   "id": "hp-hc-cwpil-110-2024",
+   "title": "Court on its Own Motion v. State of Himachal Pradesh (National Highway 5, Shimla to Narkanda)",
+   "case_number": "CWPIL 110/2024",
+   "court": "High Court of Himachal Pradesh",
+   "why_seeded": "Suo motu PIL on the condition of National Highway 5 between Shimla, Theog and Narkanda. Searched by case number so that only this matter's orders come back; Indian Kanoon gives every suo motu matter of this court the same title.",
+   "search_queries": [
+    "\"CWPIL No.110 of 2024\" doctypes:himachal_pradesh"
+   ]
+  },
+  {
+   "id": "mn-hc-pil-20-2025",
+   "title": "Registrar General, High Court of Manipur v. State of Manipur (roads across Manipur)",
+   "case_number": "PIL 20/2025",
+   "court": "High Court of Manipur",
+   "why_seeded": "Suo motu PIL on the repair of roads across Manipur, registered on a Supreme Court order. Searched by case number together with the petitioner's name, because the case number alone also brings back another PIL that has an application numbered 20 of 2025.",
+   "search_queries": [
+    "\"Registrar General, High Court of Manipur\" \"PIL No. 20 of 2025\" doctypes:manipur"
+   ]
+  },
+  {
+   "id": "bom-hc-pil-71-2013",
+   "title": "High Court on its Own Motion v. State of Maharashtra (potholes and open manholes)",
+   "case_number": "PIL 71/2013 (Original Side)",
+   "court": "Bombay High Court",
+   "why_seeded": "Suo motu PIL on potholes and open manholes across Maharashtra, open since 2013; compensation scheme ordered on 13 October 2025. Searched by case number with the words printed on every Original Side order, so that orders of other benches that only cite this case stay out, and newest first, because the case has hundreds of older orders. The curation entry takes orders from September 2025 onwards.",
+   "search_queries": [
+    "\"Public Interest Litigation No. 71 of 2013\" \"Ordinary Original Civil Jurisdiction\" doctypes:bombay sortby:mostrecent"
+   ]
+  },
+  {
+   "id": "cg-hc-wppil-25-2026",
+   "title": "In the Matter of Suo Moto Public Interest Litigation v. State of Chhattisgarh (stray cattle on roads)",
+   "case_number": "WPPIL 25/2026",
+   "court": "High Court of Chhattisgarh",
+   "why_seeded": "Suo motu PIL on stray cattle on roads near Bilaspur and the cattle shelter meant to keep them off, closed on 13 July 2026. Searched by case number because Indian Kanoon gives every Chhattisgarh suo motu PIL the same title; the doctype is Indian Kanoon's own spelling.",
+   "search_queries": [
+    "\"WPPIL No. 25 of 2026\" doctypes:chattisgarh"
+   ]
   }
  ],
  "discovery_queries": [
