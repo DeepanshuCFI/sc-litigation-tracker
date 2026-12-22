@@ -37,7 +37,7 @@ TEMPLATE = r"""<!DOCTYPE html>
 <meta property="og:title" content="Court Watch — road safety in the Supreme Court and High Courts">
 <meta property="og:description" content="Every systemic road-safety case before the Supreme Court, tracked order by order, with a live ledger of the deadlines the court set. Plus selected suo motu matters in the High Courts.">
 <meta property="og:url" content="https://courtwatch.crashfreeindia.org/">
-<meta property="og:image" content="https://courtwatch.crashfreeindia.org/og-card.png">
+<meta property="og:image" content="https://courtwatch.crashfreeindia.org/og-card.png?v=2">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#4736FE">
 <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,__FAV32__">
