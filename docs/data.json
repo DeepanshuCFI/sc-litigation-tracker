@@ -2,8 +2,8 @@
  "meta": {
   "built": "2026-12-22",
   "source": "Indian Kanoon API (doctypes: supremecourt + scorders; High Court cases by case number)",
-  "raw_docs": 755,
-  "assigned_docs": 338
+  "raw_docs": 839,
+  "assigned_docs": 398
  },
  "cases": [
   {
@@ -3102,6 +3102,494 @@
    "order_count": 1,
    "first_order": "2026-09-25",
    "latest_order": "2026-09-25"
+  },
+  {
+   "id": "jk-hc-pil-30-2019",
+   "title": "Intakhab Ahmed Qazi v. State of J&K, with Court on its Own Motion v. Union Territory of J&K (Batote-Doda-Kishtwar highway and Mughal Road)",
+   "case_number": "WP(C) PIL 30/2019 with WP(C) PIL 13/2022",
+   "court": "High Court of Jammu & Kashmir and Ladakh",
+   "case_type": "PIL with a connected suo motu PIL",
+   "status": "pending",
+   "filed_year": 2019,
+   "themes": [
+    "highways",
+    "road engineering",
+    "black spots"
+   ],
+   "topics": [
+    "highways",
+    "road engineering"
+   ],
+   "why_it_matters": "The High Court of Jammu & Kashmir and Ladakh has heard this case since 2019. In its own words, it concerns frequent and repeated road accidents on the Ramban, Batote, Doda and Kishtwar roads, a national highway through the hills. A citizen filed the lead petition. The Court hears it with a petition it registered on its own motion in 2022, on a letter from a social activist, Asif Iqbal Butt, and with an earlier petition from the then president of the Doda bar association. On 7 December 2023 the Court set up a committee of experts, and made the Divisional Commissioner, Jammu, its nodal officer. The committee visited the roads and reported on 14 March 2024. For National Highway 244 it asked for two stretches to be widened to two lanes, and for crash barriers, road studs, lane and edge markings, hazard markers and warning signs. It made similar recommendations for 28 km of the Mughal Road, with fixes for named accident black spots. The Court told the authorities to act on the report. In April 2025 both sides said the recommendations had been substantially carried out, and the Court's amicus curiae offered to inspect the roads himself. His report on the national highway came in August 2025. His inspection of the Mughal Road was still awaited in September 2026. The tracker follows this case from February 2024. The order of 7 December 2023 is not on Indian Kanoon and is described here from later orders.",
+   "latest_development": "14 September 2026: the case was adjourned to 28 October 2026 at the request of the amicus curiae. His inspection of the Mughal Road, first put off for bad weather in October 2025, had still not been done. Indian Kanoon carries no later order.",
+   "next_listing": "28 October 2026 (per order of 2026-09-14)",
+   "orders": [
+    {
+     "date": "2024-02-14",
+     "tid": 179813466,
+     "link": "https://indiankanoon.org/doc/179813466/",
+     "gist": "The Court asked for a compliance report on its order of 7 December 2023, which had set up the expert committee. Listed on 19 March 2024.",
+     "significance": "routine"
+    },
+    {
+     "date": "2024-04-24",
+     "tid": 134419142,
+     "link": "https://indiankanoon.org/doc/134419142/",
+     "gist": "Not taken up for want of time. Listed on 29 May 2024.",
+     "significance": "routine"
+    },
+    {
+     "date": "2024-05-29",
+     "tid": 124255020,
+     "link": "https://indiankanoon.org/doc/124255020/",
+     "gist": "The Divisional Commissioner, Jammu, placed the expert committee's report of 14 March 2024 before the Court. For National Highway 244 it recommends widening two stretches to two lanes and fitting crash barriers, road studs, lane and edge markings, hazard markers and warning signs. It notes that 150 metres of road at Assar had slid into the reservoir and was rebuilt in six weeks as an emergency job, so its safety standards fall short. It makes similar recommendations for 28 km of the Mughal Road, with fixes for named black spots. The Court told the authorities to start carrying out the recommendations and to report back.",
+     "significance": "major"
+    },
+    {
+     "date": "2024-09-11",
+     "tid": 75769105,
+     "link": "https://indiankanoon.org/doc/75769105/",
+     "gist": "The Union Territory filed its status report. The Union government was given two weeks to file its action taken report.",
+     "significance": "routine"
+    },
+    {
+     "date": "2024-10-09",
+     "tid": 82425672,
+     "link": "https://indiankanoon.org/doc/82425672/",
+     "gist": "The Union's counsel said its action taken report had been filed. It was not on the file, and the Court told the Registry to trace it.",
+     "significance": "routine"
+    },
+    {
+     "date": "2024-10-30",
+     "tid": 136599105,
+     "link": "https://indiankanoon.org/doc/136599105/",
+     "gist": "The petitioner's counsel asked for time to say whether the authorities had complied with the expert committee's report, and to add suggestions.",
+     "significance": "routine"
+    },
+    {
+     "date": "2024-12-04",
+     "tid": 158030222,
+     "link": "https://indiankanoon.org/doc/158030222/",
+     "gist": "The petitioner's counsel was given more time. Listed on 19 February 2025.",
+     "significance": "routine"
+    },
+    {
+     "date": "2025-02-19",
+     "tid": 4117181,
+     "link": "https://indiankanoon.org/doc/4117181/",
+     "gist": "The petitioner's counsel was given more time again. Listed on 22 April 2025.",
+     "significance": "routine"
+    },
+    {
+     "date": "2025-04-22",
+     "tid": 164895741,
+     "link": "https://indiankanoon.org/doc/164895741/",
+     "gist": "The Court recorded that compliance reports had been filed for the Batote, Doda and Kishtwar highway and the Mughal Road. Both sides said the expert committee's recommendations had been substantially carried out, but that a site visit was needed to settle what remains. The amicus curiae, S. S. Ahmed, offered to visit the sites himself with the two petitioners and report.",
+     "significance": "major"
+    },
+    {
+     "date": "2025-07-02",
+     "tid": 155023950,
+     "link": "https://indiankanoon.org/doc/155023950/",
+     "gist": "More time was given for the site visit and report. Adjourned to 20 August 2025.",
+     "significance": "routine"
+    },
+    {
+     "date": "2025-08-20",
+     "tid": 94503772,
+     "link": "https://indiankanoon.org/doc/94503772/",
+     "gist": "The amicus curiae's report was filed in the office that morning. Adjourned to 8 October 2025.",
+     "significance": "routine"
+    },
+    {
+     "date": "2025-10-08",
+     "tid": 191821838,
+     "link": "https://indiankanoon.org/doc/191821838/",
+     "gist": "The amicus curiae said his report of 20 August 2025 covers the inspection of the national highway at Batote, Doda and Kishtwar. He could not visit the Mughal Road because of bad weather and asked for more time. The Court put the case off by six weeks.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-02-03",
+     "tid": 72105894,
+     "link": "https://indiankanoon.org/doc/72105894/",
+     "gist": "The amicus curiae said continued bad weather had kept him from visiting the Mughal Road. Adjourned to 9 March 2026.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-04-22",
+     "tid": 149594207,
+     "link": "https://indiankanoon.org/doc/149594207/",
+     "gist": "Adjourned to 14 July 2026 at the amicus curiae's request.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-07-14",
+     "tid": 56126141,
+     "link": "https://indiankanoon.org/doc/56126141/",
+     "gist": "The Court noted that its order of 8 October 2025 had still not been complied with, and gave six more weeks. Listed on 14 September 2026.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-09-14",
+     "tid": 50142520,
+     "link": "https://indiankanoon.org/doc/50142520/",
+     "gist": "Adjourned to 28 October 2026 at the amicus curiae's request.",
+     "significance": "routine"
+    }
+   ],
+   "order_count": 16,
+   "first_order": "2024-02-14",
+   "latest_order": "2026-09-14"
+  },
+  {
+   "id": "hp-hc-cwpil-249-2017",
+   "title": "Court on its Own Motion v. National Highways Authority of India (Parwanoo-Shimla highway)",
+   "case_number": "CWPIL 249/2017",
+   "court": "High Court of Himachal Pradesh",
+   "case_type": "Suo motu PIL",
+   "status": "pending",
+   "filed_year": 2017,
+   "themes": [
+    "highways",
+    "road engineering",
+    "enforcement"
+   ],
+   "topics": [
+    "highways",
+    "road engineering",
+    "enforcement"
+   ],
+   "why_it_matters": "The Himachal Pradesh High Court has kept this case open on its own motion since 2017. It is about National Highway 5 from Parwanoo to Shimla, the main road from the plains to the State capital, which is being widened to four lanes. The 60 km from Parwanoo to Kaithlighat is the heart of it. In March 2024 the Court noted that crashes had risen on the widened stretch. It blamed drunken driving, illegal LED and laser lights, loud audio systems and tinted glass, added the Director General of Police and the Director of Transport as parties, and told them and every magistrate in the State to enforce the motor vehicle law, citing the Supreme Court's orders in S. Rajaseekaran. In January 2025 it recorded that traffic was being switched from four lanes to two at several points, and that drivers surprised by oncoming traffic were crashing. Since then it has called the highway authority's officers to court hearing after hearing over landslides, slope protection at more than 80 places, and two stretches at Datyar and Chakki Mod that collapsed in the 2023 monsoon. On 18 September 2025 it called the condition of the highway dismal and stopped toll collection at the Sanwara plaza for six weeks, following a Supreme Court order in a Kerala case. It let the toll resume on 12 November 2025, after finding that the authority had acted only once the Court stepped in. The tracker follows this case from 21 March 2024. Its earlier orders are not summarised here.",
+   "latest_development": "9 December 2026: the highway authority reported that the viaduct at Chakki Mod was awarded to a contractor on 29 September 2026, with 18 months to build it. The bridge near Salogra is 57 per cent built and due by April 2027, and the Kandaghat bypass is due by September 2027. The State said patch work between Tara Devi and Kaithlighat was done, except for two patches in the Shoghi bazaar area. The Court asked for a fresh status report, including the steps taken to restore green cover on the cut hillsides, and listed the case on 5 April 2027.",
+   "next_listing": "5 April 2027 (per order of 2026-12-09)",
+   "orders": [
+    {
+     "date": "2024-03-21",
+     "tid": null,
+     "link": "https://indiankanoon.org/doc/109787189/",
+     "manual": true,
+     "source": "Himachal Pradesh High Court order (Indian Kanoon)",
+     "gist": "The Court told the Deputy Commissioner, the Superintendent of Police and the Municipal Commissioner of Solan to help clear illegal parking, vendors and encroachments from highway land. It noted that crashes had risen on the widened stretch from Parwanoo to Kaithlighat, and blamed drunken driving, illegal LED and laser lights, loud audio systems and tinted glass. It added the Director General of Police and the Director of Transport as parties, told them to enforce the motor vehicle law fully and report, and told every traffic magistrate and other magistrate in the State to see that the order is followed. It cited the Supreme Court's orders in S. Rajaseekaran.",
+     "significance": "major"
+    },
+    {
+     "date": "2024-04-04",
+     "tid": 131977551,
+     "link": "https://indiankanoon.org/doc/131977551/",
+     "gist": "Compliance reports from the highway authority, the police chief and the transport director were on record. Some cracked buildings beside the road could not be touched because of disputes among owners and insurers. The Court asked the Deputy Commissioner, Solan, to call the parties together within two weeks so that both lanes can open.",
+     "significance": "routine"
+    },
+    {
+     "date": "2024-06-18",
+     "tid": 180655250,
+     "link": "https://indiankanoon.org/doc/180655250/",
+     "gist": "The Court was satisfied with progress so far and hoped the restoration at Chakki Mod would be finished before the monsoon, by 16 July 2024. It appointed an advocate, Ajay Sipahiya, as amicus curiae.",
+     "significance": "routine"
+    },
+    {
+     "date": "2024-07-16",
+     "tid": 152797198,
+     "link": "https://indiankanoon.org/doc/152797198/",
+     "gist": "The highway authority was asked for a fresh status report on Chakki Mod and all other heads. Listed on 30 July 2024.",
+     "significance": "routine"
+    },
+    {
+     "date": "2024-07-30",
+     "tid": 136278469,
+     "link": "https://indiankanoon.org/doc/136278469/",
+     "gist": "The status report was filed. The amicus curiae was given a day to read it.",
+     "significance": "routine"
+    },
+    {
+     "date": "2024-08-01",
+     "tid": 115136527,
+     "link": "https://indiankanoon.org/doc/115136527/",
+     "gist": "The highway authority said most works would be done by 31 August 2024. The Court put the case off to 9 September 2024.",
+     "significance": "routine"
+    },
+    {
+     "date": "2024-09-09",
+     "tid": 22011882,
+     "link": "https://indiankanoon.org/doc/22011882/",
+     "gist": "The highway authority was given two days to file a fresh status report.",
+     "significance": "routine"
+    },
+    {
+     "date": "2024-10-01",
+     "tid": 45272262,
+     "link": "https://indiankanoon.org/doc/45272262/",
+     "gist": "The amicus curiae produced papers suggesting the Solan to Kaithlighat stretch was built without a detailed project report. The Court called that a matter of serious concern and asked the highway authority to respond. It also dealt with the narrow road to the new hospital at Chamyana, Shimla, and ordered encroachments on it cleared.",
+     "significance": "major"
+    },
+    {
+     "date": "2024-10-14",
+     "tid": 149671714,
+     "link": "https://indiankanoon.org/doc/149671714/",
+     "gist": "People affected by the order on the hospital road applied to be heard. The Court had that issue registered as a separate case and put the removal of structures on hold.",
+     "significance": "routine"
+    },
+    {
+     "date": "2024-10-16",
+     "tid": 39134203,
+     "link": "https://indiankanoon.org/doc/39134203/",
+     "gist": "The highway authority's papers on a change in the alignment of the Shimla to Mataur road did not satisfy the Court, which had that issue registered separately as well. It added the Union environment ministry as a party over forest clearance.",
+     "significance": "routine"
+    },
+    {
+     "date": "2024-10-23",
+     "tid": 111031949,
+     "link": "https://indiankanoon.org/doc/111031949/",
+     "gist": "The Court was not satisfied with the Project Director's explanation of how the road could be built without a detailed project report, on a feasibility study alone. It asked the highest authority of the National Highways Authority of India for a personal affidavit, and added the Union road transport ministry as a party.",
+     "significance": "major"
+    },
+    {
+     "date": "2024-11-13",
+     "tid": 36476303,
+     "link": "https://indiankanoon.org/doc/36476303/",
+     "gist": "The Regional Officer's affidavit did not show that the final feasibility report had been approved by the Government of India. The Court asked for a supplementary affidavit.",
+     "significance": "routine"
+    },
+    {
+     "date": "2024-12-03",
+     "tid": null,
+     "link": "https://indiankanoon.org/doc/90306909/",
+     "manual": true,
+     "source": "Himachal Pradesh High Court order (Indian Kanoon)",
+     "gist": "A compliance affidavit was filed on the order of 13 November 2024, and a day was given to read it.",
+     "significance": "routine"
+    },
+    {
+     "date": "2024-12-04",
+     "tid": 37403927,
+     "link": "https://indiankanoon.org/doc/37403927/",
+     "gist": "The State was given a week to take instructions.",
+     "significance": "routine"
+    },
+    {
+     "date": "2024-12-11",
+     "tid": 134569738,
+     "link": "https://indiankanoon.org/doc/134569738/",
+     "gist": "The highway authority asked for three more weeks to comply with the order of 23 October 2024. It gave a table of restoration works between TTR Chowk and Dharampur, with a lane closed at Datyar, at Chakki Mod and near Dimple Dhaba. The Court said it expected the authority to keep to the dates.",
+     "significance": "routine"
+    },
+    {
+     "date": "2025-01-08",
+     "tid": 43676201,
+     "link": "https://indiankanoon.org/doc/43676201/",
+     "gist": "The highway authority's affidavit gave no date for finishing the four lanes from Parwanoo to Kaithlighat. The Court recorded that traffic is switched from four lanes to two at several points, and that this leads to crashes because drivers are surprised by oncoming traffic. It called the Project Director to court with a better report.",
+     "significance": "major"
+    },
+    {
+     "date": "2025-03-22",
+     "tid": 25058018,
+     "link": "https://indiankanoon.org/doc/25058018/",
+     "gist": "The Project Director appeared. Restoration at Datyar and Chakki Mod was now expected by March 2026. The Court found the affidavit evasive: it did not say at how many places slope protection was under way, or whether debris on the inner lane had been cleared. It asked for a fresh affidavit, and for enough machinery to clear the debris at Kyari Ghat.",
+     "significance": "major"
+    },
+    {
+     "date": "2025-05-01",
+     "tid": 33106494,
+     "link": "https://indiankanoon.org/doc/33106494/",
+     "gist": "The new affidavit showed slope protection at 83 places on a 60 km road, about one every 0.75 km. The Court said this gave a grim picture of how the highway was built and is maintained. It said a year to restore Datyar and Chakki Mod was too long, and asked for grass seeding on finished slopes so that the debris under the netting stays put.",
+     "significance": "major"
+    },
+    {
+     "date": "2025-06-26",
+     "tid": 41418191,
+     "link": "https://indiankanoon.org/doc/41418191/",
+     "gist": "The affidavit gave slope protection dates running to March and June 2026, and said seeding was done at 17 places. It was silent on reducing the seven diversions between Solan and Kaithlighat, and on tarring a kutcha stretch. The Court asked for visible improvement before the next date.",
+     "significance": "routine"
+    },
+    {
+     "date": "2025-08-28",
+     "tid": 69232004,
+     "link": "https://indiankanoon.org/doc/69232004/",
+     "gist": "The Court found the Project Director's affidavit inaccurate. Chakki Mod had been closed several times in July and August, with jams of up to five kilometres in the apple season. A pier of the major bridge near Salogra, 77 metres tall, had been found deficient in stability. The Court called the Regional Officer to appear with a plan to maintain the highway and details of contractors and toll collected. It warned that toll collection at Sanwara could be stopped, as the Supreme Court had allowed in a Kerala case.",
+     "significance": "major"
+    },
+    {
+     "date": "2025-09-18",
+     "tid": 6356961,
+     "link": "https://indiankanoon.org/doc/6356961/",
+     "gist": "The Court called the condition of the highway dismal. Landslides had hit 22 places on the 39 km from Parwanoo to Solan, and what collapsed at Datyar and Chakki Mod in 2023 was still not restored. Toll of Rs 169.27 crore had been collected at Sanwara since 2021, and the recent cut in rates was a token Rs 5. The Court stopped toll collection at Sanwara from 20 September to 31 October 2025, and told the State to repair the potholed stretch near Shoghi.",
+     "significance": "major"
+    },
+    {
+     "date": "2025-11-11",
+     "tid": 187756669,
+     "link": "https://indiankanoon.org/doc/187756669/",
+     "gist": "The Court found reasonable improvement: debris cleared, potholes repaired, diversions cut to a minimum and travel time down. It said the highway authority had acted only after the Court stepped in. It allowed toll collection again from 12 November 2025, and warned of costs on the authority and the State if the effort slackened.",
+     "significance": "major"
+    },
+    {
+     "date": "2025-12-09",
+     "tid": 78711279,
+     "link": "https://indiankanoon.org/doc/78711279/",
+     "gist": "The State reported that the landslide stretch at the MLA crossing towards Boileauganj in Shimla was substantially restored, and that a roundabout was being designed. The highway authority was given time to file an affidavit on the remaining trouble spots.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-03-09",
+     "tid": 104067803,
+     "link": "https://indiankanoon.org/doc/104067803/",
+     "gist": "The highway authority's affidavit was not on the file and the Registry was told to trace it. The State said the junction work at the MLA crossing would be done by 31 May 2026.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-03-19",
+     "tid": 16615294,
+     "link": "https://indiankanoon.org/doc/16615294/",
+     "gist": "Slope protection was complete at 36 of 44 places on the Parwanoo to Solan stretch and 29 of 41 from Solan to Kaithlighat. Work at twelve places was held up by court cases or by residents. The Court told the district administration to help the work go ahead. The bridge near Salogra and the Kandaghat bypass were promised by November 2026. The Court bound the highway authority to its dates.",
+     "significance": "major"
+    },
+    {
+     "date": "2026-05-07",
+     "tid": 184658991,
+     "link": "https://indiankanoon.org/doc/184658991/",
+     "gist": "Rain had delayed the surfacing at Datyar and the slope work at Chakki Mod. The district administration had not yet helped at Kumarhada, where residents stopped the work. The State undertook that the Deputy Commissioner, Solan, would help. Before the monsoon, the Court told the highway authority to keep the drains clear, because standing water destroys the road.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-06-18",
+     "tid": 156735360,
+     "link": "https://indiankanoon.org/doc/156735360/",
+     "gist": "Surfacing at Datyar and Chakki Mod was done, and bids for a viaduct at Chakki Mod were being evaluated. The amicus curiae pointed out that crash barriers had not been put up on the hill side at Datyar, and the Court told the authority to do so by the next date. It found substantial progress and put the case off for four months.",
+     "significance": "major"
+    },
+    {
+     "date": "2026-10-26",
+     "tid": 111039237,
+     "link": "https://indiankanoon.org/doc/111039237/",
+     "gist": "The bridge near Salogra was now promised by April 2027 and the Kandaghat bypass by September 2027. Slope protection was dropped at six places because of obstruction by residents, and the Court noted that nothing showed the State had been asked to help there. It told the authority to finish the four lanes and repairs before winter, and told the State to tar the road between Tara Devi and Kaithlighat.",
+     "significance": "major"
+    },
+    {
+     "date": "2026-12-09",
+     "tid": 193674399,
+     "link": "https://indiankanoon.org/doc/193674399/",
+     "gist": "The viaduct at Chakki Mod was awarded on 29 September 2026, with 18 months to build. The four-lane work near the Deventure Hotel was awarded on 5 December 2026. The State said patch work from Tara Devi to Kaithlighat was done, except two patches. The Court asked for a status report, including steps to restore green cover on the cut hillsides, and listed the case on 5 April 2027.",
+     "significance": "routine"
+    }
+   ],
+   "order_count": 29,
+   "first_order": "2024-03-21",
+   "latest_order": "2026-12-09"
+  },
+  {
+   "id": "ker-hc-vehicle-standards-2024",
+   "title": "Suo Motu v. Union of India (vehicles that flout safety standards)",
+   "case_number": "WP(C) 25158/2024 (heard with WP(C) 25129/2024)",
+   "court": "High Court of Kerala",
+   "case_type": "Suo motu writ petition",
+   "status": "pending",
+   "filed_year": 2024,
+   "themes": [
+    "enforcement",
+    "licensing and vehicles",
+    "vehicle lighting"
+   ],
+   "topics": [
+    "enforcement",
+    "licensing and vehicles"
+   ],
+   "why_it_matters": "The Kerala High Court registered this case on its own in July 2024, out of its hearings on the Sabarimala pilgrimage. It is about vehicles used on public roads in breach of the safety standards for motor vehicles. Tourist and route buses carry multi-coloured LED, laser and neon lights that dazzle oncoming drivers and people on foot. Jeeps and cars run with altered engines, loud exhausts and tyres that stick out past the body. Video bloggers film inside the driver's cabin while the bus is moving. The Court works from two national standards, AIS-008 on vehicle lights and AIS-052, the code for bus bodies. In a reported order of 4 October 2024 it held that a bus with unauthorised lights cannot be given a fitness certificate, and that its owner is to be fined Rs 5,000 for each such light. It has asked again and again why owners and drivers are not prosecuted under Section 190(2) of the Motor Vehicles Act. In January 2025 it found that the State transport corporation's own double-decker tourist bus at Munnar, fitted with colour-changing lights under a State exemption, could not lawfully be used on the road. Later orders say that on 21 November 2025 the Court held that a vehicle may carry only the lights the central rules and standards provide for, and that the State has no power to exempt a vehicle from them. That order relies on the Supreme Court's order of 7 October 2025 in S. Rajaseekaran on dazzling headlights and strobe lights. In 2026 the Court turned to strobe lights, fog lamps, flame-throwing exhausts and off-road builds promoted on YouTube. On 9 October 2026 it told the State to record photographs and videos of illegal modifications in every crash inspection report. The tracker has read the orders on Indian Kanoon up to 10 April 2025 and three orders of 2026 from copies published by law news sites. Orders in between, including those of 4 October 2024 and 21 November 2025, are described here only from what the orders read say about them.",
+   "latest_development": "9 October 2026: the Transport Commissioner told the Court that some inspecting officers had been skipping the upload of photographs to the national crash database (e-DAR), and that uploaded photographs do not print on the report. The Court told him to make sure photographs and videos of vehicle modifications are uploaded for every vehicle in a crash, including changes to engine power and brakes. It added the National Informatics Centre as a party over the software fault, and told the State Police Chief to see that the police follow its orders. Listed on 28 October 2026. No later order has been read.",
+   "next_listing": "28 October 2026 (per order of 2026-10-09)",
+   "orders": [
+    {
+     "date": "2024-07-12",
+     "tid": 186099357,
+     "link": "https://indiankanoon.org/doc/186099357/",
+     "gist": "The Court registered the case on its own, on an order of 9 July 2024 in its Sabarimala proceedings. It covers buses that flout the lighting and bus body standards, vehicles with smoking or loud exhausts and protruding wide tyres, and video recording inside the driver's cabin of a moving vehicle. It told the Transport Commissioner and the State Police Chief to make sure vehicles that break the road safety, noise and pollution standards are not used on public roads, and to take stern action.",
+     "significance": "major"
+    },
+    {
+     "date": "2024-07-18",
+     "tid": 117017281,
+     "link": "https://indiankanoon.org/doc/117017281/",
+     "gist": "A heavily modified jeep filmed on a public road in Wayanad, with no registration mark, had its engine, gearbox, brakes and suspension changed. The Court told the police to produce it before the magistrate. It also called for the enforcement officer's report on a crash of 8 July 2024 at Madappally, Kozhikode.",
+     "significance": "routine"
+    },
+    {
+     "date": "2024-09-13",
+     "tid": 103779365,
+     "link": "https://indiankanoon.org/doc/103779365/",
+     "gist": "The owner of a tourist bus facing cancellation of its registration joined the case. The Court noted he had been fined Rs 5,500 in all, though the law sets Rs 5,000 for each unauthorised light. It asked the Transport Commissioner for a report on the bus, with an explanation for the low fine and for how the bus was registered. For vehicles seen in news reports of other incidents, it ordered them taken into custody, checked for altered engines, suspension, exhausts and lights, and their owners and drivers prosecuted, with reports in a month.",
+     "significance": "major"
+    },
+    {
+     "date": "2024-11-01",
+     "tid": 160629325,
+     "link": "https://indiankanoon.org/doc/160629325/",
+     "gist": "The Court set out its order of 4 October 2024: a bus fitted with unauthorised coloured lights does not meet the law for a fitness certificate, and its owner is to be fined Rs 5,000 for each such light. Inspectors reported that the tourist bus had removed its extra lights and wiring. The Court told the Transport Commissioner to enforce the bus body and lighting standards strictly on all contract carriages. The bus may get a fresh fitness certificate only after a full inspection, with the photographs and video kept on record.",
+     "significance": "major"
+    },
+    {
+     "date": "2025-01-31",
+     "tid": 16750406,
+     "link": "https://indiankanoon.org/doc/16750406/",
+     "gist": "The Court recorded its finding of 27 January 2025 that the State transport corporation's double-decker tourist bus at Munnar, with colour-changing LED lights, six headlamps and no reflectors, cannot lawfully be used on a public road. The State asked for time to argue that it can exempt the bus. The Court noted crashes at Erumeli and Nedumangad involving buses with unauthorised lights, one of them fatal, and said owners and drivers are still not being prosecuted under Section 190(2) of the Motor Vehicles Act despite its orders.",
+     "significance": "major"
+    },
+    {
+     "date": "2025-02-28",
+     "tid": 116828863,
+     "link": "https://indiankanoon.org/doc/116828863/",
+     "gist": "The transport corporation's affidavit had been sworn by a law officer. The Court asked for an affidavit from its Chairman and Managing Director, and one from the Transport Secretary, within a week.",
+     "significance": "routine"
+    },
+    {
+     "date": "2025-03-06",
+     "tid": 135819677,
+     "link": "https://indiankanoon.org/doc/135819677/",
+     "gist": "The State admitted that, despite the Court's orders, nobody had been prosecuted over a bus filmed by a video blogger while carrying Sabarimala pilgrims, with the driver chatting to him, and the driver's licence had not been suspended. The Court called the Joint Regional Transport Officer, Wadakkanchery, and the motor vehicles inspector to appear in person on 11 March 2025.",
+     "significance": "major"
+    },
+    {
+     "date": "2025-03-14",
+     "tid": 118079650,
+     "link": "https://indiankanoon.org/doc/118079650/",
+     "gist": "A bus owner filed a note on the lighting standard, and the State asked for time. The case was heard with a connected suo motu case, WP(C) 25129/2024, on unauthorised name boards, emblems and flashing lights on vehicles.",
+     "significance": "routine"
+    },
+    {
+     "date": "2025-04-10",
+     "tid": 157086691,
+     "link": "https://indiankanoon.org/doc/157086691/",
+     "gist": "The Court heard arguments on whether the State's order of 28 December 2024, allowing multi-coloured LED lights on the double-decker bus at Munnar, was lawful. The State and the transport corporation said the lights had already been removed and the bus now met the central rules. Listed on 19 May 2025 for orders.",
+     "significance": "routine"
+    },
+    {
+     "date": "2026-07-14",
+     "tid": null,
+     "link": "https://www.livelaw.in/pdf_upload/2026/07/18/vehicle-687619.pdf",
+     "manual": true,
+     "source": "Kerala High Court order, copy published by LiveLaw",
+     "gist": "The Court watched YouTube videos in open court that promote illegal fittings: red-blue strobe lights, tri-colour fog lamps, reflectors swapped for aftermarket lights, wheel spacers and wide tyres, and exhausts fitted with a flame kit. It sent the clips to the Transport Commissioner and the Union road transport ministry, and told the Commissioner to get an enforcement report on the car with the flame kit. The order restates the holdings of 21 November 2025.",
+     "significance": "major"
+    },
+    {
+     "date": "2026-08-21",
+     "tid": null,
+     "link": "https://www.livelaw.in/pdf_upload/2026/08/24/21570025158202447-695953.pdf",
+     "manual": true,
+     "source": "Kerala High Court order, copy published by LiveLaw",
+     "gist": "The Transport Commissioner had reported three weeks of enforcement drives: 8,167 vehicles checked and 2,092 offences found. A jeep with six extra lights had still been fined only Rs 5,000 in all. The Court held that high-intensity driving lights cannot be allowed on motor vehicles, in view of the Supreme Court's order of 7 October 2025 in S. Rajaseekaran. It told the enforcement wing and the police to follow its direction of 21 November 2025: cancel the fitness certificate, prosecute, and fine Rs 5,000 for each unauthorised light.",
+     "significance": "major"
+    },
+    {
+     "date": "2026-10-09",
+     "tid": null,
+     "link": "https://images.assettype.com/barandbench/2026-10-12/2t60qvuw/Suo_Motu_v_Union_of_India___Ors.pdf",
+     "manual": true,
+     "source": "Kerala High Court order, copy published by Bar & Bench",
+     "gist": "The Transport Commissioner reported that some officers had been skipping the upload of photographs to the national crash database, and that uploaded photographs do not print on the report. The Court told him to make sure photographs and videos of vehicle modifications are uploaded for every vehicle in a crash, including changes to engine power and brakes. It added the National Informatics Centre as a party, and told the State Police Chief to see that the police follow its orders. Listed on 28 October 2026.",
+     "significance": "major"
+    }
+   ],
+   "order_count": 12,
+   "first_order": "2024-07-12",
+   "latest_order": "2026-10-09"
   }
  ],
  "notable_judgments": [
@@ -3420,6 +3908,132 @@
    "link": "https://indiankanoon.org/doc/145033342/"
   },
   {
+   "id": "hp-hc-cwpil-249-2017-20240321-1",
+   "case_id": "hp-hc-cwpil-249-2017",
+   "order_date": "2024-03-21",
+   "order_tid": null,
+   "order_link": "https://indiankanoon.org/doc/109787189/",
+   "directive": "File status reports on the enforcement of the motor vehicle law.",
+   "authority": "Director General of Police and Director of Transport, Himachal Pradesh",
+   "granted": "by 3 April 2024",
+   "due": "2024-04-03",
+   "theme": "enforcement",
+   "status": "complied",
+   "status_note": "Compliance reports recorded in the order of 4 April 2024.",
+   "case_title": "Court on its Own Motion v. National Highways Authority of India (Parwanoo-Shimla highway)",
+   "court": "High Court of Himachal Pradesh",
+   "link": "https://indiankanoon.org/doc/109787189/"
+  },
+  {
+   "id": "hp-hc-cwpil-249-2017-20240321-2",
+   "case_id": "hp-hc-cwpil-249-2017",
+   "order_date": "2024-03-21",
+   "order_tid": null,
+   "order_link": "https://indiankanoon.org/doc/109787189/",
+   "directive": "Clear illegal parking, street vendors and encroachments from highway land on the Parwanoo to Solan stretch, with police help, and file status reports.",
+   "authority": "Deputy Commissioner, Superintendent of Police and Municipal Commissioner, Solan",
+   "granted": "before 3 April 2024",
+   "due": "2024-04-03",
+   "theme": "highways",
+   "status_note": "The orders read do not record whether this was done.",
+   "case_title": "Court on its Own Motion v. National Highways Authority of India (Parwanoo-Shimla highway)",
+   "court": "High Court of Himachal Pradesh",
+   "link": "https://indiankanoon.org/doc/109787189/"
+  },
+  {
+   "id": "jk-hc-pil-30-2019-20240529-1",
+   "case_id": "jk-hc-pil-30-2019",
+   "order_date": "2024-05-29",
+   "order_tid": 124255020,
+   "directive": "Report to the Court on the steps taken to carry out the expert committee's recommendations.",
+   "authority": "Jammu & Kashmir administration",
+   "granted": "by 15 July 2024",
+   "due": "2024-07-15",
+   "theme": "institutions",
+   "status": "complied",
+   "status_note": "Status report filed by the Union Territory, recorded on 11 September 2024.",
+   "case_title": "Intakhab Ahmed Qazi v. State of J&K, with Court on its Own Motion v. Union Territory of J&K (Batote-Doda-Kishtwar highway and Mughal Road)",
+   "court": "High Court of Jammu & Kashmir and Ladakh",
+   "link": "https://indiankanoon.org/doc/124255020/"
+  },
+  {
+   "id": "ker-hc-vehicle-standards-2024-20240913-0",
+   "case_id": "ker-hc-vehicle-standards-2024",
+   "order_date": "2024-09-13",
+   "order_tid": 103779365,
+   "directive": "Take into custody the vehicles involved in the incidents shown to the Court, have senior officers check them for altered engines, suspension, exhausts and unauthorised lights, prosecute the owners and drivers under Section 190(2) of the Motor Vehicles Act, and file detailed reports.",
+   "authority": "Transport Commissioner, Kerala",
+   "granted": "within one month",
+   "due": "2024-10-13",
+   "theme": "enforcement",
+   "status_note": "The orders read do not record whether these reports were filed.",
+   "case_title": "Suo Motu v. Union of India (vehicles that flout safety standards)",
+   "court": "High Court of Kerala",
+   "link": "https://indiankanoon.org/doc/103779365/"
+  },
+  {
+   "id": "hp-hc-cwpil-249-2017-20241023-0",
+   "case_id": "hp-hc-cwpil-249-2017",
+   "order_date": "2024-10-23",
+   "order_tid": 111031949,
+   "directive": "File a personal affidavit explaining how the Solan to Kaithlighat road was built without a detailed project report.",
+   "authority": "Highest authority of the National Highways Authority of India",
+   "granted": "by 13 November 2024",
+   "due": "2024-11-13",
+   "theme": "institutions",
+   "status_note": "The Regional Officer filed an affidavit, which the Court found incomplete on 13 November 2024. On 11 December 2024 the authority asked for three more weeks. Later orders read do not return to the point.",
+   "case_title": "Court on its Own Motion v. National Highways Authority of India (Parwanoo-Shimla highway)",
+   "court": "High Court of Himachal Pradesh",
+   "link": "https://indiankanoon.org/doc/111031949/"
+  },
+  {
+   "id": "hp-hc-cwpil-249-2017-20250322-0",
+   "case_id": "hp-hc-cwpil-249-2017",
+   "order_date": "2025-03-22",
+   "order_tid": 25058018,
+   "directive": "File a fresh affidavit giving the number of slope protection sites, the state of debris removal and the dates by which the work will be finished, for both stretches of the highway.",
+   "authority": "National Highways Authority of India",
+   "granted": "by 1 May 2025",
+   "due": "2025-05-01",
+   "theme": "highways",
+   "status": "complied",
+   "status_note": "Affidavit recorded in the order of 1 May 2025: slope protection at 83 places.",
+   "case_title": "Court on its Own Motion v. National Highways Authority of India (Parwanoo-Shimla highway)",
+   "court": "High Court of Himachal Pradesh",
+   "link": "https://indiankanoon.org/doc/25058018/"
+  },
+  {
+   "id": "hp-hc-cwpil-249-2017-20250501-0",
+   "case_id": "hp-hc-cwpil-249-2017",
+   "order_date": "2025-05-01",
+   "order_tid": 33106494,
+   "directive": "Seed grass on the slopes where protection work is complete, so that the debris under the netting stays stable, and file an affidavit or work completion certificate.",
+   "authority": "National Highways Authority of India",
+   "granted": "by 26 June 2025",
+   "due": "2025-06-26",
+   "theme": "highways",
+   "status": "complied",
+   "status_note": "The affidavit recorded on 26 June 2025 says seeding was done at 17 places.",
+   "case_title": "Court on its Own Motion v. National Highways Authority of India (Parwanoo-Shimla highway)",
+   "court": "High Court of Himachal Pradesh",
+   "link": "https://indiankanoon.org/doc/33106494/"
+  },
+  {
+   "id": "jk-hc-pil-30-2019-20250422-0",
+   "case_id": "jk-hc-pil-30-2019",
+   "order_date": "2025-04-22",
+   "order_tid": 164895741,
+   "directive": "Visit the accident-prone sites on the national highway and the Mughal Road with the petitioners, and file a status report on what still needs to be done.",
+   "authority": "Amicus curiae, with the petitioners",
+   "granted": "before 2 July 2025",
+   "due": "2025-07-02",
+   "theme": "highways",
+   "status_note": "A report on the national highway was filed on 20 August 2025. The Mughal Road had not been inspected by 14 September 2026.",
+   "case_title": "Intakhab Ahmed Qazi v. State of J&K, with Court on its Own Motion v. Union Territory of J&K (Batote-Doda-Kishtwar highway and Mughal Road)",
+   "court": "High Court of Jammu & Kashmir and Ladakh",
+   "link": "https://indiankanoon.org/doc/164895741/"
+  },
+  {
    "id": "gyanprakash-20250521-enc",
    "case_id": "gyan-prakash-1272-2019",
    "order_date": "2025-05-21",
@@ -3492,6 +4106,22 @@
    "link": "https://indiankanoon.org/doc/197125754/"
   },
   {
+   "id": "hp-hc-cwpil-249-2017-20250828-0",
+   "case_id": "hp-hc-cwpil-249-2017",
+   "order_date": "2025-08-28",
+   "order_tid": 69232004,
+   "directive": "Appear in court with a comprehensive plan to maintain the highway, and give details of the money spent on the deficient bridge pier, the contractors on both stretches and the toll collected at Sanwara.",
+   "authority": "Regional Officer, National Highways Authority of India",
+   "granted": "by 18 September 2025",
+   "due": "2025-09-18",
+   "theme": "highways",
+   "status": "complied",
+   "status_note": "The Regional Officer appeared and filed an affidavit, recorded on 18 September 2025.",
+   "case_title": "Court on its Own Motion v. National Highways Authority of India (Parwanoo-Shimla highway)",
+   "court": "High Court of Himachal Pradesh",
+   "link": "https://indiankanoon.org/doc/69232004/"
+  },
+  {
    "id": "hp-hc-cwpil-110-2024-20250911-0",
    "case_id": "hp-hc-cwpil-110-2024",
    "order_date": "2025-09-11",
@@ -3506,6 +4136,21 @@
    "case_title": "Court on its Own Motion v. State of Himachal Pradesh (National Highway 5, Shimla to Narkanda)",
    "court": "High Court of Himachal Pradesh",
    "link": "https://indiankanoon.org/doc/120356875/"
+  },
+  {
+   "id": "hp-hc-cwpil-249-2017-20250918-1",
+   "case_id": "hp-hc-cwpil-249-2017",
+   "order_date": "2025-09-18",
+   "order_tid": 6356961,
+   "directive": "Repair the stretch from Kaithlighat to Shimla near the Shoghi industrial area, where the Court found the road broken up by potholes, and release the funds for it.",
+   "authority": "State of Himachal Pradesh",
+   "granted": "by 30 October 2025",
+   "due": "2025-10-30",
+   "theme": "highways",
+   "status_note": "On 26 October 2026 the Court again told the State to tar the road between Tara Devi and Kaithlighat. On 9 December 2026 the State said patch work was done except for two patches.",
+   "case_title": "Court on its Own Motion v. National Highways Authority of India (Parwanoo-Shimla highway)",
+   "court": "High Court of Himachal Pradesh",
+   "link": "https://indiankanoon.org/doc/6356961/"
   },
   {
    "id": "rajaseekaran-nrsb-2025",
@@ -4444,6 +5089,21 @@
    "link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf"
   },
   {
+   "id": "hp-hc-cwpil-249-2017-20260618-0",
+   "case_id": "hp-hc-cwpil-249-2017",
+   "order_date": "2026-06-18",
+   "order_tid": 156735360,
+   "directive": "Put up crash barriers on the hill side at Datyar.",
+   "authority": "National Highways Authority of India",
+   "granted": "by 26 October 2026",
+   "due": "2026-10-26",
+   "theme": "road engineering",
+   "status_note": "The status report recorded on 26 October 2026 says breast walls were built on the hill side and crash barriers fitted on the valley side.",
+   "case_title": "Court on its Own Motion v. National Highways Authority of India (Parwanoo-Shimla highway)",
+   "court": "High Court of Himachal Pradesh",
+   "link": "https://indiankanoon.org/doc/156735360/"
+  },
+  {
    "id": "rajaseekaran-20260915-mathura-road",
    "case_id": "rajaseekaran-295-2012",
    "order_date": "2026-09-15",
@@ -4807,6 +5467,21 @@
    "link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf"
   },
   {
+   "id": "hp-hc-cwpil-249-2017-20261026-0",
+   "case_id": "hp-hc-cwpil-249-2017",
+   "order_date": "2026-10-26",
+   "order_tid": 111039237,
+   "directive": "Finish the four-laning and repair work at the affected places before winter sets in, and file a fresh status report.",
+   "authority": "National Highways Authority of India",
+   "granted": "by 9 December 2026",
+   "due": "2026-12-09",
+   "theme": "highways",
+   "status_note": "A status report was filed on 9 December 2026. It puts the remaining works at April 2027 to September 2027.",
+   "case_title": "Court on its Own Motion v. National Highways Authority of India (Parwanoo-Shimla highway)",
+   "court": "High Court of Himachal Pradesh",
+   "link": "https://indiankanoon.org/doc/111039237/"
+  },
+  {
    "id": "ker-hc-road-safety-2026-20261130-0",
    "case_id": "ker-hc-road-safety-2026",
    "order_date": "2026-11-30",
@@ -5060,6 +5735,20 @@
    "case_title": "Suo Motu, In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala",
    "court": "High Court of Kerala",
    "link": "https://www.livelaw.in/pdf_upload/2026/09/25/wpc-150902020-702495.pdf"
+  },
+  {
+   "id": "hp-hc-cwpil-249-2017-20261209-0",
+   "case_id": "hp-hc-cwpil-249-2017",
+   "order_date": "2026-12-09",
+   "order_tid": 193674399,
+   "directive": "File a status report on the progress promised, with details of the steps taken to restore green cover along the highway and the seedlings planted to protect the slopes.",
+   "authority": "National Highways Authority of India",
+   "granted": "by 5 April 2027",
+   "due": "2027-04-05",
+   "theme": "highways",
+   "case_title": "Court on its Own Motion v. National Highways Authority of India (Parwanoo-Shimla highway)",
+   "court": "High Court of Himachal Pradesh",
+   "link": "https://indiankanoon.org/doc/193674399/"
   },
   {
    "id": "ker-hc-road-safety-2026-20260924-6",
@@ -5514,6 +6203,147 @@
    "case_title": "In Re: Nine Dead as Bus Erupts in Flames on Yamuna E-Way v. State of U.P.",
    "court": "Allahabad High Court",
    "link": "https://www.livelaw.in/pdf_upload/2026/09/26/in-re-nine-dead-as-bus-erupts-in-flames-on-yamuna-e-way-702687.pdf"
+  },
+  {
+   "id": "jk-hc-pil-30-2019-20240529-0",
+   "case_id": "jk-hc-pil-30-2019",
+   "order_date": "2024-05-29",
+   "order_tid": 124255020,
+   "directive": "Start carrying out the expert committee's recommendations for National Highway 244 (Batote, Doda, Kishtwar) and the Mughal Road: widening, crash barriers, road studs, markings, hazard markers and warning signs.",
+   "authority": "Jammu & Kashmir administration and the highway authorities",
+   "granted": "no date fixed",
+   "due": null,
+   "theme": "highways",
+   "status": "ongoing",
+   "status_note": "On 22 April 2025 both sides told the Court the recommendations had been substantially carried out. A site inspection to settle what remains is not complete.",
+   "case_title": "Intakhab Ahmed Qazi v. State of J&K, with Court on its Own Motion v. Union Territory of J&K (Batote-Doda-Kishtwar highway and Mughal Road)",
+   "court": "High Court of Jammu & Kashmir and Ladakh",
+   "link": "https://indiankanoon.org/doc/124255020/"
+  },
+  {
+   "id": "hp-hc-cwpil-249-2017-20240321-0",
+   "case_id": "hp-hc-cwpil-249-2017",
+   "order_date": "2024-03-21",
+   "order_tid": null,
+   "order_link": "https://indiankanoon.org/doc/109787189/",
+   "directive": "Enforce the Motor Vehicles Act and its rules fully on the highway: act against illegal LED, laser and flashing lights, loud audio systems, red and blue lights on ordinary vehicles, and tinted or covered glass. Every traffic magistrate and other magistrate in the State must see that the order is followed.",
+   "authority": "Director General of Police and Director of Transport, Himachal Pradesh",
+   "granted": "standing",
+   "due": null,
+   "theme": "enforcement",
+   "status": "ongoing",
+   "case_title": "Court on its Own Motion v. National Highways Authority of India (Parwanoo-Shimla highway)",
+   "court": "High Court of Himachal Pradesh",
+   "link": "https://indiankanoon.org/doc/109787189/"
+  },
+  {
+   "id": "hp-hc-cwpil-249-2017-20250918-0",
+   "case_id": "hp-hc-cwpil-249-2017",
+   "order_date": "2025-09-18",
+   "order_tid": 6356961,
+   "directive": "Stop collecting toll at the Sanwara plaza until the highway is made roadworthy.",
+   "authority": "National Highways Authority of India",
+   "granted": "20 September to 31 October 2025",
+   "due": null,
+   "theme": "highways",
+   "status_note": "On 11 November 2025 the Court allowed toll collection again from 12 November 2025, after finding reasonable improvement.",
+   "case_title": "Court on its Own Motion v. National Highways Authority of India (Parwanoo-Shimla highway)",
+   "court": "High Court of Himachal Pradesh",
+   "link": "https://indiankanoon.org/doc/6356961/"
+  },
+  {
+   "id": "ker-hc-vehicle-standards-2024-20240712-0",
+   "case_id": "ker-hc-vehicle-standards-2024",
+   "order_date": "2024-07-12",
+   "order_tid": 186099357,
+   "directive": "Make sure vehicles that break the standards on road safety, noise and air pollution are not used on public roads, and take stern action against them.",
+   "authority": "Transport Commissioner and State Police Chief, Kerala",
+   "granted": "standing",
+   "due": null,
+   "theme": "enforcement",
+   "status": "ongoing",
+   "case_title": "Suo Motu v. Union of India (vehicles that flout safety standards)",
+   "court": "High Court of Kerala",
+   "link": "https://indiankanoon.org/doc/186099357/"
+  },
+  {
+   "id": "ker-hc-vehicle-standards-2024-20241101-0",
+   "case_id": "ker-hc-vehicle-standards-2024",
+   "order_date": "2024-11-01",
+   "order_tid": 160629325,
+   "directive": "Enforce the bus body code (AIS-052) and the lighting standard (AIS-008) strictly on contract carriages used on public roads.",
+   "authority": "Transport Commissioner, Kerala",
+   "granted": "standing",
+   "due": null,
+   "theme": "enforcement",
+   "status": "ongoing",
+   "case_title": "Suo Motu v. Union of India (vehicles that flout safety standards)",
+   "court": "High Court of Kerala",
+   "link": "https://indiankanoon.org/doc/160629325/"
+  },
+  {
+   "id": "ker-hc-vehicle-standards-2024-20260714-0",
+   "case_id": "ker-hc-vehicle-standards-2024",
+   "order_date": "2026-07-14",
+   "order_tid": null,
+   "order_link": "https://www.livelaw.in/pdf_upload/2026/07/18/vehicle-687619.pdf",
+   "directive": "Get a report from the enforcement officer on the car fitted with a flame-kit exhaust, after tracing the vehicle, its owner and its driver from the YouTube video.",
+   "authority": "Transport Commissioner, Kerala",
+   "granted": "no date fixed",
+   "due": null,
+   "theme": "enforcement",
+   "status_note": "On 4 August 2026 the Commissioner reported that the registration numbers could not be made out from the videos and asked for more time.",
+   "case_title": "Suo Motu v. Union of India (vehicles that flout safety standards)",
+   "court": "High Court of Kerala",
+   "link": "https://www.livelaw.in/pdf_upload/2026/07/18/vehicle-687619.pdf"
+  },
+  {
+   "id": "ker-hc-vehicle-standards-2024-20260821-0",
+   "case_id": "ker-hc-vehicle-standards-2024",
+   "order_date": "2026-08-21",
+   "order_tid": null,
+   "order_link": "https://www.livelaw.in/pdf_upload/2026/08/24/21570025158202447-695953.pdf",
+   "directive": "Follow the Court's direction of 21 November 2025 strictly: cancel the fitness certificate of a bus that flouts the standards, prosecute under Section 190(2) of the Motor Vehicles Act, and fine the owner Rs 5,000 for each unauthorised light.",
+   "authority": "Enforcement wing of the Motor Vehicles Department and the Kerala Police",
+   "granted": "standing",
+   "due": null,
+   "theme": "enforcement",
+   "status": "ongoing",
+   "case_title": "Suo Motu v. Union of India (vehicles that flout safety standards)",
+   "court": "High Court of Kerala",
+   "link": "https://www.livelaw.in/pdf_upload/2026/08/24/21570025158202447-695953.pdf"
+  },
+  {
+   "id": "ker-hc-vehicle-standards-2024-20261009-0",
+   "case_id": "ker-hc-vehicle-standards-2024",
+   "order_date": "2026-10-09",
+   "order_tid": null,
+   "order_link": "https://images.assettype.com/barandbench/2026-10-12/2t60qvuw/Suo_Motu_v_Union_of_India___Ors.pdf",
+   "directive": "Make sure inspecting officers upload vehicle modification details, with photographs and videos, to the national crash database (e-DAR) for every vehicle involved in a crash, including unauthorised changes to engine power and to the brakes.",
+   "authority": "Transport Commissioner, Kerala, through the Deputy Transport Commissioners",
+   "granted": "standing",
+   "due": null,
+   "theme": "enforcement",
+   "status": "ongoing",
+   "case_title": "Suo Motu v. Union of India (vehicles that flout safety standards)",
+   "court": "High Court of Kerala",
+   "link": "https://images.assettype.com/barandbench/2026-10-12/2t60qvuw/Suo_Motu_v_Union_of_India___Ors.pdf"
+  },
+  {
+   "id": "ker-hc-vehicle-standards-2024-20261009-1",
+   "case_id": "ker-hc-vehicle-standards-2024",
+   "order_date": "2026-10-09",
+   "order_tid": null,
+   "order_link": "https://images.assettype.com/barandbench/2026-10-12/2t60qvuw/Suo_Motu_v_Union_of_India___Ors.pdf",
+   "directive": "Make sure the police follow the Court's orders in this case, for the safety of road users including pedestrians.",
+   "authority": "State Police Chief, Kerala",
+   "granted": "standing",
+   "due": null,
+   "theme": "enforcement",
+   "status": "ongoing",
+   "case_title": "Suo Motu v. Union of India (vehicles that flout safety standards)",
+   "court": "High Court of Kerala",
+   "link": "https://images.assettype.com/barandbench/2026-10-12/2t60qvuw/Suo_Motu_v_Union_of_India___Ors.pdf"
   }
  ],
  "borderline_excluded": [

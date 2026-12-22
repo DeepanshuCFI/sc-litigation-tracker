@@ -144,6 +144,36 @@
    "search_queries": [
     "\"WPPIL No. 25 of 2026\" doctypes:chattisgarh"
    ]
+  },
+  {
+   "id": "jk-hc-pil-30-2019",
+   "title": "Intakhab Ahmed Qazi v. State of J&K, with Court on its Own Motion v. Union Territory of J&K (Batote-Doda-Kishtwar highway and Mughal Road)",
+   "case_number": "WP(C) PIL 30/2019 with WP(C) PIL 13/2022",
+   "court": "High Court of Jammu & Kashmir and Ladakh",
+   "why_seeded": "PIL on repeated crashes on the Batote-Doda-Kishtwar national highway and the Mughal Road, heard with a PIL the Court registered on its own motion. Searched by the petitioner's name, which is on every order; the case number is printed in too many forms to search. Newest first, because the case has dozens of older orders. The curation entry takes orders from February 2024.",
+   "search_queries": [
+    "\"Intakhab Ahmed Qazi\" doctypes:jammu,srinagar sortby:mostrecent"
+   ]
+  },
+  {
+   "id": "hp-hc-cwpil-249-2017",
+   "title": "Court on its Own Motion v. National Highways Authority of India (Parwanoo-Shimla highway)",
+   "case_number": "CWPIL 249/2017",
+   "court": "High Court of Himachal Pradesh",
+   "why_seeded": "Suo motu PIL on the four-laning and upkeep of National Highway 5 from Parwanoo to Shimla, open since 2017. Searched by case number because Indian Kanoon gives every suo motu matter of this court the same title. Newest first, because the case has well over a hundred older orders. The curation entry takes orders from 21 March 2024; an order of 20 March 2024 under the same title belongs to another case, CWPIL 212/2017. Two orders print the case number as 249/2017, which this search misses, so they are added by hand with their Indian Kanoon links.",
+   "search_queries": [
+    "\"CWPIL No.249 of 2017\" doctypes:himachal_pradesh sortby:mostrecent"
+   ]
+  },
+  {
+   "id": "ker-hc-vehicle-standards-2024",
+   "title": "Suo Motu v. Union of India (vehicles that flout safety standards)",
+   "case_number": "WP(C) 25158/2024",
+   "court": "High Court of Kerala",
+   "why_seeded": "Suo motu writ petition on buses, jeeps and cars used on public roads in breach of the vehicle safety standards. Searched by case number, because Indian Kanoon titles many Kerala suo motu matters 'Suo Motu vs Union Of India'. Indian Kanoon carries its orders only up to 10 April 2025; later orders are added by hand from copies published by law news sites.",
+   "search_queries": [
+    "\"25158 of 2024\" doctypes:kerala"
+   ]
   }
  ],
  "discovery_queries": [
