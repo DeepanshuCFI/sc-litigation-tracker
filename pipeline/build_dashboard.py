@@ -515,7 +515,7 @@ footer{border-top:1px solid var(--border);background:var(--white)}
       <div style="max-width:760px">
         <span class="eyebrow">The Docket · 04 · High Courts</span>
         <h2 class="h2">When a High Court acts<br><span class="accent">on its own motion.</span></h2>
-        <p class="lead">High Courts also take up road deaths without waiting for a petition, and they can call a State's own officers to answer hearing after hearing. This section follows a short, hand-picked list of such suo motu matters. It is not a survey of every High Court.</p>
+        <p class="lead">High Courts also take up road deaths without waiting for a petition, and they can call a State's own officers to answer hearing after hearing. This section follows a short, hand-picked list of such suo motu matters, and a few petitions that a High Court widened on its own. It is not a survey of every High Court.</p>
       </div>
       <div class="gcount"><div class="num" id="count-hc"></div><div class="lbl">High Court matters</div></div>
     </div>

@@ -2021,6 +2021,78 @@
       "due": null,
       "theme": "enforcement",
       "status": "ongoing"
+    },
+    {
+      "id": "ker-hc-footpaths-2022-20230413-0",
+      "case_id": "ker-hc-footpaths-2022",
+      "order_date": "2023-04-13",
+      "order_tid": 61003993,
+      "directive": "Make sufficient budget allocation for laying roads with footpaths, as quickly as possible, giving priority to accident-prone areas and other places that need immediate attention.",
+      "authority": "State of Kerala, its Public Works and Transport departments, and the Kerala Road Safety Authority",
+      "granted": "as expeditiously as possible",
+      "due": null,
+      "theme": "pedestrian safety",
+      "status_note": "The Court asked for a report after four months. No later order has been found on Indian Kanoon."
+    },
+    {
+      "id": "mad-hc-wp-7504-2026-20260428-0",
+      "case_id": "mad-hc-wp-7504-2026",
+      "order_date": "2026-04-28",
+      "order_tid": 145358769,
+      "directive": "Acquire enough towing vehicles, place them at strategic locations, and tow illegally parked vehicles at once so that traffic flows freely.",
+      "authority": "Police Department, Chennai",
+      "granted": "within one month",
+      "due": "2026-05-28",
+      "theme": "enforcement",
+      "status_note": "The orders read do not say whether the towing system was put in place."
+    },
+    {
+      "id": "mad-hc-wp-7504-2026-20260428-1",
+      "case_id": "mad-hc-wp-7504-2026",
+      "order_date": "2026-04-28",
+      "order_tid": 145358769,
+      "directive": "Assess footpath and road encroachments across Chennai, remove them systematically under the law, and keep watch so that they do not return.",
+      "authority": "Chennai Metropolitan Development Authority, Greater Chennai Corporation and the Chennai police",
+      "granted": "within six months",
+      "due": "2026-10-28",
+      "theme": "pedestrian safety",
+      "status": "missed",
+      "status_note": "On 11 November 2026 the Court recorded that the authorities had taken no purposeful and meaningful action after this order."
+    },
+    {
+      "id": "mad-hc-wp-7504-2026-20260428-2",
+      "case_id": "mad-hc-wp-7504-2026",
+      "order_date": "2026-04-28",
+      "order_tid": 145358769,
+      "directive": "Move hawkers and vendors who have encroached on public roads and footpaths to an alternative place in a vending zone, through the committee set up under the law, and protect the cleared places from fresh encroachment.",
+      "authority": "Chennai Metropolitan Development Authority, Greater Chennai Corporation and the Chennai police",
+      "granted": "no date fixed",
+      "due": null,
+      "theme": "pedestrian safety"
+    },
+    {
+      "id": "mad-hc-wp-7504-2026-20261005-0",
+      "case_id": "mad-hc-wp-7504-2026",
+      "order_date": "2026-10-05",
+      "order_tid": 127874134,
+      "directive": "File an action taken report, with the action proposed for better civic infrastructure and encroachment-free footpaths in and around Chennai.",
+      "authority": "Greater Chennai Corporation and the police authorities",
+      "granted": "within two weeks",
+      "due": "2026-10-19",
+      "theme": "pedestrian safety",
+      "status_note": "On 11 November 2026 the Court found the reply given for the authorities unsatisfactory."
+    },
+    {
+      "id": "mad-hc-wp-7504-2026-20261111-0",
+      "case_id": "mad-hc-wp-7504-2026",
+      "order_date": "2026-11-11",
+      "order_tid": 184711438,
+      "directive": "Remove encroachments from demarcated footpaths and give pedestrians walkable footpaths, following the procedure in law. Start at once and file a compliance report.",
+      "authority": "Chief Secretary, Home Secretary, Director General of Police, Commissioner of the Greater Chennai Corporation and Municipal Administration Secretary, Tamil Nadu",
+      "granted": "by 10 December 2026",
+      "due": "2026-12-10",
+      "theme": "pedestrian safety",
+      "status_note": "No order after 11 November 2026 has been found, so the tracker does not know whether the report was filed."
     }
   ]
 }

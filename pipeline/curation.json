@@ -1883,6 +1883,86 @@
           "significance": "major"
         }
       }
+    },
+    {
+      "id": "ker-hc-footpaths-2022",
+      "match": [
+        "suo motu vs state of kerala"
+      ],
+      "match_source": "Kerala High Court",
+      "match_query": "30062 of 2022",
+      "date_min": "2023-04-01",
+      "title": "Suo Motu v. State of Kerala (pedestrian deaths and footpaths)",
+      "case_number": "WP(C) 30062/2022",
+      "court": "High Court of Kerala",
+      "case_type": "Suo motu writ petition",
+      "status": "disposed",
+      "filed_year": 2022,
+      "themes": [
+        "pedestrian safety",
+        "road engineering",
+        "footpaths"
+      ],
+      "topics": [
+        "pedestrian safety",
+        "road engineering"
+      ],
+      "why_it_matters": "The Kerala High Court opened this case on its own in September 2022, after a member of the public wrote to it. Its stated aim was to prevent the death of pedestrians due to the lack of footpaths and the over-speeding of tipper lorries. The answers it got showed why footpaths do not get built. The Public Works Department said the State budget has no separate head for footpaths. They are laid only as part of a road improvement work, when money for that work is allotted and land is available. The Kerala Road Safety Authority had released Rs 11.45 crore to the department for black spots and school zones, and a further Rs 23.5 crore was held back because certificates for the earlier money were pending. The department put the money needed for the footpaths it proposed at Rs 97.25 crore across the 14 districts. The Court closed the case on 13 April 2023 with one direction: the State must budget enough for roads with footpaths, starting with accident-prone areas. It is a short judgment, but it puts on record that a footpath in Kerala depends on a road budget, not on where people are being killed.",
+      "latest_development": "13 April 2023: the Court disposed of the case. It directed the State, the Public Works and Transport departments and the Kerala Road Safety Authority to make sufficient budget allocation for roads with footpaths as quickly as possible, giving priority to accident-prone areas. It asked for the case to be listed after four months for a report. No later order has been found on Indian Kanoon.",
+      "order_notes": {
+        "2023-04-13": {
+          "gist": "The Court disposed of the case it had opened on pedestrian deaths. The Public Works Department said there is no separate budget for footpaths, which are built only along with road improvement works, and it put the money needed for proposed footpaths at Rs 97.25 crore across the 14 districts. The Court directed the State, the Public Works and Transport departments and the Kerala Road Safety Authority to make sufficient budget allocation for roads with footpaths as quickly as possible, accident-prone areas first. It asked for the case to be listed after four months for a report.",
+          "significance": "major"
+        }
+      }
+    },
+    {
+      "id": "mad-hc-wp-7504-2026",
+      "match": [
+        "saju alex vs the zonal officer"
+      ],
+      "match_source": "Madras High Court",
+      "match_query": "Saju Alex",
+      "title": "Saju Alex v. Zonal Officer, Greater Chennai Corporation (footpath encroachments)",
+      "case_number": "W.P. 7504/2026",
+      "court": "Madras High Court",
+      "case_type": "Writ petition (State added by the Court on its own motion)",
+      "status": "pending",
+      "filed_year": 2026,
+      "themes": [
+        "pedestrian safety",
+        "enforcement",
+        "footpaths"
+      ],
+      "topics": [
+        "pedestrian safety",
+        "enforcement"
+      ],
+      "why_it_matters": "This case began as one resident's complaint. A roadside vehicle repair business kept taking over the public road outside his building in Teynampet, Chennai, and came back each time it was removed. The Madras High Court did not stop at that street. Later orders record that on 25 February 2026 it added the Chief Secretary and the Home Secretary of Tamil Nadu as parties on its own motion. It then took up illegal parking and footpath encroachment across Chennai. On 28 April 2026 it gave the police one month to set up a towing system, and the city's authorities six months to clear footpath and road encroachments. By 11 November 2026 it found that nothing meaningful had been done. In that order it held that footpaths free from encroachment are part of the right to life under Article 21. It set out in full the Supreme Court's pedestrian safety directions in S. Rajaseekaran, the national road safety case this tracker follows, and relied on a 2026 Supreme Court ruling that walking on a demarcated footpath is a fundamental right. It then put the duty on the State's most senior officers. A resident filed this case, so it is not a suo motu matter. It is here because the Court widened it on its own and is using it to enforce the Supreme Court's pedestrian directions in one city. The tracker holds five orders, from 9 April 2026. Earlier orders, including the one of 25 February 2026, are not on Indian Kanoon.",
+      "latest_development": "11 November 2026: the Court found the authorities' reply unsatisfactory and said no meaningful action had been taken on its earlier orders. It directed the Chief Secretary, the Home Secretary, the Director General of Police, the Commissioner of the Chennai Corporation and the Municipal Administration Secretary to start removing encroachments from footpaths at once, and to file a compliance report by 10 December 2026, when the case was listed. No later order has been found on Indian Kanoon.",
+      "next_listing": "10 December 2026 (per order of 2026-11-11)",
+      "order_notes": {
+        "2026-04-09": {
+          "gist": "The State asked for time to get instructions on the government's policy for regulating traffic in Chennai and other urban areas, and for controlling illegal parking on main roads.",
+          "significance": "routine"
+        },
+        "2026-04-16": {
+          "gist": "The State asked for more time to give details of the scheme in force to control illegal parking in city and urban areas.",
+          "significance": "routine"
+        },
+        "2026-04-28": {
+          "gist": "The petitioner showed photographs that the same encroacher was back on the public pathway. The Court said the police must register a criminal case against habitual encroachers. It called the action against illegal parking insufficient and invisible to the public. It gave the police one month to station enough towing vehicles and tow illegally parked vehicles at once. It gave the Chennai Metropolitan Development Authority, the Chennai Corporation and the police six months to assess and remove footpath and road encroachments across the city. Hawkers and vendors are to be moved to vending zones. A first action taken report was due on 16 June 2026.",
+          "significance": "major"
+        },
+        "2026-10-05": {
+          "gist": "The Court said the Corporation keeps raising taxes while roads and encroachment-free footpaths remain grossly inadequate. It said the lawyers for the Corporation and the police were taking advantage of the long gaps between hearings. It gave two weeks for an action taken report and a plan for encroachment-free footpaths, and listed the case on 26 October 2026.",
+          "significance": "routine"
+        },
+        "2026-11-11": {
+          "gist": "The Court found the reply unsatisfactory and said no meaningful action had been taken. It held that footpaths free from encroachment are part of the right to life under Article 21, and set out the Supreme Court's pedestrian safety directions in S. Rajaseekaran. It said courts are tired of issuing direction after direction and that it is time to act against the officers. It directed the Chief Secretary, the Home Secretary, the Director General of Police, the Corporation Commissioner and the Municipal Administration Secretary to start removing encroachments from footpaths at once and give pedestrians walkable footpaths. A compliance report is due by 10 December 2026.",
+          "significance": "major"
+        }
+      }
     }
   ],
   "notable_judgments": [

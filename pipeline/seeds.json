@@ -174,6 +174,26 @@
    "search_queries": [
     "\"25158 of 2024\" doctypes:kerala"
    ]
+  },
+  {
+   "id": "ker-hc-footpaths-2022",
+   "title": "Suo Motu v. State of Kerala (pedestrian deaths and footpaths)",
+   "case_number": "WP(C) 30062/2022",
+   "court": "High Court of Kerala",
+   "why_seeded": "Suo motu writ petition on pedestrian deaths caused by missing footpaths and speeding tipper lorries, closed on 13 April 2023 with a direction on budgets. Suggested by Amrashaa Singh. Searched by case number, because Indian Kanoon titles many Kerala suo motu matters 'Suo Motu vs State Of Kerala'.",
+   "search_queries": [
+    "\"30062 of 2022\" doctypes:kerala"
+   ]
+  },
+  {
+   "id": "mad-hc-wp-7504-2026",
+   "title": "Saju Alex v. Zonal Officer, Greater Chennai Corporation (footpath encroachments)",
+   "case_number": "W.P. 7504/2026",
+   "court": "Madras High Court",
+   "why_seeded": "A resident's writ petition on a road encroachment in Teynampet, Chennai, which the Court widened on its own into city-wide directions on footpath encroachments and illegal parking, citing S. Rajaseekaran. Suggested by Amrashaa Singh. Searched by the petitioner's name, newest first, because the case-number phrase finds only three of the five orders.",
+   "search_queries": [
+    "\"Saju Alex\" doctypes:chennai sortby:mostrecent"
+   ]
   }
  ],
  "discovery_queries": [
