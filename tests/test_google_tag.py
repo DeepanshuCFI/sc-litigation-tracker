@@ -34,6 +34,14 @@ class GoogleTag(unittest.TestCase):
             with self.subTest(name):
                 self.assertIn(b'<meta charset="UTF-8">', html.encode()[:1024])
 
+    def test_footer_tells_visitors_about_analytics(self):
+        for name, html in self.pages().items():
+            with self.subTest(name):
+                footer = html.split("<footer>", 1)[1].split("</footer>", 1)[0]
+                self.assertEqual(footer.count('class="ft-privacy"'), 1)
+                self.assertIn("Google Analytics", footer)
+                self.assertIn('href="https://crashfreeindia.org/privacy-policy"', footer)
+
 
 if __name__ == "__main__":
     unittest.main()
