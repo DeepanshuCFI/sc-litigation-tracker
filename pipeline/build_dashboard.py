@@ -27,6 +27,13 @@ DATA = json.loads((ROOT / "data" / "cases.json").read_text())
 TEMPLATE = r"""<!DOCTYPE html>
 <html lang="en">
 <head>
+<!-- Google tag (GTM-WFTKTVLQ, sends to Google Analytics) -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WFTKTVLQ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Court Watch: Road Safety in the Supreme Court and High Courts — Crashfree India</title>
