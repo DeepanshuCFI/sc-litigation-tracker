@@ -1,18 +1,26 @@
 {
  "months": {
   "2026-12": {
-   "usd": 3.0063,
-   "calls": 3,
-   "input_tokens": 660527,
-   "output_tokens": 12211,
-   "web_searches": 12
+   "usd": 5.8732,
+   "calls": 7,
+   "input_tokens": 660663,
+   "output_tokens": 36123,
+   "web_searches": 48,
+   "cache_read_tokens": 2600471,
+   "cache_write_tokens": 301631
   }
  },
  "cap_usd": 30.0,
  "last_call": {
-  "at": "2026-12-22T09:33:41Z",
+  "at": "2026-12-29T10:06:10Z",
   "model": "claude-opus-5-5",
   "label": "hc-watch",
-  "usd": 1.697
+  "usd": 0.5199
+ },
+ "web_cache": {
+  "working": true,
+  "seen": "2026-12-29",
+  "cache_read_tokens": 395240,
+  "web_uses": 18
  }
 }

@@ -1,45 +1,111 @@
 {
- "checked": "2026-12-22",
+ "checked": "2026-12-29",
  "cases": [
   {
    "case": "raj-hc-road-public-safety-2025",
    "title": "In Re: In the Matter of Tackling the Issue of 'Road and Public Safety'",
    "latest_order_on_record": "2025-11-04",
    "updates": [],
-   "note": "I found no hearing or order in this case after 2025-11-04. My search was cut short because the search tool hit its usage limit. I could not run searches for the 13 November 2025 hearing, Hindi-language reports or the High Court's case-status pages, so a later order may still exist. What the sources confirm: I opened the 2025-11-04 order at https://s3.courtbook.in/2025/11/2068002167420251-629452.pdf. It is from the Jodhpur bench, before Dr. Justice Pushpendra Singh Bhati and Justice Anuroop Singhi. It lists the matter for 2025-11-13. The order does not state a case number, so I could not confirm 21674/2025 from the order itself. The PDF file name contains the digits 21674 and 2025, but I am not treating that as proof. Reports by Verdictum, LiveLaw, SCC Online, Free Press Journal and Devdiscourse cover only the 2025-11-04 order and its 2025-11-13 listing. I found nothing reporting what happened on 2025-11-13. A related but separate case is Himmat Singh Gehlot v State of Rajasthan (24826/2025), at Jodhpur before Justices Bhati and Sandeep Shah. In an order dated 05/02/2026, it directed the removal of encroachments from highway right of way and set up district highway safety task forces. LiveLaw reports it was listed for 2026-03-10. Sources: https://www.livelaw.in/amp/high-court/rajasthan-high-court/rajasthan-high-court-highway-encroachments-religious-structures-523525 and https://www.pinkcitypost.com/raj-hc-directs-removal-of-2216-encroachments-within-national-highway-row-across-state-cites-article-21-road-safety-duty/. These sources do not say it is linked to the suo motu PIL, so I have not recorded it as an update. Next step: check the hcraj.nic.in case status for the Jodhpur suo motu PIL, starting with what happened on 2025-11-13."
-  }
- ],
- "new_matters": [
+   "note": "I found no hearing or order in this case after 2025-11-04. My search was cut short: the search tool hit its usage limit after the first round of queries, and only a few page fetches worked after that. I could not open the High Court website, LiveLaw tag pages, or Hindi-language newspapers, so later orders may exist that I did not see. Every source I opened covers only the 2025-11-04 order. I opened the 2025-11-04 order (https://s3.courtbook.in/2025/11/2068002167420251-629452.pdf) and the LiveLaw (https://www.livelaw.in/high-court/rajasthan-high-court/rajasthan-high-court-hearing-suo-motu-pil-road-accident-deaths-308961) and SCC Online (https://www.scconline.com/blog/post/2025/11/07/hc-takes-suo-moto-cognizance-of-recurring-road-accident-deaths-in-rajasthan-scc-times/) reports on it. The order was passed at the Jodhpur seat by Dr. Justice Pushpendra Singh Bhati and Justice Anuroop Singhi. It directed the Registry to register the matter as a suo motu PIL and list it on 2025-11-13. This is the next date fixed in the order you already hold. I found no report of what happened on 2025-11-13. The order has no case number on it, so I could not confirm D.B. Civil Writ Petition 21674/2025. SCC Online cites the order as 2025 SCC OnLine Raj 5613. Separate matter, not added: D.B. Civil Writ Petition No. 24826/2025 (Himmat Singh Gehlot v. State of Rajasthan) is before a bench of Dr. Justice Pushpendra Singh Bhati and Justice Sandeep Shah (https://www.livelaw.in/pdf_upload/2026/02/17/highway-restrictions-1-656644.pdf). Its 2026-02-05 order gives highway Right of Way directions across the State, refers to an earlier order dated 2026-01-22, and lists the matter on 2026-03-10. It is a private writ petition with a different number, and the order does not mention this suo motu PIL. Also related but separate: the Supreme Court's Suo Moto Writ Petition (Civil) No. 9 of 2025, In Re: Phalodi Accident, with an order dated 2026-04-13 (https://www.livelaw.in/pdf_upload/2026/05/20/2026-livelaw-sc-391-in-re-phalodi-accident-13-apr-2026-675043.pdf). Suggested next step: check the case status for this suo motu PIL on the Rajasthan High Court (Jodhpur) website."
+  },
   {
-   "court": "High Court of Kerala",
-   "title": "Suo Motu v. State of Kerala (the source says the title still needs checking)",
-   "case_number": "Not stated in source",
-   "started": "Not stated in source",
-   "what_it_is_about": "A suo motu case on illegal changes to motor vehicles. These include unauthorised official emblems, name boards and lights. LawChakra tags it as a road-safety matter. It says the case is about enforcing vehicle safety rules. This is a borderline fit, because the 2026-12-22 hearing was about strobe lights, name boards and tinted glass, not road deaths.",
-   "latest": "A Division Bench heard the case on 2026-12-22. The judges were Justice Anil K. Narendran and Justice Muralee Krishna S. The Bench recorded that vehicles with blue-red strobe lights and unauthorised name boards are used in public places, and that some enter the High Court premises. The State must say whether Rule 100(2) and (3) of the Central Motor Vehicles Rules, 1989 were broken in a 2026-12-18 incident in the Mangalapuram police station area. These rules set how clear windscreens and windows must be. The Bench also asked whether the Government has allowed a name board and strobe lights on the Administrator General of Kerala's vehicle. Justice Narendran said orally that the Bench had passed three orders and the Transport Commissioner had done nothing. The case was listed for 2026-12-23. No final direction yet. Source is LawChakra, not a preferred reporter. I did not open the order.",
-   "source_urls": [
-    "https://lawchakra.in/high-court/kerala-high-court/commissioner-kerala-hc/"
+   "case": "all-hc-yamuna-eway-bus-fire-2026",
+   "title": "In Re: Nine Dead as Bus Erupts in Flames on Yamuna E-Way v. State of U.P.",
+   "latest_order_on_record": "2026-09-25",
+   "updates": [
+    {
+     "date": "",
+     "what_happened": "Justice Saurabh Shyam Shamshery passed an order after reading affidavits from the DGP and the Additional Chief Secretary (Transport), U.P. The Court also had suggestions from Senior Advocate Tarun Agarwal, the amicus curiae. The Court noted that the State had challaned 7,665 buses and impounded 1,008 between April and September 2026. It said 'still some more exercise is required'. The State's affidavit said Automatic Testing Stations are registered and run under MoRTH. It said stations in other States are outside the U.P. Transport Department's control. The State asked to implead MoRTH through its Secretary. The Court recorded that request and issued notice to the Secretary, MoRTH. It directed that a copy of the whole case file be served on the Additional Solicitor General of India. The affidavit gave the number of sleeper bus permits issued: 252 in 2023, 340 in 2024, 610 in 2025 and 1,104 up to September 2026. It said U.P. has no static checking points on its borders and relies on surprise checks. The Court hoped the State would consider the amicus's suggestions. It asked for a 'consolidated proposal so that unfortunate accidents may not be repeated', including ways of checking modified buses.",
+     "next_date": "2026-11-17",
+     "source_kind": "law reporter",
+     "source_urls": [
+      "https://www.livelaw.in/high-court/allahabad-high-court/allahabad-hc-yamuna-expressway-bus-fire-morth-notice-555411",
+      "https://lawchakra.in/high-court/allahabad-high-court/notice-to-morth-bus-fire/"
+     ],
+     "first_reported": true
+    }
    ],
-   "first_reported": true
+   "note": "I found one later order and nothing after it. 1) The date field is blank because no source states the date this order was passed or the hearing was held. LiveLaw published its report on 2026-10-20 and LawChakra on the same day. Neither gives the order date. The case was listed on 2026-10-13, but I could not confirm that the order was passed that day, so I have not assumed it. 2) LawChakra gives the next date as November 17, 2026. LiveLaw says November 17. 3) I found nothing about the 2026-11-17 hearing or any later hearing. I looked at searches in English and Hindi, LiveLaw's tag pages for 'Noida Bus Fire', 'MoRTH', 'Yamuna Expressway' and Justice Shamshery, and a later Indian Masterminds report. The newest item on the case in each was the 2026-10-20 report. 4) I did not get the order itself from the High Court's website. None of the sources I opened gives the case number, so I could not check Writ-C 39454/2026. 5) The LiveLaw article is behind a paywall, but the full text came through when I opened it. Other sources opened: https://indianmasterminds.com/news/judiciary/yamuna-expressway-bus-fire-morth-244315/ (repeats the same facts, next hearing November 17, 2026) and https://www.livelaw.in/tags/noida-bus-fire."
+  },
+  {
+   "case": "ker-hc-vehicle-standards-2024",
+   "title": "Suo Motu v. Union of India (vehicles that flout safety standards)",
+   "latest_order_on_record": "2026-10-09",
+   "updates": [
+    {
+     "date": "2026-10-14",
+     "what_happened": "The Court repeated its 9 October directions on e-DAR uploads, engine-power and brake changes, and police compliance. No new step on the NIC software fault was recorded. The Court noted that many vehicles made on or after 1 April 2019 have their high-security number plates removed and replaced with acrylic or other plates, which breaks Rules 50 and 51 of the Central Motor Vehicles Rules. It told the Special Government Pleader to get instructions from the Transport Commissioner on what action is being taken against owners, drivers and riders using such vehicles. It also noted that many cars and SUVs, including some involved in fatal crashes, have windows that let through less than the 70% (windscreen and rear window) or 50% (side windows) of light that Rule 100(2) and (3) require. It said police had found drugs or alcohol inside vehicles involved in crashes. The Special Government Pleader was told to get instructions on what the Motor Vehicles Department's Enforcement Wing is doing about this.",
+     "next_date": "2026-10-28",
+     "source_kind": "court order",
+     "source_urls": [
+      "https://www.livelaw.in/pdf_upload/2026/12/22/14102026-718770.pdf",
+      "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-vehicle-modification-tinted-glass-mangalapuram-563719"
+     ],
+     "first_reported": true
+    },
+    {
+     "date": "2026-10-28",
+     "what_happened": "This hearing is known only from the Court's order of 23 December 2026. That order says the Special Government Pleader told the Court on 28 October 2026 that the Transport Commissioner had not yet sent instructions on action against cars and SUVs breaking the window-tint rules in Rule 100(2) and (3). We did not open the 28 October order itself.",
+     "next_date": "not stated in source",
+     "source_kind": "court order",
+     "source_urls": [
+      "https://www.livelaw.in/pdf_upload/2026/12/24/wpc-no-25158-of-2024-719184.pdf"
+     ],
+     "first_reported": true
+    },
+    {
+     "date": "2026-12-22",
+     "what_happened": "The Special Government Pleader asked for more time to get the Transport Commissioner's instructions on window tint under Rule 100. The Court told the Pleader to find out whether the car involved in the crime said to have taken place on 2026-12-18 within Mangalapuram Police Station limits broke Rule 100(2) and (3). The Court noted that many vehicles are being used in public with unauthorised lights, including red-blue strobe lights on the front grill and unauthorised nameboards. Some of these vehicles enter the High Court premises, which is a Special Security Zone. The Pleader was told to find out whether any permission had been given to the Administrator General, Keralam, to show a nameboard and fit red-blue strobe lights on his vehicle. LawChakra reports that the judges said orally that the Transport Commissioner had done nothing despite three orders.",
+     "next_date": "2026-12-23",
+     "source_kind": "law reporter",
+     "source_urls": [
+      "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-vehicle-modification-tinted-glass-mangalapuram-563719",
+      "https://lawchakra.in/high-court/kerala-high-court/commissioner-kerala-hc/",
+      "https://www.livelaw.in/pdf_upload/2026/12/24/wpc-no-25158-of-2024-719184.pdf"
+     ],
+     "first_reported": true
+    },
+    {
+     "date": "2026-12-23",
+     "what_happened": "The Court read a report dated 2026-12-23 from the Regional Transport Officer, Ernakulam. It listed vehicles booked for unauthorised lights. It said 2883 challans had been issued for breaking the Rule 100 window-tint limits. It said no government order allowing the Administrator General, Keralam, to fit red-blue strobe lights had been found, and that the flashing light on his vehicle has been removed. The Court held that red-blue strobe lights on the front grill cannot be allowed. Such lights are used on vehicles carrying constitutional dignitaries with Z+ security under the security protocol and cannot be fitted on other vehicles. The State cannot grant exemptions under Rule 334 of the Kerala Motor Vehicles Rules. The Transport Commissioner was told to take strict action through the Enforcement Wing against vehicles in public places with such lights. The Court also read a report dated 2026-12-23 from the Assistant Motor Vehicles Inspector, Kazhakuttom, on car KL-22/J-9656 in Crime No. 894/2026 of Mangalapuram Police Station. The side windows let through 6.3 to 7.7% of light. The rear windscreen let through 1.3% and the front windscreen 73.7%. The Special Government Pleader must file that report with an affidavit from the Transport Commissioner explaining what the Enforcement Wing is doing to stop vehicles that break Rule 100(2) and (3). The Transport Commissioner was told to take strict action against vehicles in public places that do not meet the Rule 100 light-transmission limits.",
+     "next_date": "2027-01-08",
+     "source_kind": "court order",
+     "source_urls": [
+      "https://www.livelaw.in/pdf_upload/2026/12/24/wpc-no-25158-of-2024-719184.pdf",
+      "https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-mangalapuram-rape-case-car-sunblock-film-563962"
+     ],
+     "first_reported": true
+    }
+   ],
+   "note": "Four hearings after 2026-10-09 were found. The 14 October and 23 December entries come from certified copies of the orders hosted by LiveLaw. The 28 October entry comes only from the summary in the 23 December order. We did not find the 28 October order, so its next date is unknown. The 23 December order lists the orders it relied on as 09/10, 14/10, 28/10 and 22/12/2026, but that does not prove there were no other listings. The 22 December entry relies on LiveLaw and LawChakra plus the summary in the 23 December order. We did not open the 22 December order itself. LawChakra calls 22 December a Monday, but its own page header says Tuesday, 22 December 2026. LawChakra gives the case title as 'Suo Motu v. State of Kerala (title to be verified)'. LiveLaw gives the next date only as 'tomorrow (December 23)'. The full date 2026-12-23 is from LawChakra and from the 23 December order itself. The orders found record no further step on the NIC/e-DAR photo-printing fault after 9 October. The 23 December order cites the 9 October order as 2026 (6) KLT 788. The Kerala High Court website was not checked. The 3 November 2026 road-safety hearing reported by LawChakra is a different case (Suo Motu v. The Chief Secretary, before another bench), so it is left out."
   }
  ],
+ "new_matters": [],
  "errors": [],
  "how_to_use": "Review queue only. Read each source; add what holds up to pipeline/curation.json by hand. Nothing here is published.",
- "discovery_note": "The search stopped early because the search and fetch tools hit their usage limit. It is not complete. The Kerala list above may also be missing the update from the 2026-12-23 listing. (1) Left out because no hearing since 2026-12-01 could be confirmed: Suo Motu In Re: Road Safety in Kerala v. Chief Secretary, Government of Kerala & Ors., WP(C) No. 35016 of 2026, High Court of Kerala, Division Bench of Justice Raja Vijayaraghavan V. and Justice K.V. Jayakumar. The court registered it on its own motion over continuing deaths on the State's roads. In its 2026-11-30 order, the court told Kochi buses to display the Traffic Eye number within two weeks. It also added Kochi civic bodies as parties over pedestrian safety. LiveLaw says the case was posted to 2026-12-14. I found no source confirming that hearing took place. This is the most significant new suo motu road-safety matter I found. Check the court's cause list or order. URLs: https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-road-safety-bus-timing-561119 ; https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-road-safety-pedestrians-pathways-margins-561047 ; https://www.verdictum.in/kerala-high-court/suo-motu-in-re-road-safety-in-kerala-v-chief-secretary-government-of-kerala-wpc-no-35016-of-2026-1625645 . (2) Not opened, so not checked: the LiveLaw Kerala weekly round-up for 2026-12-14 to 2026-12-20 (https://www.livelaw.in/high-court/kerala-high-court/kerala-high-court-weekly-round-up-december-2026-563468). Also a Hans India item on the Jharkhand High Court and stray cattle on roads (https://www.thehansindia.com/news/national/jharkhand-hc-seeks-compliance-report-from-state-centre-over-stray-dogs-and-cattle-on-roads-1139521). Its search listing was about 46 days old. (3) Left out because the search listing shows a public interest petition, not a suo motu case: a Delhi High Court case on potholes (https://barandbench.com/news/delhi-high-court-seeks-response-from-state-on-pil-seeking-action-on-potholes-open-manholes). I found no other High Court suo motu road-safety matters, outside your tracked list, with a hearing or order since 2026-12-01.",
+ "discovery_note": "I found no new suo motu road-safety matter with a hearing or order since 2026-12-01. My search stopped early because the search tool hit its use limit. I did not check Uttarakhand, Punjab and Haryana, Karnataka, Gauhati, Patna, Madhya Pradesh, Calcutta, Gujarat or Telangana High Courts. I ran only one search each for Orissa and Madras, and they returned nothing recent. Please treat this as an incomplete check. I looked at three possible matters and left them out. (1) Meghalaya High Court, Kynjaimon Amse (since deceased) v. National Highways Authority of India & Ors., PIL No. 11/2022. A person filed this PIL, so the court did not start it on its own motion. Per LawChakra, the court gave an order on 2026-12-15 after a hearing on 2026-12-07. It gave NHIDCL and the state PWD four weeks to set up a way to report potholes. It told NHAI to publicise its Rajmargyatra app. The next date is 2027-01-28. Sources: https://lawchakra.in/high-court/pothole-reporting-apps/ and https://docs.meghalayahighcourt.nic.in/orders/2022/209300000112022_54.pdf (I did not open the order PDF myself). (2) Delhi High Court, uninsured vehicles on the roads. Per PTI via ThePrint and Law Trend, Justice Anish Dayal passed an order on 2026-12-02. He asked MoRTH, the Delhi government and NHAI for status reports. The next date was 2026-12-17. The issue came up in a man's appeal in an accident-compensation case, so it is not a suo motu matter. Sources: https://theprint.in/india/delhi-hc-expresses-concern-over-uninsured-vehicles-plying-on-roads/3119978/ and https://lawtrend.in/uninsured-vehicles-leave-accident-victims-without-compensation-delhi-high-court-seeks-reports-from-centre-delhi-govt-and-nhai/. (3) Kerala High Court, Suo Motu v. Union of India and Ors., WP(C) 25158/2024 and WP(C) 25129/2024. These are suo motu cases on illegal vehicle modifications and name boards, with hearings on 2026-12-22 and 2026-12-23. I believe this is your tracked 'vehicles that flout safety standards' matter. Please check that against your tracker. Sources: https://lawchakra.in/high-court/kerala-high-court/commissioner-kerala-hc/ and https://www.livelaw.in/high-court/kerala-high-court/livelaw-kerala-high-court-weekly-round-up-december-2026-564200. That LiveLaw round-up also reports a joint safety inspection of Kochi roads in WP(C) 35016/2026. That is the Kerala road-safety matter you already track.",
  "seen": [
+  "all-hc-yamuna-eway-bus-fire-2026|",
+  "ker-hc-vehicle-standards-2024|2026-10-14",
+  "ker-hc-vehicle-standards-2024|2026-10-28",
+  "ker-hc-vehicle-standards-2024|2026-12-22",
+  "ker-hc-vehicle-standards-2024|2026-12-23",
   "new|High Court of Kerala|Not stated in source"
  ],
  "llm_backend": "api",
  "api_spend": {
   "model": "claude-opus-5-5",
   "effort": "high",
-  "calls": 2,
-  "run_usd": 2.9779,
+  "calls": 4,
+  "run_usd": 2.867,
   "month": "2026-12",
-  "month_usd": 3.0063,
+  "month_usd": 5.8732,
   "monthly_cap_usd": 30.0,
-  "input_tokens": 655952,
-  "output_tokens": 11707,
-  "web_searches": 12
+  "input_tokens": 136,
+  "output_tokens": 23912,
+  "web_searches": 36,
+  "cache_read_tokens": 2600471,
+  "cache_write_tokens": 301631,
+  "web_limits": "raised"
  }
 }
